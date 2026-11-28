@@ -1,0 +1,79 @@
+{
+  "secim": {
+    "R1": "H04",
+    "R2": "H01",
+    "tablo": [
+      {
+        "grup": "sis",
+        "temsilci": "H04",
+        "delta_T": 0.0016546933044949697
+      },
+      {
+        "grup": "alt_ornek_buyut",
+        "temsilci": "H01",
+        "delta_T": 0.0007006537595156681
+      },
+      {
+        "grup": "dikey_olcek",
+        "temsilci": "H03",
+        "delta_T": 0.000497313825828738
+      }
+    ],
+    "R1_grup": "sis",
+    "R2_grup": "alt_ornek_buyut"
+  },
+  "politika": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "motion_blur_p": 0.0,
+    "motion_blur_k_max": 11,
+    "gauss_blur_p": 0.0,
+    "gauss_blur_sigma_max": 1.5,
+    "jpeg_p": 0.0,
+    "jpeg_kalite_alt": 40,
+    "dusuk_isik_gama_p": 0.0,
+    "dusuk_isik_gama_max": 2.0,
+    "gurultu_p": 0.0,
+    "gurultu_std_max": 0.08,
+    "alt_ornek_buyut_p": 0.5,
+    "alt_ornek_oran": 0.4,
+    "sis_p": 0.5,
+    "sis_yogunluk_max": 0.714,
+    "dikey_olcek_p": 0.0,
+    "dikey_olcek_oran_max": 1.25
+  },
+  "denetim": {
+    "fark_R1_H09": [
+      "alt_ornek_buyut_p",
+      "alt_ornek_oran"
+    ],
+    "fark_B0_H09": [
+      "alt_ornek_buyut_p",
+      "alt_ornek_oran",
+      "sis_p",
+      "sis_yogunluk_max"
+    ],
+    "gruplar_B0_H09": [
+      "alt_ornek_buyut",
+      "sis"
+    ]
+  },
+  "varyant": "H09_birlesim_H04_H01",
+  "incele": {
+    "S_bh": 0.0136,
+    "val_blur_mAP50_95": 0.024,
+    "weather_dev_mAP50_95": 0.0075
+  },
+  "incele_toplanabilirlik_ustu": 0.006808069895037515,
+  "zaman": "2026-10-09T21:20:51",
+  "mod": "B"
+}
