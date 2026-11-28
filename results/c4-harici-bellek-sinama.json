@@ -1,0 +1,48 @@
+{
+  "zaman": "2026-10-18T10:11:51",
+  "run": "20261007-170711_baseline_proxy_s1",
+  "imgsz": 1920,
+  "n": 64,
+  "goruntu": "C:\\Users\\SLCONV~1\\Desktop\\YZMAKA~1\\DENEY_~1\\2-5-AG~1\\data\\yolo\\proxy_val_s0\\images\\ccpd_base__00340277777778-91_92-258&473_375&506-366&509_267&505_269&473_368&477-0_0_21_21_27_33_25-136-11.jpg",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "quantize": 16,
+  "sonuclar": [
+    {
+      "batch": 16,
+      "sigdi": true,
+      "vram_tepe_mb": 1322,
+      "sure_sn": 11.82,
+      "img_s": 5.4
+    },
+    {
+      "batch": 8,
+      "sigdi": true,
+      "vram_tepe_mb": 734,
+      "sure_sn": 6.08,
+      "img_s": 10.5
+    },
+    {
+      "batch": 4,
+      "sigdi": true,
+      "vram_tepe_mb": 414,
+      "sure_sn": 5.93,
+      "img_s": 10.8
+    },
+    {
+      "batch": 2,
+      "sigdi": true,
+      "vram_tepe_mb": 204,
+      "sure_sn": 6.01,
+      "img_s": 10.6
+    },
+    {
+      "batch": 1,
+      "sigdi": true,
+      "vram_tepe_mb": 144,
+      "sure_sn": 6.34,
+      "img_s": 10.1
+    }
+  ],
+  "onerilen_batch_1920": 16,
+  "not": "HARİCİ (CRPD) DEĞİL; tek CCPD val görüntüsü (720×1160) — CRPD 1920×1080'de süre/VRAM benzer ölçek (Ek F §11.1b). Model çıktısı değer olarak kaydedilmez."
+}

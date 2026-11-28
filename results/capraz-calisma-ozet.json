@@ -1,0 +1,259 @@
+{
+ "not": "S1–S4 ön-kayıtlı birincil testler; GA t-tabanlı, betimsel ek",
+ "satirlar": [
+  {
+   "calisma": "S1",
+   "asama": "onay",
+   "karsilastirma": "B0 (ajan finalisti) − B2 m04",
+   "n": 5,
+   "df": 10,
+   "ort": -0.0010603889745057326,
+   "ga95": [
+    -0.0045088355557963405,
+    0.002388057606784875
+   ],
+   "p": 0.508820523503318,
+   "p_holm": 0.508820523503318,
+   "anlamli": false,
+   "aile": "S1 birincil (onay)"
+  },
+  {
+   "calisma": "S2",
+   "asama": "onay",
+   "karsilastirma": "H2_A",
+   "atlandi": "iki taraf aynı",
+   "aile": "S2 birincil (onay)"
+  },
+  {
+   "calisma": "S2",
+   "asama": "onay",
+   "karsilastirma": "H2_B: baseline_d2k − B2_tune_d2k_m02",
+   "n": 5,
+   "df": 4,
+   "ort": -0.0018858009266347064,
+   "ga95": [
+    -0.003607299060240509,
+    -0.00016430279302890346
+   ],
+   "p": 0.03834834129781607,
+   "p_holm": 0.03834834129781607,
+   "anlamli": false,
+   "aile": "S2 birincil (onay)"
+  },
+  {
+   "calisma": "S2",
+   "asama": "onay",
+   "karsilastirma": "H2_C",
+   "atlandi": "iki taraf aynı",
+   "aile": "S2 birincil (onay)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "onay",
+   "karsilastirma": "H3_A: A3 − baseline_d2kb",
+   "n": 5,
+   "df": 4,
+   "ort": 0.003025037834505895,
+   "ga95": [
+    0.0006546526848351195,
+    0.00539542298417667
+   ],
+   "p": 0.023943487747878717,
+   "p_holm": 0.04788697549575743,
+   "anlamli": true,
+   "aile": "S3 birincil (onay)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "onay",
+   "karsilastirma": "H3_B: A3 − B2_tune_d2kb_m04",
+   "n": 5,
+   "df": 4,
+   "ort": 0.0025529872215731774,
+   "ga95": [
+    0.0016386671304496835,
+    0.0034673073126966713
+   ],
+   "p": 0.0014917353895192676,
+   "p_holm": 0.004475206168557803,
+   "anlamli": true,
+   "aile": "S3 birincil (onay)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "onay",
+   "karsilastirma": "H3_C: A3 − baseline_d2kb",
+   "n": 5,
+   "df": 4,
+   "ort": 0.003025037834505895,
+   "ga95": [
+    0.0006546526848351195,
+    0.00539542298417667
+   ],
+   "p": 0.023943487747878717,
+   "p_holm": 0.04788697549575743,
+   "anlamli": true,
+   "aile": "S3 birincil (onay)"
+  },
+  {
+   "calisma": "S1",
+   "asama": "kilitli test",
+   "karsilastirma": "B2=B2_tune_m04 − B0=baseline_proxy [ccpd2019_test]",
+   "n": 5,
+   "df": 4,
+   "ort": 0.008214481718081035,
+   "ga95": [
+    0.0041064317550123085,
+    0.012322531681149761
+   ],
+   "p": 0.005150757494305547,
+   "p_holm": 0.03605530246013883,
+   "anlamli": true,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S1",
+   "asama": "kilitli test",
+   "karsilastirma": "B2=B2_tune_m04 − B0=baseline_proxy [ccpd2020_test]",
+   "n": 5,
+   "df": 4,
+   "ort": -0.00016893612828849935,
+   "ga95": [
+    -0.016180013655521165,
+    0.015842141398944166
+   ],
+   "p": 0.9780328004930885,
+   "p_holm": 0.9813409804226204,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S2",
+   "asama": "kilitli test",
+   "karsilastirma": "B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2019_test]",
+   "n": 5,
+   "df": 4,
+   "ort": 0.005254360108572387,
+   "ga95": [
+    -0.002611015675268294,
+    0.013119735892413067
+   ],
+   "p": 0.1372294607504559,
+   "p_holm": 0.5489178430018236,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S2",
+   "asama": "kilitli test",
+   "karsilastirma": "B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2020_test]",
+   "n": 5,
+   "df": 4,
+   "ort": 0.023854914043349894,
+   "ga95": [
+    0.007991720807120573,
+    0.039718107279579216
+   ],
+   "p": 0.01397245658307756,
+   "p_holm": 0.08383473949846536,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "kilitli test",
+   "karsilastirma": "A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2019_test]",
+   "n": 5,
+   "df": 4,
+   "ort": -0.006666597181617995,
+   "ga95": [
+    -0.014249449788366883,
+    0.0009162554251308927
+   ],
+   "p": 0.07113474060213587,
+   "p_holm": 0.35567370301067935,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "kilitli test",
+   "karsilastirma": "A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2020_test]",
+   "n": 5,
+   "df": 4,
+   "ort": -0.006767095452430305,
+   "ga95": [
+    -0.03155490669771943,
+    0.01802071579285882
+   ],
+   "p": 0.4906704902113102,
+   "p_holm": 0.9813409804226204,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "kilitli test",
+   "karsilastirma": "A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2019_test]",
+   "n": 5,
+   "df": 4,
+   "ort": -0.01164227437659382,
+   "ga95": [
+    -0.01700572637029149,
+    -0.006278822382896147
+   ],
+   "p": 0.0038197463503569025,
+   "p_holm": 0.03055797080285522,
+   "anlamli": true,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S3",
+   "asama": "kilitli test",
+   "karsilastirma": "A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2020_test]",
+   "n": 5,
+   "df": 4,
+   "ort": -0.020784548149046556,
+   "ga95": [
+    -0.05623720622055747,
+    0.014668109922464364
+   ],
+   "p": 0.1789132828823698,
+   "p_holm": 0.5489178430018236,
+   "anlamli": false,
+   "aile": "K5 kilitli test (Holm m=8)"
+  },
+  {
+   "calisma": "S4",
+   "asama": "dış test (CRPD, 1920)",
+   "karsilastirma": "H4_A: A3_llm_c4_j06 − m04",
+   "n": 10,
+   "df": 9,
+   "ort": 2.9253396831774302e-05,
+   "ga95": [
+    -0.005346177073163716,
+    0.005404683866827264
+   ],
+   "p": 0.9904462376750107,
+   "p_holm": 0.9904462376750107,
+   "anlamli": false,
+   "aile": "S4 birincil (dış test)"
+  },
+  {
+   "calisma": "S4",
+   "asama": "dış test (CRPD, 1920)",
+   "karsilastirma": "H4_B: A3_llm_c4_j06 − B0",
+   "n": 10,
+   "df": 9,
+   "ort": -0.002900937512616231,
+   "ga95": [
+    -0.007120996346279585,
+    0.0013191213210471233
+   ],
+   "p": 0.15435770452576666,
+   "p_holm": 0.30871540905153333,
+   "anlamli": false,
+   "aile": "S4 birincil (dış test)"
+  }
+ ]
+}

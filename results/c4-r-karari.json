@@ -1,0 +1,21 @@
+{
+  "zaman": "2026-10-12T21:21:32",
+  "ek_f_sha256": "262780a7ec4bdd40d8aef0cc4b6238f49332dac2f05868cb826a2ae4a97b8b8c",
+  "run_id": "20261012-172347_baseline_c4_s1",
+  "val_mAP50_95": 0.9801862147388498,
+  "S_bh": 0.9631270734283897,
+  "E_aralik": [
+    0.97737,
+    0.98661
+  ],
+  "E_gecti": true,
+  "fark_val": -3.785261150190955e-06,
+  "fark_S_bh": -2.926571610384343e-06,
+  "tolerans": {
+    "val": 0.0005,
+    "S_bh": 0.001
+  },
+  "yeniden_kullanim": true,
+  "toplam_sn": 2939.9,
+  "karar": "Ç1 B0 s1–s5 ve m04 s1–s5 run'ları yeniden kullanılır (§7.2)"
+}

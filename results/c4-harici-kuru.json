@@ -1,0 +1,37 @@
+{
+  "zaman": "2026-10-12T17:10:13",
+  "kume": {
+    "ad": "crpd_test",
+    "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_crpd_test.yaml",
+    "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\crpd_test.txt",
+    "n": 2502,
+    "sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+    "beklenen": {
+      "goruntu": 2502,
+      "plaka": 4356,
+      "liste": "data/yolo/lists/crpd_test.txt",
+      "liste_sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+      "yaml": "data/yolo/yaml/KILITLI_crpd_test.yaml",
+      "yaml_sha256": "31eb9051d0805fcd4c31a46707148c70438fa5ef74f5696c541ce0890673c526"
+    },
+    "tanim": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/splits/harici_crpd.json",
+    "tanim_sha256": "828250cbab69888a37b3af52c1fb911801301cf19529583eb4e0e34f6d3fb6ba"
+  },
+  "etiket": {
+    "n_goruntu": 2502,
+    "etiket_eksik": 0,
+    "ayristirma_hatasi": 0,
+    "n_kutu": 4356,
+    "hata_ornek": []
+  },
+  "kilit": {
+    "harici_nedeni_liste": "HARİCİ deseni: C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\crpd_test.txt",
+    "harici_nedeni_yaml": "HARİCİ deseni: C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\yaml\\KILITLI_crpd_test.yaml",
+    "dilimleri_coz_test_kilidi_ac_False": "RED",
+    "dilimleri_coz_test_kilidi_ac_True": "RED",
+    "gecti": true
+  },
+  "sorun": [],
+  "gecti": true,
+  "model_uygulandi": false
+}

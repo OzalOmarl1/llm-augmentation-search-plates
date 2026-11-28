@@ -1,0 +1,224 @@
+{
+  "zaman": "2026-10-18T11:14:52",
+  "model_uygulandi": false,
+  "deger_icermez": true,
+  "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/c4-dondurma.json",
+  "dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6",
+  "finalistler": {
+    "A3": "A3_llm_c4_j06",
+    "B2": "m04"
+  },
+  "n_final_model": 30,
+  "best_pt_sha": [
+    {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "durum": "OK"
+    },
+    {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "durum": "OK"
+    },
+    {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "durum": "OK"
+    },
+    {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-062707_A3_llm_c4_j06_s4",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-071435_B2_tune_m04_c4_s6",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-080247_baseline_c4_s6",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-085006_A3_llm_c4_j06_s5",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-093900_B2_tune_m04_c4_s7",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-103231_baseline_c4_s7",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-112441_A3_llm_c4_j06_s6",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-121718_B2_tune_m04_c4_s8",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-130642_baseline_c4_s8",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-135426_A3_llm_c4_j06_s7",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-144221_B2_tune_m04_c4_s9",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-153521_baseline_c4_s9",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-162408_A3_llm_c4_j06_s8",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-171452_B2_tune_m04_c4_s10",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-180334_baseline_c4_s10",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-185120_A3_llm_c4_j06_s9",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-193752_B2_tune_m04_c4_s11",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-202412_baseline_c4_s11",
+      "durum": "OK"
+    },
+    {
+      "run": "20261014-211024_A3_llm_c4_j06_s10",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-030509_B2_tune_m04_c4_s12",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-034916_baseline_c4_s12",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-043224_A3_llm_c4_j06_s11",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-051610_B2_tune_m04_c4_s13",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-060047_baseline_c4_s13",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-064455_A3_llm_c4_j06_s12",
+      "durum": "OK"
+    },
+    {
+      "run": "20261018-073139_A3_llm_c4_j06_s13",
+      "durum": "OK"
+    }
+  ],
+  "k5_ten_alinacak": [
+    "20261009-020216_baseline_proxy_s4",
+    "20261009-024454_baseline_proxy_s5",
+    "20261010-070018_B2_tune_m04_s4",
+    "20261010-074001_B2_tune_m04_s5"
+  ],
+  "yeni_degerlendirilecek": [
+    "20261014-062707_A3_llm_c4_j06_s4",
+    "20261014-071435_B2_tune_m04_c4_s6",
+    "20261014-080247_baseline_c4_s6",
+    "20261014-085006_A3_llm_c4_j06_s5",
+    "20261014-093900_B2_tune_m04_c4_s7",
+    "20261014-103231_baseline_c4_s7",
+    "20261014-112441_A3_llm_c4_j06_s6",
+    "20261014-121718_B2_tune_m04_c4_s8",
+    "20261014-130642_baseline_c4_s8",
+    "20261014-135426_A3_llm_c4_j06_s7",
+    "20261014-144221_B2_tune_m04_c4_s9",
+    "20261014-153521_baseline_c4_s9",
+    "20261014-162408_A3_llm_c4_j06_s8",
+    "20261014-171452_B2_tune_m04_c4_s10",
+    "20261014-180334_baseline_c4_s10",
+    "20261014-185120_A3_llm_c4_j06_s9",
+    "20261014-193752_B2_tune_m04_c4_s11",
+    "20261014-202412_baseline_c4_s11",
+    "20261014-211024_A3_llm_c4_j06_s10",
+    "20261018-030509_B2_tune_m04_c4_s12",
+    "20261018-034916_baseline_c4_s12",
+    "20261018-043224_A3_llm_c4_j06_s11",
+    "20261018-051610_B2_tune_m04_c4_s13",
+    "20261018-060047_baseline_c4_s13",
+    "20261018-064455_A3_llm_c4_j06_s12",
+    "20261018-073139_A3_llm_c4_j06_s13"
+  ],
+  "kumeler": {
+    "ccpd2019_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_test.yaml",
+      "n": 141982,
+      "sha256": "952011422f413306daf66d1335fcb8d4b71ee922f7050dfec04f81df321891fa",
+      "kurulu": true,
+      "alt_kume_n": {
+        "ccpd_blur": 20611,
+        "ccpd_challenge": 50003,
+        "ccpd_db": 10132,
+        "ccpd_fn": 20967,
+        "ccpd_rotate": 10053,
+        "ccpd_tilt": 30216
+      }
+    },
+    "ccpd2020_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_ccpd2020_test.yaml",
+      "n": 5006,
+      "sha256": "172bc2f62b0df75c9dcea461ba25e9acec83817b35452749d691b158d75fcbd0",
+      "kurulu": true,
+      "alt_kume_n": null
+    }
+  },
+  "harici_on_kosul": {
+    "muhur": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/harici/MUHUR.json",
+    "var": true,
+    "sorun": [],
+    "dogrulandi": true,
+    "harici_dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6"
+  },
+  "izin_durumu": {
+    "ek_f": {
+      "sha256": "262780a7ec4bdd40d8aef0cc4b6238f49332dac2f05868cb826a2ae4a97b8b8c",
+      "gecti": true
+    },
+    "ek_d": {
+      "sha256": "3626a98b7ea0b91fb57110a9e1efac2000e6f5ff386a58630ea1103f2ae27edf",
+      "gecti": true
+    }
+  },
+  "kilit_var": false,
+  "c4_muhur_var": false,
+  "sure_tahmini": {
+    "170_img_sn": {
+      "model_basi_sn": 894.6,
+      "toplam_sa": 6.46
+    },
+    "150_img_sn_temkinli": {
+      "model_basi_sn": 1009.9,
+      "toplam_sa": 7.29
+    },
+    "varsayim": "görüntü/model=146988, küme/model=2, model=26, küme başına +15 s yükleme; ilk geçişte labels.cache taraması ek süre getirebilir"
+  },
+  "ayarlar_kaynagi": "onay_degerlendir.ayarlar_kosumdan (K5 ile aynı)",
+  "sorunlar": [],
+  "hazir": true
+}

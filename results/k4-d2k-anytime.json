@@ -1,0 +1,167 @@
+{
+  "ajan": {
+    "satirlar": [
+      {
+        "n": 1,
+        "varyant": "B0",
+        "delta_T": 0.0,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 2,
+        "varyant": "H01_altornek_d2k",
+        "delta_T": 0.000358592909513622,
+        "gecerli": true,
+        "en_iyi": 0.000358592909513622
+      },
+      {
+        "n": 3,
+        "varyant": "H02_motion_d2k",
+        "delta_T": -0.011794292039590093,
+        "gecerli": false,
+        "en_iyi": 0.000358592909513622
+      },
+      {
+        "n": 4,
+        "varyant": "H03_dikey_d2k",
+        "delta_T": -0.00023143385610630007,
+        "gecerli": true,
+        "en_iyi": 0.000358592909513622
+      },
+      {
+        "n": 5,
+        "varyant": "H04_sis_d2k",
+        "delta_T": -0.0003123922328026607,
+        "gecerli": true,
+        "en_iyi": 0.000358592909513622
+      },
+      {
+        "n": 6,
+        "varyant": "H08_doz_H01_d2k",
+        "delta_T": -0.002125956038617871,
+        "gecerli": true,
+        "en_iyi": 0.000358592909513622
+      },
+      {
+        "n": 7,
+        "varyant": "H05_gauss_d2k",
+        "delta_T": -0.004832936525121567,
+        "gecerli": false,
+        "en_iyi": 0.000358592909513622
+      }
+    ],
+    "kesit_5": 0.000358592909513622,
+    "kesit_son": 0.000358592909513622,
+    "n": 7
+  },
+  "B1": {
+    "satirlar": [
+      {
+        "n": 1,
+        "varyant": "B0",
+        "delta_T": 0.0,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 2,
+        "varyant": "B1_rs_k00_d2k",
+        "delta_T": -0.11968577446796758,
+        "gecerli": false,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 3,
+        "varyant": "B1_rs_k01_d2k",
+        "delta_T": -0.1693935610185347,
+        "gecerli": false,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 4,
+        "varyant": "B1_rs_k02_d2k",
+        "delta_T": -0.11413565716861879,
+        "gecerli": false,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 5,
+        "varyant": "B1_rs_k03_d2k",
+        "delta_T": -0.19013359803447777,
+        "gecerli": false,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 6,
+        "varyant": "B1_rs_k04_d2k",
+        "delta_T": -0.14564532842381456,
+        "gecerli": false,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 7,
+        "varyant": "B1_rs_k05_d2k",
+        "delta_T": -0.09009289379724594,
+        "gecerli": false,
+        "en_iyi": 0.0
+      }
+    ],
+    "kesit_5": 0.0,
+    "kesit_son": 0.0,
+    "n": 7
+  },
+  "B2": {
+    "satirlar": [
+      {
+        "n": 1,
+        "varyant": "B0",
+        "delta_T": 0.0,
+        "en_iyi": 0.0
+      },
+      {
+        "n": 2,
+        "varyant": "B2_tune_d2k_m01",
+        "delta_T": 0.00034562364156159875,
+        "gecerli": true,
+        "en_iyi": 0.00034562364156159875
+      },
+      {
+        "n": 3,
+        "varyant": "B2_tune_d2k_m02",
+        "delta_T": 0.0035007704466784584,
+        "gecerli": true,
+        "en_iyi": 0.0035007704466784584
+      },
+      {
+        "n": 4,
+        "varyant": "B2_tune_d2k_m03",
+        "delta_T": -0.07338983531115328,
+        "gecerli": false,
+        "en_iyi": 0.0035007704466784584
+      },
+      {
+        "n": 5,
+        "varyant": "B2_tune_d2k_m04",
+        "delta_T": 0.0016243816123288624,
+        "gecerli": true,
+        "en_iyi": 0.0035007704466784584
+      },
+      {
+        "n": 6,
+        "varyant": "B2_tune_d2k_m05",
+        "delta_T": -0.04743149338121949,
+        "gecerli": false,
+        "en_iyi": 0.0035007704466784584
+      },
+      {
+        "n": 7,
+        "varyant": "B2_tune_d2k_m06",
+        "delta_T": -0.00395161362850166,
+        "gecerli": false,
+        "en_iyi": 0.0035007704466784584
+      }
+    ],
+    "kesit_5": 0.0035007704466784584,
+    "kesit_son": 0.0035007704466784584,
+    "n": 7
+  }
+}

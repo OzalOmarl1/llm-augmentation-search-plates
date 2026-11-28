@@ -1,0 +1,376 @@
+{
+  "calisma": "d2k",
+  "zaman": "2026-10-11T00:42:02",
+  "ikincil_6_2": {
+    "kollar": {
+      "ajan": {
+        "n_politika": 6,
+        "varyantlar": [
+          "H01_altornek_d2k",
+          "H02_motion_d2k",
+          "H03_dikey_d2k",
+          "H04_sis_d2k",
+          "H08_doz_H01_d2k",
+          "H05_gauss_d2k"
+        ],
+        "delta_T": [
+          0.000358592909513622,
+          -0.011794292039590093,
+          -0.00023143385610630007,
+          -0.0003123922328026607,
+          -0.002125956038617871,
+          -0.004832936525121567
+        ],
+        "gecen": 4,
+        "bekleyen": [],
+        "en_kotu": -0.011794292039590093,
+        "ort": -0.003156402963787478,
+        "medyan": -0.001219174135710266
+      },
+      "B1": {
+        "n_politika": 6,
+        "varyantlar": [
+          "B1_rs_k00_d2k",
+          "B1_rs_k01_d2k",
+          "B1_rs_k02_d2k",
+          "B1_rs_k03_d2k",
+          "B1_rs_k04_d2k",
+          "B1_rs_k05_d2k"
+        ],
+        "delta_T": [
+          -0.11968577446796758,
+          -0.1693935610185347,
+          -0.11413565716861879,
+          -0.19013359803447777,
+          -0.14564532842381456,
+          -0.09009289379724594
+        ],
+        "gecen": 0,
+        "bekleyen": [],
+        "en_kotu": -0.19013359803447777,
+        "ort": -0.13818113548510988,
+        "medyan": -0.13266555144589107
+      },
+      "B2": {
+        "n_politika": 6,
+        "varyantlar": [
+          "B2_tune_d2k_m01",
+          "B2_tune_d2k_m02",
+          "B2_tune_d2k_m03",
+          "B2_tune_d2k_m04",
+          "B2_tune_d2k_m05",
+          "B2_tune_d2k_m06"
+        ],
+        "delta_T": [
+          0.00034562364156159875,
+          0.0035007704466784584,
+          -0.07338983531115328,
+          0.0016243816123288624,
+          -0.04743149338121949,
+          -0.00395161362850166
+        ],
+        "gecen": 3,
+        "bekleyen": [],
+        "en_kotu": -0.07338983531115328,
+        "ort": -0.019883694436717586,
+        "medyan": -0.0018029949934700307
+      }
+    },
+    "testler": {
+      "H2_R1": {
+        "test": "tek yönlü tam permütasyon (ortalama farkı, a > b)",
+        "n_a": 6,
+        "n_b": 6,
+        "ort_a": -0.003156402963787478,
+        "ort_b": -0.019883694436717586,
+        "fark": 0.016727291472930107,
+        "permutasyon": 924,
+        "p": 0.2077922077922078,
+        "karsilastirma": "ajan > B2",
+        "p_holm": 0.4155844155844156,
+        "anlamli": false
+      },
+      "H2_R2": {
+        "test": "tek yönlü tam permütasyon (ortalama farkı, a > b)",
+        "n_a": 6,
+        "n_b": 6,
+        "ort_a": -0.003156402963787478,
+        "ort_b": -0.13818113548510988,
+        "fark": 0.1350247325213224,
+        "permutasyon": 924,
+        "p": 0.0010822510822510823,
+        "karsilastirma": "ajan > B1",
+        "p_holm": 0.004329004329004329,
+        "anlamli": true
+      },
+      "H2_R3": {
+        "test": "tek yönlü Fisher kesin testi (a > b)",
+        "tablo": [
+          [
+            4,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "oran_a": 0.6666666666666666,
+        "oran_b": 0.5,
+        "odds_ratio": 2.0,
+        "p": 0.4999999999999999,
+        "karsilastirma": "ajan > B2",
+        "p_holm": 0.4999999999999999,
+        "anlamli": false
+      },
+      "H2_R4": {
+        "test": "tek yönlü Fisher kesin testi (a > b)",
+        "tablo": [
+          [
+            4,
+            2
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "oran_a": 0.6666666666666666,
+        "oran_b": 0.0,
+        "odds_ratio": Infinity,
+        "p": 0.030303030303030304,
+        "karsilastirma": "ajan > B1",
+        "p_holm": 0.09090909090909091,
+        "anlamli": false
+      }
+    },
+    "aile": "ikincil (Ek C §6.2), Holm–Bonferroni α=0.05, tek yönlü",
+    "anlamlilik": "p_holm < 0.05 (§6.2 etki eşiği tanımlamaz)"
+  },
+  "anytime": {
+    "ajan": {
+      "satirlar": [
+        {
+          "n": 1,
+          "varyant": "B0",
+          "delta_T": 0.0,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 2,
+          "varyant": "H01_altornek_d2k",
+          "delta_T": 0.000358592909513622,
+          "gecerli": true,
+          "en_iyi": 0.000358592909513622
+        },
+        {
+          "n": 3,
+          "varyant": "H02_motion_d2k",
+          "delta_T": -0.011794292039590093,
+          "gecerli": false,
+          "en_iyi": 0.000358592909513622
+        },
+        {
+          "n": 4,
+          "varyant": "H03_dikey_d2k",
+          "delta_T": -0.00023143385610630007,
+          "gecerli": true,
+          "en_iyi": 0.000358592909513622
+        },
+        {
+          "n": 5,
+          "varyant": "H04_sis_d2k",
+          "delta_T": -0.0003123922328026607,
+          "gecerli": true,
+          "en_iyi": 0.000358592909513622
+        },
+        {
+          "n": 6,
+          "varyant": "H08_doz_H01_d2k",
+          "delta_T": -0.002125956038617871,
+          "gecerli": true,
+          "en_iyi": 0.000358592909513622
+        },
+        {
+          "n": 7,
+          "varyant": "H05_gauss_d2k",
+          "delta_T": -0.004832936525121567,
+          "gecerli": false,
+          "en_iyi": 0.000358592909513622
+        }
+      ],
+      "kesit_5": 0.000358592909513622,
+      "kesit_son": 0.000358592909513622,
+      "n": 7
+    },
+    "B1": {
+      "satirlar": [
+        {
+          "n": 1,
+          "varyant": "B0",
+          "delta_T": 0.0,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 2,
+          "varyant": "B1_rs_k00_d2k",
+          "delta_T": -0.11968577446796758,
+          "gecerli": false,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 3,
+          "varyant": "B1_rs_k01_d2k",
+          "delta_T": -0.1693935610185347,
+          "gecerli": false,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 4,
+          "varyant": "B1_rs_k02_d2k",
+          "delta_T": -0.11413565716861879,
+          "gecerli": false,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 5,
+          "varyant": "B1_rs_k03_d2k",
+          "delta_T": -0.19013359803447777,
+          "gecerli": false,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 6,
+          "varyant": "B1_rs_k04_d2k",
+          "delta_T": -0.14564532842381456,
+          "gecerli": false,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 7,
+          "varyant": "B1_rs_k05_d2k",
+          "delta_T": -0.09009289379724594,
+          "gecerli": false,
+          "en_iyi": 0.0
+        }
+      ],
+      "kesit_5": 0.0,
+      "kesit_son": 0.0,
+      "n": 7
+    },
+    "B2": {
+      "satirlar": [
+        {
+          "n": 1,
+          "varyant": "B0",
+          "delta_T": 0.0,
+          "en_iyi": 0.0
+        },
+        {
+          "n": 2,
+          "varyant": "B2_tune_d2k_m01",
+          "delta_T": 0.00034562364156159875,
+          "gecerli": true,
+          "en_iyi": 0.00034562364156159875
+        },
+        {
+          "n": 3,
+          "varyant": "B2_tune_d2k_m02",
+          "delta_T": 0.0035007704466784584,
+          "gecerli": true,
+          "en_iyi": 0.0035007704466784584
+        },
+        {
+          "n": 4,
+          "varyant": "B2_tune_d2k_m03",
+          "delta_T": -0.07338983531115328,
+          "gecerli": false,
+          "en_iyi": 0.0035007704466784584
+        },
+        {
+          "n": 5,
+          "varyant": "B2_tune_d2k_m04",
+          "delta_T": 0.0016243816123288624,
+          "gecerli": true,
+          "en_iyi": 0.0035007704466784584
+        },
+        {
+          "n": 6,
+          "varyant": "B2_tune_d2k_m05",
+          "delta_T": -0.04743149338121949,
+          "gecerli": false,
+          "en_iyi": 0.0035007704466784584
+        },
+        {
+          "n": 7,
+          "varyant": "B2_tune_d2k_m06",
+          "delta_T": -0.00395161362850166,
+          "gecerli": false,
+          "en_iyi": 0.0035007704466784584
+        }
+      ],
+      "kesit_5": 0.0035007704466784584,
+      "kesit_son": 0.0035007704466784584,
+      "n": 7
+    }
+  },
+  "birincil_6_1": {
+    "m2": 0.0021,
+    "sd_b0_S_onay": 0.000661572432266516,
+    "m2_taban": 0.0021,
+    "b0_S_onay": {
+      "1": 0.9488052237102664,
+      "2": 0.9497092926648356,
+      "3": 0.9502939444967688,
+      "4": 0.9500128333370742,
+      "5": 0.9504954817397672
+    },
+    "finalistler": {
+      "ajan": "B0",
+      "B1": "B0",
+      "B2": "B2_tune_d2k_m02"
+    },
+    "testler": {
+      "H2_A": {
+        "atlandi": "iki taraf aynı",
+        "ajan": "baseline_d2k",
+        "rakip": "baseline_d2k"
+      },
+      "H2_B": {
+        "test": "eşleştirilmiş t",
+        "n": 5,
+        "df": 4,
+        "ort": -0.0018858009266347064,
+        "sd": 0.001386444429488319,
+        "t": -3.0414338824553835,
+        "p": 0.03834834129781607,
+        "t_c": 2.7764451051977934,
+        "seedler": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "D": [
+          -0.0038384296133116003,
+          -0.0020037357859450378,
+          -0.0009541637754759691,
+          -0.0023993245152259535,
+          -0.00023335094321497163
+        ],
+        "ajan": "baseline_d2k",
+        "rakip": "B2_tune_d2k_m02",
+        "m": 0.0021,
+        "p_holm": 0.03834834129781607,
+        "anlamli": false
+      },
+      "H2_C": {
+        "atlandi": "iki taraf aynı",
+        "ajan": "baseline_d2k",
+        "rakip": "baseline_d2k"
+      }
+    },
+    "aile": "birincil (Ek C §6.1), Holm–Bonferroni α=0.05, iki yönlü"
+  }
+}

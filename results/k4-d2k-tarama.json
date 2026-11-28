@@ -1,0 +1,599 @@
+{
+  "ajan": [
+    {
+      "varyant": "H01_altornek_d2k",
+      "kol": "ajan",
+      "pid": "H01",
+      "sira": "2026-10-10T15:39:56",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": 0.000358592909513622,
+      "deltalar": [
+        0.0025734011036369075,
+        -0.0018562152846096636
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.004325407320237118,
+        "weather_dev_mAP50_95": -0.0036082215012100405,
+        "val_mAP50_95": 0.0006425677700492849
+      },
+      "karar": "ADAY",
+      "neden": "ok",
+      "esik": {
+        "S_bh": 0.020358154878637076,
+        "val_blur_mAP50_95": 0.03592615566818307
+      },
+      "sira_no": 1,
+      "sonuc": "DOĞRULAMAYA"
+    },
+    {
+      "varyant": "H02_motion_d2k",
+      "kol": "ajan",
+      "pid": "H02",
+      "sira": "2026-10-10T16:19:16",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.011794292039590093,
+      "deltalar": [
+        -0.010037899096108971,
+        -0.013550684983071215
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.96311 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.95983 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.95180 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.009368846919843077,
+        "weather_dev_mAP50_95": -0.014219737159337054,
+        "val_mAP50_95": -0.006214341238329757
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.96311 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.95983 < 0.9671410398969705; val_db_mAP50_95 ort 0.95180 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "H03_dikey_d2k",
+      "kol": "ajan",
+      "pid": "H03",
+      "sira": "2026-10-10T17:52:51",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.00023143385610630007,
+      "deltalar": [
+        0.002007552512355293,
+        -0.002470420224567893
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.004422178156917256,
+        "weather_dev_mAP50_95": -0.004885045869129967,
+        "val_mAP50_95": 0.0024294821396778077
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(a) Δ̄_T = -0.00023 ≤ 0",
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "H04_sis_d2k",
+      "kol": "ajan",
+      "pid": "H04",
+      "sira": "2026-10-10T18:29:32",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.0003123922328026607,
+      "deltalar": [
+        0.0013774793235131755,
+        -0.002002263789118497
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.0021147052030752733,
+        "weather_dev_mAP50_95": -0.0027394896686807058,
+        "val_mAP50_95": -0.0002289763798293265
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(a) Δ̄_T = -0.00031 ≤ 0",
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "H08_doz_H01_d2k",
+      "kol": "ajan",
+      "pid": "H08",
+      "sira": "2026-10-10T20:00:52",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.002125956038617871,
+      "deltalar": [
+        -0.0008197723815733804,
+        -0.0034321396956623618
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.0010660522129815608,
+        "weather_dev_mAP50_95": -0.005317964290217303,
+        "val_mAP50_95": 0.0012244799810741114
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(a) Δ̄_T = -0.00213 ≤ 0",
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "H05_gauss_d2k",
+      "kol": "ajan",
+      "pid": "H05",
+      "sira": "2026-10-10T21:16:37",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.004832936525121567,
+      "deltalar": [
+        -0.0024660846416895144,
+        -0.00719978840855362
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_tilt_mAP50_95 ort 0.96604 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.95639 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.0016893483530874276,
+        "weather_dev_mAP50_95": -0.007976524697155762,
+        "val_mAP50_95": -0.0021809034388897697
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_tilt_mAP50_95 ort 0.96604 < 0.9671410398969705; val_db_mAP50_95 ort 0.95639 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    }
+  ],
+  "B1": [
+    {
+      "varyant": "B1_rs_k00_d2k",
+      "kol": "B1",
+      "pid": "k00",
+      "sira": "2026-10-10T15:51:52",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.11968577446796758,
+      "deltalar": [
+        -0.12186858322783811,
+        -0.11750296570809704
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.84020 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.87397 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.83860 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.12303087273709945,
+        "weather_dev_mAP50_95": -0.1163406761988357,
+        "val_mAP50_95": -0.12912540904710224
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.84020 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.87397 < 0.9671410398969705; val_db_mAP50_95 ort 0.83860 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B1_rs_k01_d2k",
+      "kol": "B1",
+      "pid": "k01",
+      "sira": "2026-10-10T16:31:11",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.1693935610185347,
+      "deltalar": [
+        -0.17269093853885265,
+        -0.16609618349821675
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.80460 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.81672 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.80217 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.185825562563113,
+        "weather_dev_mAP50_95": -0.15296155947395645,
+        "val_mAP50_95": -0.16472153224691577
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.80460 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.81672 < 0.9671410398969705; val_db_mAP50_95 ort 0.80217 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B1_rs_k02_d2k",
+      "kol": "B1",
+      "pid": "k02",
+      "sira": "2026-10-10T18:04:44",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.11413565716861879,
+      "deltalar": [
+        -0.10737104766876371,
+        -0.12090026666847387
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.85717 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.88135 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.85267 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.12462905550272635,
+        "weather_dev_mAP50_95": -0.10364225883451128,
+        "val_mAP50_95": -0.1121493952094374
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.85717 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.88135 < 0.9671410398969705; val_db_mAP50_95 ort 0.85267 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B1_rs_k03_d2k",
+      "kol": "B1",
+      "pid": "k03",
+      "sira": "2026-10-10T18:41:32",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.19013359803447777,
+      "deltalar": [
+        -0.18918373159866841,
+        -0.19108346447028712
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.78168 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.75481 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.77702 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.19601593590847521,
+        "weather_dev_mAP50_95": -0.18425126016048032,
+        "val_mAP50_95": -0.18764534023430002
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.78168 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.75481 < 0.9671410398969705; val_db_mAP50_95 ort 0.77702 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B1_rs_k04_d2k",
+      "kol": "B1",
+      "pid": "k04",
+      "sira": "2026-10-10T20:12:47",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.14564532842381456,
+      "deltalar": [
+        -0.13251263500809585,
+        -0.15877802183953327
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.82444 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.82082 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.82673 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.14437894969282056,
+        "weather_dev_mAP50_95": -0.14691170715480872,
+        "val_mAP50_95": -0.14488654550227625
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.82444 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.82082 < 0.9671410398969705; val_db_mAP50_95 ort 0.82673 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B1_rs_k05_d2k",
+      "kol": "B1",
+      "pid": "k05",
+      "sira": "2026-10-10T21:28:30",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.09009289379724594,
+      "deltalar": [
+        -0.07334994935607908,
+        -0.1068358382384128
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.88023 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.91366 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.87195 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.08512995018612307,
+        "weather_dev_mAP50_95": -0.09505583740836893,
+        "val_mAP50_95": -0.08909353241547241
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.88023 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.91366 < 0.9671410398969705; val_db_mAP50_95 ort 0.87195 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    }
+  ],
+  "B2": [
+    {
+      "varyant": "B2_tune_d2k_m01",
+      "kol": "B2",
+      "pid": "m01",
+      "sira": "2026-10-10T16:07:23",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": 0.00034562364156159875,
+      "deltalar": [
+        0.00048114737863369506,
+        0.00021009990448950244
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.0038744381805177475,
+        "weather_dev_mAP50_95": -0.0031831908973946055,
+        "val_mAP50_95": 0.0023265877359613385
+      },
+      "karar": "ADAY",
+      "neden": "ok",
+      "esik": {
+        "S_bh": 0.014071077636705039
+      },
+      "sira_no": 3,
+      "sonuc": "ELENDİ (sıra 3)"
+    },
+    {
+      "varyant": "B2_tune_d2k_m02",
+      "kol": "B2",
+      "pid": "m02",
+      "sira": "2026-10-10T18:17:39",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": 0.0035007704466784584,
+      "deltalar": [
+        0.005131604711444471,
+        0.001869936181912446
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.0060647473436904464,
+        "weather_dev_mAP50_95": 0.0009367935496664148,
+        "val_mAP50_95": 0.0029887201964668986
+      },
+      "karar": "ADAY",
+      "neden": "ok",
+      "esik": {
+        "S_bh": 0.014071077636705039
+      },
+      "sira_no": 1,
+      "sonuc": "DOĞRULAMAYA"
+    },
+    {
+      "varyant": "B2_tune_d2k_m03",
+      "kol": "B2",
+      "pid": "m03",
+      "sira": "2026-10-10T20:26:56",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.07338983531115328,
+      "deltalar": [
+        -0.0837180556298478,
+        -0.06306161499245877
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.89225 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.89920 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.88837 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.06794080405728953,
+        "weather_dev_mAP50_95": -0.07883886656501715,
+        "val_mAP50_95": -0.07706860967689033
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.89225 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.89920 < 0.9671410398969705; val_db_mAP50_95 ort 0.88837 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B2_tune_d2k_m04",
+      "kol": "B2",
+      "pid": "m04",
+      "sira": "2026-10-10T21:40:30",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": 0.0016243816123288624,
+      "deltalar": [
+        0.004623398838829562,
+        -0.0013746356141718374
+      ],
+      "koruma": {
+        "gecti": true,
+        "ihlal": [],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": 0.004318501120354146,
+        "weather_dev_mAP50_95": -0.0010697378956964765,
+        "val_mAP50_95": 0.0028726038324463077
+      },
+      "karar": "ADAY",
+      "neden": "ok",
+      "esik": {
+        "S_bh": 0.014071077636705039
+      },
+      "sira_no": 2,
+      "sonuc": "DOĞRULAMAYA"
+    },
+    {
+      "varyant": "B2_tune_d2k_m05",
+      "kol": "B2",
+      "pid": "m05",
+      "sira": "2026-10-10T22:41:08",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.04743149338121949,
+      "deltalar": [
+        -0.05211273018075857,
+        -0.04275025658168041
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_mAP50_95 ort 0.91905 < 0.9665130929415752",
+          "val_tilt_mAP50_95 ort 0.93266 < 0.9671410398969705",
+          "val_db_mAP50_95 ort 0.91453 < 0.9568848560668024"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.04389950747998389,
+        "weather_dev_mAP50_95": -0.05096347928245515,
+        "val_mAP50_95": -0.05027549305298007
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_mAP50_95 ort 0.91905 < 0.9665130929415752; val_tilt_mAP50_95 ort 0.93266 < 0.9671410398969705; val_db_mAP50_95 ort 0.91453 < 0.9568848560668024",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    },
+    {
+      "varyant": "B2_tune_d2k_m06",
+      "kol": "B2",
+      "pid": "m06",
+      "sira": "2026-10-10T23:06:00",
+      "seedler": [
+        1,
+        2
+      ],
+      "gecici": false,
+      "delta_T": -0.00395161362850166,
+      "deltalar": [
+        -0.0024446595267755278,
+        -0.005458567730227792
+      ],
+      "koruma": {
+        "gecti": false,
+        "ihlal": [
+          "val_tilt_mAP50_95 ort 0.96445 < 0.9671410398969705"
+        ],
+        "boru_hatti_suphesi": false
+      },
+      "ikincil_delta": {
+        "val_blur_mAP50_95": -0.0010845110378676082,
+        "weather_dev_mAP50_95": -0.006818716219135712,
+        "val_mAP50_95": -0.0019523209183434087
+      },
+      "karar": "ÖLDÜR",
+      "neden": "(b) koruma ihlali: val_tilt_mAP50_95 ort 0.96445 < 0.9671410398969705",
+      "incele_bayragi": false,
+      "sonuc": "ÖLDÜR"
+    }
+  ]
+}

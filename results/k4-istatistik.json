@@ -1,0 +1,31 @@
+{
+  "sigma_delta_onay": 0.002447097400724846,
+  "df_havuz": 10,
+  "testler": {
+    "H_B": {
+      "atlandi": "iki finalist aynı (ikisi de B0)"
+    },
+    "H_C": {
+      "test": "havuzlanmış-varyans t",
+      "n": 5,
+      "df": 10,
+      "ort": -0.0010603889745057326,
+      "sigma_D": 0.003460718332553026,
+      "t": -0.6851473023049843,
+      "p": 0.508820523503318,
+      "t_c": 2.2281388519862744,
+      "seedler": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ajan": "baseline_proxy",
+      "rakip": "B2_tune_m04",
+      "m": 0.0021,
+      "p_holm": 0.508820523503318,
+      "anlamli": false
+    }
+  }
+}

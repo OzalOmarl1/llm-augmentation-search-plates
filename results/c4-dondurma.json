@@ -1,0 +1,474 @@
+{
+  "etap": "c4",
+  "calisma": "c4",
+  "zaman": "2026-10-18T08:18:44",
+  "ek_f_sha256": "262780a7ec4bdd40d8aef0cc4b6238f49332dac2f05868cb826a2ae4a97b8b8c",
+  "esik_cekirdek_sha256": "caab7e17ee9a33120ee893441ac71ec1dce567ec52538d85c85de776a01230de",
+  "finalistler": {
+    "A3": "A3_llm_c4_j06",
+    "B2": "m04"
+  },
+  "ayni_politika": false,
+  "kimlik": {
+    "A3_llm_c4_j06": "dc69b497544ff73a6be0f5dedf23459bfe2ac483806d7b60dacc237dd596a9db",
+    "m04": "df555f938df92c3fad8a1787022cb37967a98938b3ca0598f02215da2c5c4cef",
+    "B0": "746864a7ae52144230c892061d992df4445733d1dd74029da5469c500d1b4815"
+  },
+  "final_seedleri": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "final_modeller": {
+    "20261014-062707_A3_llm_c4_j06_s4": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 4,
+      "best_pt_sha256": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54"
+    },
+    "20261014-085006_A3_llm_c4_j06_s5": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 5,
+      "best_pt_sha256": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12"
+    },
+    "20261014-112441_A3_llm_c4_j06_s6": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 6,
+      "best_pt_sha256": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501"
+    },
+    "20261014-135426_A3_llm_c4_j06_s7": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 7,
+      "best_pt_sha256": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b"
+    },
+    "20261014-162408_A3_llm_c4_j06_s8": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 8,
+      "best_pt_sha256": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04"
+    },
+    "20261014-185120_A3_llm_c4_j06_s9": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 9,
+      "best_pt_sha256": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152"
+    },
+    "20261014-211024_A3_llm_c4_j06_s10": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 10,
+      "best_pt_sha256": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493"
+    },
+    "20261018-043224_A3_llm_c4_j06_s11": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 11,
+      "best_pt_sha256": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc"
+    },
+    "20261018-064455_A3_llm_c4_j06_s12": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 12,
+      "best_pt_sha256": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6"
+    },
+    "20261018-073139_A3_llm_c4_j06_s13": {
+      "anahtar": "A3_llm_c4_j06",
+      "roller": [
+        "A3"
+      ],
+      "seed": 13,
+      "best_pt_sha256": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0"
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 4,
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3"
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 5,
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a"
+    },
+    "20261014-071435_B2_tune_m04_c4_s6": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 6,
+      "best_pt_sha256": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165"
+    },
+    "20261014-093900_B2_tune_m04_c4_s7": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 7,
+      "best_pt_sha256": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4"
+    },
+    "20261014-121718_B2_tune_m04_c4_s8": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 8,
+      "best_pt_sha256": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940"
+    },
+    "20261014-144221_B2_tune_m04_c4_s9": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 9,
+      "best_pt_sha256": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403"
+    },
+    "20261014-171452_B2_tune_m04_c4_s10": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 10,
+      "best_pt_sha256": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3"
+    },
+    "20261014-193752_B2_tune_m04_c4_s11": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 11,
+      "best_pt_sha256": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d"
+    },
+    "20261018-030509_B2_tune_m04_c4_s12": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 12,
+      "best_pt_sha256": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213"
+    },
+    "20261018-051610_B2_tune_m04_c4_s13": {
+      "anahtar": "m04",
+      "roller": [
+        "B2"
+      ],
+      "seed": 13,
+      "best_pt_sha256": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7"
+    },
+    "20261009-020216_baseline_proxy_s4": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 4,
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790"
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 5,
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48"
+    },
+    "20261014-080247_baseline_c4_s6": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 6,
+      "best_pt_sha256": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e"
+    },
+    "20261014-103231_baseline_c4_s7": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 7,
+      "best_pt_sha256": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb"
+    },
+    "20261014-130642_baseline_c4_s8": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 8,
+      "best_pt_sha256": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a"
+    },
+    "20261014-153521_baseline_c4_s9": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 9,
+      "best_pt_sha256": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5"
+    },
+    "20261014-180334_baseline_c4_s10": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 10,
+      "best_pt_sha256": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b"
+    },
+    "20261014-202412_baseline_c4_s11": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 11,
+      "best_pt_sha256": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9"
+    },
+    "20261018-034916_baseline_c4_s12": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 12,
+      "best_pt_sha256": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2"
+    },
+    "20261018-060047_baseline_c4_s13": {
+      "anahtar": "B0",
+      "roller": [
+        "B0"
+      ],
+      "seed": 13,
+      "best_pt_sha256": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d"
+    }
+  },
+  "onay_ek_modeller": {
+    "20261013-035309_A3_llm_c4_j03_s1": {
+      "anahtar": "A3_llm_c4_j03",
+      "kol": "A3",
+      "seed": 1,
+      "best_pt_sha256": "9414ef87473918a908d520ec6ec46a92759db1ed166da79ad1f30bcae0d44397"
+    },
+    "20261013-052603_A3_llm_c4_j03_s2": {
+      "anahtar": "A3_llm_c4_j03",
+      "kol": "A3",
+      "seed": 2,
+      "best_pt_sha256": "64740d5026069e9a1c781e8edaf8e51f73b434ca7a0f59fd115cbe010c66c031"
+    },
+    "20261014-000858_A3_llm_c4_j03_s3": {
+      "anahtar": "A3_llm_c4_j03",
+      "kol": "A3",
+      "seed": 3,
+      "best_pt_sha256": "364392d2e4d6060bb8ccd7b03a8eea28ea73ae226b95b5ccfafdbedefc700d58"
+    },
+    "20261013-210023_A3_llm_c4_j06_s1": {
+      "anahtar": "A3_llm_c4_j06",
+      "kol": "A3",
+      "seed": 1,
+      "best_pt_sha256": "18d8d0ec9d99ff91c426c6169d56468af3aedacce9d4a00b878aa3708644e7cf"
+    },
+    "20261013-223426_A3_llm_c4_j06_s2": {
+      "anahtar": "A3_llm_c4_j06",
+      "kol": "A3",
+      "seed": 2,
+      "best_pt_sha256": "1246739cad1e7240f3e418efcfd4db5bde7c639fc32dd9bf4b7c8e8ffc80c80a"
+    },
+    "20261014-014128_A3_llm_c4_j06_s3": {
+      "anahtar": "A3_llm_c4_j06",
+      "kol": "A3",
+      "seed": 3,
+      "best_pt_sha256": "b8c836186d0175d2120800232c0205eedb0ce40df98bb228a5b01538e4d036c7"
+    },
+    "20261009-195425_B2_tune_m04_s1": {
+      "anahtar": "m04",
+      "kol": "B2",
+      "seed": 1,
+      "best_pt_sha256": "d62a8b46d3ff07ed330cde0a200ce81e688eb9c2ebbee7437cfd17ab21b7fd5f"
+    },
+    "20261009-220925_B2_tune_m04_s2": {
+      "anahtar": "m04",
+      "kol": "B2",
+      "seed": 2,
+      "best_pt_sha256": "6c510a98c09b56f0665505b889c157972733ac9ae2542e58ad86cd1385379a56"
+    },
+    "20261010-061922_B2_tune_m04_s3": {
+      "anahtar": "m04",
+      "kol": "B2",
+      "seed": 3,
+      "best_pt_sha256": "5d8e54ca3a575543ab430fc9a68fe8e0c81fa57640300fd83913f8cd6b63bdd9"
+    },
+    "20261013-013059_B2_tune_c4_m02_s1": {
+      "anahtar": "B2_tune_c4_m02",
+      "kol": "B2",
+      "seed": 1,
+      "best_pt_sha256": "cbbd5fa1bcd69836423538441aa19b04d90de2c5bb5a9bbcad5af90c9ddcc496"
+    },
+    "20261013-030315_B2_tune_c4_m02_s2": {
+      "anahtar": "B2_tune_c4_m02",
+      "kol": "B2",
+      "seed": 2,
+      "best_pt_sha256": "2243cbeddf2cbca2fcdd5e7a5ce30c53120ef575480a8035e9e9edde1a183628"
+    },
+    "20261014-005451_B2_tune_c4_m02_s3": {
+      "anahtar": "B2_tune_c4_m02",
+      "kol": "B2",
+      "seed": 3,
+      "best_pt_sha256": "23a915cd67a8b8d5b1277eaa75e45b05d657a469a953724d4ee9e8520cfa8a47"
+    }
+  },
+  "modeller": {
+    "20261014-062707_A3_llm_c4_j06_s4": {
+      "best_pt_sha256": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54"
+    },
+    "20261014-085006_A3_llm_c4_j06_s5": {
+      "best_pt_sha256": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12"
+    },
+    "20261014-112441_A3_llm_c4_j06_s6": {
+      "best_pt_sha256": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501"
+    },
+    "20261014-135426_A3_llm_c4_j06_s7": {
+      "best_pt_sha256": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b"
+    },
+    "20261014-162408_A3_llm_c4_j06_s8": {
+      "best_pt_sha256": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04"
+    },
+    "20261014-185120_A3_llm_c4_j06_s9": {
+      "best_pt_sha256": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152"
+    },
+    "20261014-211024_A3_llm_c4_j06_s10": {
+      "best_pt_sha256": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493"
+    },
+    "20261018-043224_A3_llm_c4_j06_s11": {
+      "best_pt_sha256": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc"
+    },
+    "20261018-064455_A3_llm_c4_j06_s12": {
+      "best_pt_sha256": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6"
+    },
+    "20261018-073139_A3_llm_c4_j06_s13": {
+      "best_pt_sha256": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0"
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3"
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a"
+    },
+    "20261014-071435_B2_tune_m04_c4_s6": {
+      "best_pt_sha256": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165"
+    },
+    "20261014-093900_B2_tune_m04_c4_s7": {
+      "best_pt_sha256": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4"
+    },
+    "20261014-121718_B2_tune_m04_c4_s8": {
+      "best_pt_sha256": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940"
+    },
+    "20261014-144221_B2_tune_m04_c4_s9": {
+      "best_pt_sha256": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403"
+    },
+    "20261014-171452_B2_tune_m04_c4_s10": {
+      "best_pt_sha256": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3"
+    },
+    "20261014-193752_B2_tune_m04_c4_s11": {
+      "best_pt_sha256": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d"
+    },
+    "20261018-030509_B2_tune_m04_c4_s12": {
+      "best_pt_sha256": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213"
+    },
+    "20261018-051610_B2_tune_m04_c4_s13": {
+      "best_pt_sha256": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7"
+    },
+    "20261009-020216_baseline_proxy_s4": {
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790"
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48"
+    },
+    "20261014-080247_baseline_c4_s6": {
+      "best_pt_sha256": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e"
+    },
+    "20261014-103231_baseline_c4_s7": {
+      "best_pt_sha256": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb"
+    },
+    "20261014-130642_baseline_c4_s8": {
+      "best_pt_sha256": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a"
+    },
+    "20261014-153521_baseline_c4_s9": {
+      "best_pt_sha256": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5"
+    },
+    "20261014-180334_baseline_c4_s10": {
+      "best_pt_sha256": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b"
+    },
+    "20261014-202412_baseline_c4_s11": {
+      "best_pt_sha256": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9"
+    },
+    "20261018-034916_baseline_c4_s12": {
+      "best_pt_sha256": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2"
+    },
+    "20261018-060047_baseline_c4_s13": {
+      "best_pt_sha256": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d"
+    },
+    "20261013-035309_A3_llm_c4_j03_s1": {
+      "best_pt_sha256": "9414ef87473918a908d520ec6ec46a92759db1ed166da79ad1f30bcae0d44397"
+    },
+    "20261013-052603_A3_llm_c4_j03_s2": {
+      "best_pt_sha256": "64740d5026069e9a1c781e8edaf8e51f73b434ca7a0f59fd115cbe010c66c031"
+    },
+    "20261014-000858_A3_llm_c4_j03_s3": {
+      "best_pt_sha256": "364392d2e4d6060bb8ccd7b03a8eea28ea73ae226b95b5ccfafdbedefc700d58"
+    },
+    "20261013-210023_A3_llm_c4_j06_s1": {
+      "best_pt_sha256": "18d8d0ec9d99ff91c426c6169d56468af3aedacce9d4a00b878aa3708644e7cf"
+    },
+    "20261013-223426_A3_llm_c4_j06_s2": {
+      "best_pt_sha256": "1246739cad1e7240f3e418efcfd4db5bde7c639fc32dd9bf4b7c8e8ffc80c80a"
+    },
+    "20261014-014128_A3_llm_c4_j06_s3": {
+      "best_pt_sha256": "b8c836186d0175d2120800232c0205eedb0ce40df98bb228a5b01538e4d036c7"
+    },
+    "20261009-195425_B2_tune_m04_s1": {
+      "best_pt_sha256": "d62a8b46d3ff07ed330cde0a200ce81e688eb9c2ebbee7437cfd17ab21b7fd5f"
+    },
+    "20261009-220925_B2_tune_m04_s2": {
+      "best_pt_sha256": "6c510a98c09b56f0665505b889c157972733ac9ae2542e58ad86cd1385379a56"
+    },
+    "20261010-061922_B2_tune_m04_s3": {
+      "best_pt_sha256": "5d8e54ca3a575543ab430fc9a68fe8e0c81fa57640300fd83913f8cd6b63bdd9"
+    },
+    "20261013-013059_B2_tune_c4_m02_s1": {
+      "best_pt_sha256": "cbbd5fa1bcd69836423538441aa19b04d90de2c5bb5a9bbcad5af90c9ddcc496"
+    },
+    "20261013-030315_B2_tune_c4_m02_s2": {
+      "best_pt_sha256": "2243cbeddf2cbca2fcdd5e7a5ce30c53120ef575480a8035e9e9edde1a183628"
+    },
+    "20261014-005451_B2_tune_c4_m02_s3": {
+      "best_pt_sha256": "23a915cd67a8b8d5b1277eaa75e45b05d657a469a953724d4ee9e8520cfa8a47"
+    }
+  },
+  "not": "HARİCİ yalnız final_modeller ile (§11.3); onay final + doğrulamaya girmiş adaylar (§6.5)"
+}

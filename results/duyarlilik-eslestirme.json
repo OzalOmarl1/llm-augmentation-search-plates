@@ -1,0 +1,294 @@
+{
+ "not": "BETİMSEL duyarlılık; ön-kayıtlı kararlar aile içi Holm ile verildi ve değişmez.",
+ "eslestirme": [
+  {
+   "test": "S1 onay: B0 (kart finalisti) − B2 m04",
+   "n": 5,
+   "ort": -0.0010603889745057326,
+   "sd_eslestirilmis": 0.0018233359406688015,
+   "sd_eslestirilmemis": 0.0015852624393361658,
+   "r": -0.3465368081444177,
+   "welch_t": -1.4957156435114405,
+   "welch_p": 0.1779719582233026
+  },
+  {
+   "test": "S2 onay: B0 (kart finalisti) − B2 m02",
+   "n": 5,
+   "ort": -0.0018858009266347064,
+   "sd_eslestirilmis": 0.001386444429488319,
+   "sd_eslestirilmemis": 0.0010348699129761826,
+   "r": -0.8084703283309295,
+   "welch_t": -4.074694810539289,
+   "welch_p": 0.0038154311210103317
+  },
+  {
+   "test": "S3 onay H3_A: A3 − B0",
+   "n": 5,
+   "ort": 0.003025037834505895,
+   "sd_eslestirilmis": 0.001909039122580553,
+   "sd_eslestirilmemis": 0.002001964836737536,
+   "r": 0.1045706958266559,
+   "welch_t": 3.3787757448764038,
+   "welch_p": 0.01345362318219056
+  },
+  {
+   "test": "S3 onay H3_B: A3 − B2",
+   "n": 5,
+   "ort": 0.0025529872215731774,
+   "sd_eslestirilmis": 0.0007363667565832481,
+   "sd_eslestirilmemis": 0.0011348344286178892,
+   "r": 0.7000620355385296,
+   "welch_t": 5.030384018291276,
+   "welch_p": 0.002290946941181901
+  },
+  {
+   "test": "kilitli test C1:B2_vs_B0:ccpd2019_test",
+   "n": 5,
+   "ort": 0.008214481718081035,
+   "sd_eslestirilmis": 0.00330850372484954,
+   "sd_eslestirilmemis": 0.002715247759969808,
+   "r": -0.5214399427700804,
+   "welch_t": 6.764811591912683,
+   "welch_p": 0.0002544425338536446
+  },
+  {
+   "test": "kilitli test C1:B2_vs_B0:ccpd2020_test",
+   "n": 5,
+   "ort": -0.00016893612828849935,
+   "sd_eslestirilmis": 0.012894855251013854,
+   "sd_eslestirilmemis": 0.017772972920103807,
+   "r": 0.6732994613702297,
+   "welch_t": -0.021254331979607556,
+   "welch_p": 0.98381785175154
+  },
+  {
+   "test": "kilitli test C2:B2_vs_B0:ccpd2019_test",
+   "n": 5,
+   "ort": 0.005254360108572387,
+   "sd_eslestirilmis": 0.0063345444461778855,
+   "sd_eslestirilmemis": 0.005045857294742301,
+   "r": -0.592711804370539,
+   "welch_t": 2.328465847275032,
+   "welch_p": 0.05000177567783469
+  },
+  {
+   "test": "kilitli test C2:B2_vs_B0:ccpd2020_test",
+   "n": 5,
+   "ort": 0.023854914043349894,
+   "sd_eslestirilmis": 0.012775753552633875,
+   "sd_eslestirilmemis": 0.024007676015471418,
+   "r": 0.752140981262355,
+   "welch_t": 2.221839771745079,
+   "welch_p": 0.06002552676232051
+  },
+  {
+   "test": "kilitli test C3:A3_vs_B0:ccpd2019_test",
+   "n": 5,
+   "ort": -0.006666597181617995,
+   "sd_eslestirilmis": 0.006107008512543261,
+   "sd_eslestirilmemis": 0.005104860098321388,
+   "r": -0.43215768633076285,
+   "welch_t": -2.9201514222902807,
+   "welch_p": 0.019382386126397238
+  },
+  {
+   "test": "kilitli test C3:A3_vs_B0:ccpd2020_test",
+   "n": 5,
+   "ort": -0.006767095452430305,
+   "sd_eslestirilmis": 0.019963380818923692,
+   "sd_eslestirilmemis": 0.02791101087194912,
+   "r": 0.49857706786326883,
+   "welch_t": -0.5421403585590489,
+   "welch_p": 0.6030722639734746
+  },
+  {
+   "test": "kilitli test C3:A3_vs_B2:ccpd2019_test",
+   "n": 5,
+   "ort": -0.01164227437659382,
+   "sd_eslestirilmis": 0.004319567935815676,
+   "sd_eslestirilmemis": 0.0038953534447624945,
+   "r": -0.2873524713973578,
+   "welch_t": -6.683069274181109,
+   "welch_p": 0.000592597632903241
+  },
+  {
+   "test": "kilitli test C3:A3_vs_B2:ccpd2020_test",
+   "n": 5,
+   "ort": -0.020784548149046556,
+   "sd_eslestirilmis": 0.02855253766139472,
+   "sd_eslestirilmemis": 0.023705856113038017,
+   "r": -0.6032511643981877,
+   "welch_t": -1.96051398950846,
+   "welch_p": 0.10153326818173694
+  },
+  {
+   "test": "S4 dış test H4_A: j06 − π0",
+   "n": 10,
+   "ort": 2.9253396831774302e-05,
+   "sd_eslestirilmis": 0.007514333649580963,
+   "sd_eslestirilmemis": 0.007001449608259148,
+   "r": -0.15304773699649635,
+   "welch_t": 0.013212601455626674,
+   "welch_p": 0.9896057236247224
+  },
+  {
+   "test": "S4 dış test H4_B: j06 − B0",
+   "n": 10,
+   "ort": -0.002900937512616231,
+   "sd_eslestirilmis": 0.0058992354703519285,
+   "sd_eslestirilmemis": 0.006399336117967982,
+   "r": 0.16001437008208644,
+   "welch_t": -1.4335189964367716,
+   "welch_p": 0.17086148793261058
+  }
+ ],
+ "global_holm_15": [
+  [
+   "S1 onay B0 (ajan finalisti) − B2 m04",
+   0.508820523503318,
+   1.0
+  ],
+  [
+   "S2 onay H2_B: baseline_d2k − B2_tune_d2k_m02",
+   0.03834834129781607,
+   0.34513507168034463
+  ],
+  [
+   "S3 onay H3_A: A3 − baseline_d2kb",
+   0.023943487747878717,
+   0.2633783652266659
+  ],
+  [
+   "S3 onay H3_B: A3 − B2_tune_d2kb_m04",
+   0.0014917353895192676,
+   0.022376030842789014
+  ],
+  [
+   "S3 onay H3_C: A3 − baseline_d2kb",
+   0.023943487747878717,
+   0.2633783652266659
+  ],
+  [
+   "S1 kilitli test B2=B2_tune_m04 − B0=baseline_proxy [ccpd2019_test]",
+   0.005150757494305547,
+   0.06695984742597211
+  ],
+  [
+   "S1 kilitli test B2=B2_tune_m04 − B0=baseline_proxy [ccpd2020_test]",
+   0.9780328004930885,
+   1.0
+  ],
+  [
+   "S2 kilitli test B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2019_test]",
+   0.1372294607504559,
+   0.9606062252531913
+  ],
+  [
+   "S2 kilitli test B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2020_test]",
+   0.01397245658307756,
+   0.16766947899693072
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2019_test]",
+   0.07113474060213587,
+   0.569077924817087
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2020_test]",
+   0.4906704902113102,
+   1.0
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2019_test]",
+   0.0038197463503569025,
+   0.053476448904996636
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2020_test]",
+   0.1789132828823698,
+   0.9606062252531913
+  ],
+  [
+   "S4 dış test (CRPD, 1920) H4_A: A3_llm_c4_j06 − m04",
+   0.9904462376750107,
+   1.0
+  ],
+  [
+   "S4 dış test (CRPD, 1920) H4_B: A3_llm_c4_j06 − B0",
+   0.15435770452576666,
+   0.9606062252531913
+  ]
+ ],
+ "global_holm_14_H3C_haric": [
+  [
+   "S1 onay B0 (ajan finalisti) − B2 m04",
+   0.508820523503318,
+   1.0
+  ],
+  [
+   "S2 onay H2_B: baseline_d2k − B2_tune_d2k_m02",
+   0.03834834129781607,
+   0.34513507168034463
+  ],
+  [
+   "S3 onay H3_A: A3 − baseline_d2kb",
+   0.023943487747878717,
+   0.23943487747878717
+  ],
+  [
+   "S3 onay H3_B: A3 − B2_tune_d2kb_m04",
+   0.0014917353895192676,
+   0.020884295453269745
+  ],
+  [
+   "S1 kilitli test B2=B2_tune_m04 − B0=baseline_proxy [ccpd2019_test]",
+   0.005150757494305547,
+   0.06180908993166656
+  ],
+  [
+   "S1 kilitli test B2=B2_tune_m04 − B0=baseline_proxy [ccpd2020_test]",
+   0.9780328004930885,
+   1.0
+  ],
+  [
+   "S2 kilitli test B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2019_test]",
+   0.1372294607504559,
+   0.9606062252531913
+  ],
+  [
+   "S2 kilitli test B2=B2_tune_d2k_m02 − B0=baseline_d2k [ccpd2020_test]",
+   0.01397245658307756,
+   0.15369702241385316
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2019_test]",
+   0.07113474060213587,
+   0.569077924817087
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B0=baseline_d2kb [ccpd2020_test]",
+   0.4906704902113102,
+   1.0
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2019_test]",
+   0.0038197463503569025,
+   0.049656702554639734
+  ],
+  [
+   "S3 kilitli test A3=A3_llm_j06_d2kb − B2=B2_tune_d2kb_m04 [ccpd2020_test]",
+   0.1789132828823698,
+   0.9606062252531913
+  ],
+  [
+   "S4 dış test (CRPD, 1920) H4_A: A3_llm_c4_j06 − m04",
+   0.9904462376750107,
+   1.0
+  ],
+  [
+   "S4 dış test (CRPD, 1920) H4_B: A3_llm_c4_j06 − B0",
+   0.15435770452576666,
+   0.9606062252531913
+  ]
+ ]
+}

@@ -1,0 +1,79 @@
+{
+  "ajan": {
+    "kararlar": [
+      {
+        "varyant": "A3_llm_j05_d2kb",
+        "karar": "TUT",
+        "taze_delta": 0.0018572546901535203,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "ok",
+        "sira": "2026-10-11T20:57:46"
+      },
+      {
+        "varyant": "A3_llm_j06_d2kb",
+        "karar": "TUT",
+        "taze_delta": 0.004180057216488953,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "ok",
+        "sira": "2026-10-11T22:16:48"
+      }
+    ],
+    "finalist": "A3_llm_j06_d2kb",
+    "not": ""
+  },
+  "B1": {
+    "kararlar": [],
+    "finalist": "B0",
+    "not": "TUT yok → finalist B0 (ajan için B-çıkışı sinyali)"
+  },
+  "B2": {
+    "kararlar": [
+      {
+        "varyant": "B2_tune_d2kb_m03",
+        "karar": "TUT",
+        "taze_delta": 0.0024909462229461,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "ok",
+        "sira": "2026-10-11T18:42:48"
+      },
+      {
+        "varyant": "B2_tune_d2kb_m04",
+        "karar": "TUT",
+        "taze_delta": 0.0032593346017149027,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "ok",
+        "sira": "2026-10-11T20:03:06"
+      }
+    ],
+    "finalist": "B2_tune_d2kb_m04",
+    "not": ""
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "etap": "d2k",
+  "calisma": "d2k",
+  "zaman": "2026-10-11T00:22:33",
+  "mod": "B",
+  "finalistler": {
+    "ajan": "B0",
+    "B1": "B0",
+    "B2": "B2_tune_d2k_m02"
+  },
+  "e1_eksik": [],
+  "e1_dusuruldu_gerekce": null,
+  "modeller": {
+    "20261010-143949_baseline_d2k_s1": {
+      "best_pt_sha256": "bb7e022c802e5dd19b267a7a9a5077a9051f1f55b232eb2ff439783bef83e832"
+    },
+    "20261010-145155_baseline_d2k_s2": {
+      "best_pt_sha256": "9718d1bd562bedc30185fa70c83c160d4a0d6c8f8b9a5842f4159b48e66d9c22"
+    },
+    "20261010-150345_baseline_d2k_s3": {
+      "best_pt_sha256": "a49c031cc9b12ab4b2c5b0977fd5d89b4c32fee64103fef7abdd4a3c7661532c"
+    },
+    "20261010-151535_baseline_d2k_s4": {
+      "best_pt_sha256": "678b0d64e9f49c9414cf0aa418e4468edb697c0c4a9d5be0f62483a721f122b0"
+    },
+    "20261010-152726_baseline_d2k_s5": {
+      "best_pt_sha256": "984bae84e5e202f9462a7bf123c8216688afd7e86667d44f649a93d2a6e0a78c"
+    },
+    "20261010-153955_H01_altornek_d2k_s1": {
+      "best_pt_sha256": "a558dc325780641e2049752caf7a189279f2a6f321e5776552958c7740e91e9c"
+    },
+    "20261010-165745_H01_altornek_d2k_s2": {
+      "best_pt_sha256": "c4e34ab8690788508bf9c00ae285dd64b9c9dae8024cb8dd7eb35b9b320e975c"
+    },
+    "20261010-181738_B2_tune_d2k_m02_s1": {
+      "best_pt_sha256": "8304363d07e51289b838fd4f47fe1e78046264e2c4033fb4d4bd204b78c04054"
+    },
+    "20261010-185543_B2_tune_d2k_m02_s2": {
+      "best_pt_sha256": "5173d3b3d66c18b7b9441b4550297cf660823dc50e07b12ac704b55940ce0a79"
+    },
+    "20261010-214028_B2_tune_d2k_m04_s1": {
+      "best_pt_sha256": "6759267b02bd4d82acaefe01ac8c9e27f331ab3d1bd6752e39d8bda0d919b0c5"
+    },
+    "20261010-221624_B2_tune_d2k_m04_s2": {
+      "best_pt_sha256": "2c9afc3651a3c77dca1cdd8715c98afd9527eef73464de66b4f53c8f2e21e2b3"
+    },
+    "20261010-222919_H01_altornek_d2k_s3": {
+      "best_pt_sha256": "319d18c604d8988b853bf743cc00b371938b5c4006225a83f3a991d62375392c"
+    },
+    "20261010-233137_B2_tune_d2k_m02_s3": {
+      "best_pt_sha256": "086959ddbe718f6852f99cce94c96643a6850b348b84d937d5d6e23b89ac0433"
+    },
+    "20261010-234324_B2_tune_d2k_m04_s3": {
+      "best_pt_sha256": "3e4171ce784836e179de12c36293834685b43116e1c08d63fa125da1c88e7ebb"
+    },
+    "20261010-235712_B2_tune_d2k_m02_s4": {
+      "best_pt_sha256": "15e1215edd5ce70e4424f87682a27c8101ccee971f708825556d4e9146f0639d"
+    },
+    "20261011-000900_B2_tune_d2k_m02_s5": {
+      "best_pt_sha256": "c112e64b6c33b03ccbb70fc43ba69d576b0c1f97c700ba126b9eb83b49b4ab95"
+    }
+  }
+}

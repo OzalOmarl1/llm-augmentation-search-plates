@@ -1,0 +1,18 @@
+{
+  "n": 4,
+  "kuyruk": "c4-tur1",
+  "u_olc_sa": 0.8094444444444444,
+  "u_plan_sa": 0.930861111111111,
+  "pay": 1.15,
+  "projeksiyon_ilk_sa": 73.07913888888888,
+  "tavan_sa": 70.0,
+  "u_olc_gt_095": false,
+  "dusme_adimlari": [
+    {
+      "dusen": "D1",
+      "projeksiyon_sa": 61.908805555555546
+    }
+  ],
+  "son_projeksiyon_sa": 61.908805555555546,
+  "not": "Ek F §12.3 tetikleyici 1 (plan, harcanan hariç); tetikleyici 2 (harcanan + kalan) şefte"
+}

@@ -1,0 +1,64 @@
+{
+  "ajan": {
+    "kararlar": [
+      {
+        "varyant": "H01_altornek_d2k",
+        "karar": "ÖLDÜR",
+        "taze_delta": -0.0012736610137409343,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "taze-seed Δ ≤ 0",
+        "sira": "2026-10-10T15:39:56"
+      }
+    ],
+    "finalist": "B0",
+    "not": "TUT yok → finalist B0 (ajan için B-çıkışı sinyali)"
+  },
+  "B1": {
+    "kararlar": [],
+    "finalist": "B0",
+    "not": "TUT yok → finalist B0 (ajan için B-çıkışı sinyali)"
+  },
+  "B2": {
+    "kararlar": [
+      {
+        "varyant": "B2_tune_d2k_m02",
+        "karar": "TUT",
+        "taze_delta": 0.001111136789523015,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "ok",
+        "sira": "2026-10-10T18:17:39"
+      },
+      {
+        "varyant": "B2_tune_d2k_m04",
+        "karar": "ÖLDÜR",
+        "taze_delta": -0.00121197444564769,
+        "taze_seedler": [
+          3
+        ],
+        "koruma3": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "neden": "taze-seed Δ ≤ 0",
+        "sira": "2026-10-10T21:40:30"
+      }
+    ],
+    "finalist": "B2_tune_d2k_m02",
+    "not": ""
+  }
+}
