@@ -1,0 +1,22 @@
+{
+  "run_id": "20261012-171747_c4_p0_olcek_s0",
+  "varyant": "c4_p0_olcek",
+  "seed": "0",
+  "etiket": "Ç4 P0 (Ek F §4.1): Ç1 B0 s1–s5 + m04 s1–s5 best.pt × val_olcek_s0 (eğitim yok; GPU)",
+  "ebeveyn": null,
+  "hipotez": null,
+  "kuyruk": "c4-p0",
+  "asama": 2,
+  "kural": null,
+  "komut": [
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/env/.venv/Scripts/python.exe",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/scripts/c4_p0_olcek.py",
+    "--metrics-out",
+    "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261012-171747_c4_p0_olcek_s0/metrics.json",
+    "--progress-out",
+    "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261012-171747_c4_p0_olcek_s0/progress.json"
+  ],
+  "cwd": "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic",
+  "baslangic": "2026-10-12T17:17:49",
+  "makine": "DESKTOP-NMGM83L"
+}

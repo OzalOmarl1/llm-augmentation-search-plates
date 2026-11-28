@@ -1,0 +1,22 @@
+{
+  "run_id": "20261013-034857_k4_mekanik_kapi_s0",
+  "varyant": "k4_mekanik_kapi",
+  "seed": "0",
+  "etiket": "§11.6 mekanik kapı (c4-tur2; CPU)",
+  "ebeveyn": null,
+  "hipotez": null,
+  "kuyruk": "c4-tur2",
+  "asama": 3,
+  "kural": null,
+  "komut": [
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/env/.venv/Scripts/python.exe",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/scripts/k4_mekanik_kapi.py",
+    "--kuyruk",
+    "c4-tur2",
+    "--run-dir",
+    "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261013-034857_k4_mekanik_kapi_s0"
+  ],
+  "cwd": "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic",
+  "baslangic": "2026-10-13T03:48:57",
+  "makine": "DESKTOP-NMGM83L"
+}
