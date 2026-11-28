@@ -1,0 +1,79 @@
+{
+  "hsv_h": 0.015,
+  "hsv_s": 0.7,
+  "hsv_v": 0.4,
+  "degrees": 0.0,
+  "translate": 0.1,
+  "scale": 0.5,
+  "shear": 0.0,
+  "perspective": 0.0,
+  "fliplr": 0.5,
+  "mosaic": 1.0,
+  "mixup": 0.0,
+  "_surum": "arama_uzayi/2",
+  "_aciklama": "H05 gauss p=0.5 sigma=3",
+  "_politika": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "motion_blur_p": 0.0,
+    "motion_blur_k_max": 11,
+    "gauss_blur_p": 0.5,
+    "gauss_blur_sigma_max": 3.0,
+    "jpeg_p": 0.0,
+    "jpeg_kalite_alt": 40,
+    "dusuk_isik_gama_p": 0.0,
+    "dusuk_isik_gama_max": 2.0,
+    "gurultu_p": 0.0,
+    "gurultu_std_max": 0.08,
+    "alt_ornek_buyut_p": 0.0,
+    "alt_ornek_oran": 0.5,
+    "sis_p": 0.0,
+    "sis_yogunluk_max": 0.5,
+    "dikey_olcek_p": 0.0,
+    "dikey_olcek_oran_max": 1.25
+  },
+  "_ek_aug": {
+    "_surum": "arama_uzayi/2",
+    "motion_blur": {
+      "p": 0.0,
+      "k_max": 11
+    },
+    "gauss_blur": {
+      "p": 0.5,
+      "sigma_max": 3.0
+    },
+    "jpeg": {
+      "p": 0.0,
+      "kalite_alt": 40
+    },
+    "dusuk_isik_gama": {
+      "p": 0.0,
+      "gama_max": 2.0
+    },
+    "gurultu": {
+      "p": 0.0,
+      "std_max": 0.08
+    },
+    "alt_ornek_buyut": {
+      "p": 0.0,
+      "oran": 0.5
+    },
+    "sis": {
+      "p": 0.0,
+      "yogunluk_max": 0.5
+    },
+    "dikey_olcek": {
+      "p": 0.0,
+      "oran_max": 1.25
+    }
+  }
+}

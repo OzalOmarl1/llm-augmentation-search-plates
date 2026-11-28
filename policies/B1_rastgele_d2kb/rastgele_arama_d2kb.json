@@ -1,0 +1,43 @@
+{
+  "olusturma": "2026-10-11T05:32:45",
+  "kol": "B1 rastgele arama — Ç3 (Ek E §3.3) devam politikaları",
+  "orneklem_seed": 0,
+  "uzay_surum": "arama_uzayi/2",
+  "n_akis": 12,
+  "arama_uzayi_sha256": "328b09d6b07ca4dbb5bc325a43df3368979682208903e81f32a2ab5f1ade4931",
+  "akis": "random.Random(0) ile ardışık 12 örnek (rastgele_arama.politikalar_uret); k00–k07 = Ç1 varyantlar/B1_rastgele (yeniden üretim birebir doğrulandı), k06/k07 Ç3'te Ç1 dosyasıyla, k08–k11 bu dizinde. Şef seçmedi.",
+  "politikalar": [
+    {
+      "k": 8,
+      "varyant": "B1_rs_k08_d2kb",
+      "dosya": "politika_08.json",
+      "sha256": "c528af991d867f68c146a2af012b3988d69277b7df48dfa4914edc454a7aaeba",
+      "ek_aug_etkin": true,
+      "ozet": "hsv_h=0.0809 hsv_s=0.7875 hsv_v=0.7312 degrees=8.46 translate=0.8995 scale=0.6014 shear=0.835 perspective=0.000726 fliplr=0.9868 mosaic=0.4018 mixup=0.6785 motion_blur_p=0.1581 gauss_blur_p=0.0071 gauss_blur_sigma_max=2.387 jpeg_p=0.4901 jpeg_kalite_alt=65 dusuk_isik_gama_p=0.2642 dusuk_isik_gama_max=1.376 gurultu_p=0.0595 gurultu_std_max=0.1239 alt_ornek_buyut_p=0.4368 alt_ornek_oran=0.39 sis_p=0.4893 sis_yogunluk_max=0.255 dikey_olcek_p=0.427 dikey_olcek_oran_max=1.229"
+    },
+    {
+      "k": 9,
+      "varyant": "B1_rs_k09_d2kb",
+      "dosya": "politika_09.json",
+      "sha256": "f3c2b512754703267ef84dbeac225ff57ac5b740406cb47751b4b16b3caa4ac9",
+      "ek_aug_etkin": true,
+      "ozet": "hsv_h=0.0081 hsv_s=0.2472 hsv_v=0.4077 degrees=35.655 translate=0.7752 scale=0.1267 shear=5.209 perspective=0.000651 fliplr=0.3471 mosaic=0.8719 mixup=0.2784 motion_blur_p=0.0093 motion_blur_k_max=5 gauss_blur_p=0.1029 gauss_blur_sigma_max=1.149 jpeg_p=0.1574 dusuk_isik_gama_p=0.4692 dusuk_isik_gama_max=2.838 gurultu_p=0.021 gurultu_std_max=0.1399 alt_ornek_buyut_p=0.3507 alt_ornek_oran=0.578 sis_p=0.3562 sis_yogunluk_max=0.696 dikey_olcek_p=0.3201 dikey_olcek_oran_max=1.218"
+    },
+    {
+      "k": 10,
+      "varyant": "B1_rs_k10_d2kb",
+      "dosya": "politika_10.json",
+      "sha256": "8f733aa8f136b72f44dd87358acb6ad3964c1940d3363955916adc5525dd78ab",
+      "ek_aug_etkin": true,
+      "ozet": "hsv_h=0.0538 hsv_s=0.1871 hsv_v=0.5284 degrees=0.4 translate=0.1359 scale=0.3167 shear=7.896 perspective=0.000718 fliplr=0.3383 mosaic=0.6205 mixup=0.0412 motion_blur_p=0.0819 motion_blur_k_max=23 gauss_blur_p=0.1448 gauss_blur_sigma_max=1.487 jpeg_p=0.2742 jpeg_kalite_alt=35 dusuk_isik_gama_p=0.0574 dusuk_isik_gama_max=2.515 gurultu_p=0.4669 gurultu_std_max=0.0693 alt_ornek_buyut_p=0.4285 alt_ornek_oran=0.614 sis_p=0.1513 sis_yogunluk_max=0.66 dikey_olcek_p=0.1496 dikey_olcek_oran_max=1.099"
+    },
+    {
+      "k": 11,
+      "varyant": "B1_rs_k11_d2kb",
+      "dosya": "politika_11.json",
+      "sha256": "35e4b6472fca98bd8323023ca2af39d78176f65015c2000cbc930990b5d95b18",
+      "ek_aug_etkin": true,
+      "ozet": "hsv_h=0.0561 hsv_s=0.4331 hsv_v=0.3034 degrees=35.904 translate=0.7311 scale=0.1181 shear=1.16 perspective=0.000498 fliplr=0.0378 mosaic=0.3351 mixup=0.6871 motion_blur_p=0.0778 motion_blur_k_max=9 gauss_blur_p=0.3134 gauss_blur_sigma_max=1.439 jpeg_p=0.4873 jpeg_kalite_alt=65 dusuk_isik_gama_p=0.0435 dusuk_isik_gama_max=2.654 gurultu_p=0.099 gurultu_std_max=0.0554 alt_ornek_buyut_p=0.1924 alt_ornek_oran=0.299 sis_p=0.2782 sis_yogunluk_max=0.359 dikey_olcek_p=0.4601 dikey_olcek_oran_max=1.405"
+    }
+  ]
+}

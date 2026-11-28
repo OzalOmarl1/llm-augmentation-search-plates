@@ -1,0 +1,96 @@
+{
+  "hsv_h": 0.02904,
+  "hsv_s": 0.634,
+  "hsv_v": 0.0,
+  "degrees": 0.0,
+  "translate": 0.0,
+  "scale": 0.41252,
+  "shear": 5.5547,
+  "perspective": 0.00042,
+  "flipud": 0.36078,
+  "fliplr": 0.15502,
+  "bgr": 0.0,
+  "mosaic": 0.76555,
+  "mixup": 0.0208,
+  "cutmix": 0.0,
+  "copy_paste": 0.0,
+  "close_mosaic": 8,
+  "_surum": "arama_uzayi/3",
+  "_aciklama": "B2 Tuner._mutate m04 (n=9, sigma=0.2, tohum 2; geri beslemeli) — Ç4 B2' (Ek F §5.1; uzay/3, ortak m04 başlangıcı)",
+  "_politika": {
+    "hsv_h": 0.02904,
+    "hsv_s": 0.634,
+    "hsv_v": 0.0,
+    "degrees": 0.0,
+    "translate": 0.0,
+    "scale": 0.41252,
+    "shear": 5.5547,
+    "perspective": 0.00042,
+    "fliplr": 0.15502,
+    "mosaic": 0.76555,
+    "mixup": 0.0208,
+    "motion_blur_p": 0.0,
+    "motion_blur_k_max": 11,
+    "gauss_blur_p": 0.16978,
+    "gauss_blur_sigma_max": 1.49777,
+    "jpeg_p": 0.24031,
+    "jpeg_kalite_alt": 25,
+    "dusuk_isik_gama_p": 0.0,
+    "dusuk_isik_gama_max": 1.88223,
+    "gurultu_p": 0.03741,
+    "gurultu_std_max": 0.04123,
+    "alt_ornek_buyut_p": 0.02759,
+    "alt_ornek_oran": 0.5,
+    "sis_p": 0.0,
+    "sis_yogunluk_max": 0.39943,
+    "dikey_olcek_p": 0.0,
+    "dikey_olcek_oran_max": 1.44295,
+    "flipud": 0.36078,
+    "bgr": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "close_mosaic": 8
+  },
+  "_ek_aug": {
+    "_surum": "arama_uzayi/3",
+    "motion_blur": {
+      "p": 0.0,
+      "k_max": 11
+    },
+    "gauss_blur": {
+      "p": 0.16978,
+      "sigma_max": 1.49777
+    },
+    "jpeg": {
+      "p": 0.24031,
+      "kalite_alt": 25
+    },
+    "dusuk_isik_gama": {
+      "p": 0.0,
+      "gama_max": 1.88223
+    },
+    "gurultu": {
+      "p": 0.03741,
+      "std_max": 0.04123
+    },
+    "alt_ornek_buyut": {
+      "p": 0.02759,
+      "oran": 0.5
+    },
+    "sis": {
+      "p": 0.0,
+      "yogunluk_max": 0.39943
+    },
+    "dikey_olcek": {
+      "p": 0.0,
+      "oran_max": 1.44295
+    }
+  },
+  "_b2_yerel": {
+    "flipud": 0.36078,
+    "bgr": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "close_mosaic": 8
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "hsv_h": 0.01509,
+  "hsv_s": 0.47508,
+  "hsv_v": 0.22255,
+  "degrees": 0.0,
+  "translate": 0.01568,
+  "scale": 0.4552,
+  "shear": 0.0,
+  "perspective": 0.00019,
+  "flipud": 0.30605,
+  "fliplr": 0.28741,
+  "bgr": 0.0,
+  "mosaic": 0.76555,
+  "mixup": 0.06813,
+  "cutmix": 0.01803,
+  "copy_paste": 0.20532,
+  "close_mosaic": 8,
+  "_surum": "arama_uzayi/3",
+  "_aciklama": "B2 Tuner._mutate m03 (n=9, sigma=0.2, tohum 2; geri beslemeli) — Ç4 B2' (Ek F §5.1; uzay/3, ortak m04 başlangıcı)",
+  "_politika": {
+    "hsv_h": 0.01509,
+    "hsv_s": 0.47508,
+    "hsv_v": 0.22255,
+    "degrees": 0.0,
+    "translate": 0.01568,
+    "scale": 0.4552,
+    "shear": 0.0,
+    "perspective": 0.00019,
+    "fliplr": 0.28741,
+    "mosaic": 0.76555,
+    "mixup": 0.06813,
+    "motion_blur_p": 0.0,
+    "motion_blur_k_max": 15,
+    "gauss_blur_p": 0.13849,
+    "gauss_blur_sigma_max": 1.57687,
+    "jpeg_p": 0.24031,
+    "jpeg_kalite_alt": 35,
+    "dusuk_isik_gama_p": 0.08891,
+    "dusuk_isik_gama_max": 2.03608,
+    "gurultu_p": 0.00961,
+    "gurultu_std_max": 0.03603,
+    "alt_ornek_buyut_p": 0.09949,
+    "alt_ornek_oran": 0.57917,
+    "sis_p": 0.0,
+    "sis_yogunluk_max": 0.2,
+    "dikey_olcek_p": 0.05754,
+    "dikey_olcek_oran_max": 1.23587,
+    "flipud": 0.30605,
+    "bgr": 0.0,
+    "cutmix": 0.01803,
+    "copy_paste": 0.20532,
+    "close_mosaic": 8
+  },
+  "_ek_aug": {
+    "_surum": "arama_uzayi/3",
+    "motion_blur": {
+      "p": 0.0,
+      "k_max": 15
+    },
+    "gauss_blur": {
+      "p": 0.13849,
+      "sigma_max": 1.57687
+    },
+    "jpeg": {
+      "p": 0.24031,
+      "kalite_alt": 35
+    },
+    "dusuk_isik_gama": {
+      "p": 0.08891,
+      "gama_max": 2.03608
+    },
+    "gurultu": {
+      "p": 0.00961,
+      "std_max": 0.03603
+    },
+    "alt_ornek_buyut": {
+      "p": 0.09949,
+      "oran": 0.57917
+    },
+    "sis": {
+      "p": 0.0,
+      "yogunluk_max": 0.2
+    },
+    "dikey_olcek": {
+      "p": 0.05754,
+      "oran_max": 1.23587
+    }
+  },
+  "_b2_yerel": {
+    "flipud": 0.30605,
+    "bgr": 0.0,
+    "cutmix": 0.01803,
+    "copy_paste": 0.20532,
+    "close_mosaic": 8
+  }
+}

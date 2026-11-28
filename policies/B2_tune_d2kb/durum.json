@@ -1,0 +1,744 @@
+{
+  "_aciklama": "B2 sürücü durumu — Ç3 D2k-b (varyantlar/B2_tune/surucu.py --calisma d2kb; Ek E §3.1). Elle düzenleme.",
+  "olusturma": "2026-10-11T15:24:14",
+  "surum": "arama_uzayi/2",
+  "operator": "ultralytics Tuner._mutate(n=9, sigma=0.2)",
+  "tohum": 1,
+  "rng_durumu": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 264632717433682328690326545202695749094,
+      "inc": 194290289479364712180083596243593368443
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  },
+  "varyant_onek": "B2_tune_d2kb_m",
+  "rejim": "d2kb",
+  "mod": "B",
+  "calisma": "d2kb",
+  "esikler": {
+    "kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/d2kb-esikler.json",
+    "cekirdek_sha256": "7f0a8e4f783ff2696f506b9f61d498111b4ecbbd9d1d7e88fb3a423d2baacf3e",
+    "S_bh": {
+      "1": 0.9492527435414364,
+      "2": 0.9506569233063223,
+      "3": 0.9470576821866843,
+      "4": 0.950776932815915,
+      "5": 0.9525654088715311
+    },
+    "koruma_alt": {
+      "val_mAP50_95": 0.9685014949709554,
+      "val_tilt_mAP50_95": 0.9665908823729727,
+      "val_db_mAP50_95": 0.9571892967518194
+    },
+    "map50_alt": {
+      "val_mAP50": 0.985,
+      "val_blur_mAP50": 0.985,
+      "val_tilt_mAP50": 0.985,
+      "val_db_mAP50": 0.985,
+      "weather_dev_mAP50": 0.985
+    }
+  },
+  "b0": {
+    "run_id": "20261011-054223_baseline_d2kb_s1",
+    "S_bh": 0.9492527435414364,
+    "dogrulama": "20261011-054223_baseline_d2kb_s1 S_bh=0.94925274 = d2kb-esikler.json S_bh[1] OK",
+    "tune_satiri": {
+      "iteration": 1,
+      "fitness": 0.9492527435414364,
+      "hyperparameters": {
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "degrees": 0.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 11,
+        "gauss_blur_p": 0.0,
+        "gauss_blur_sigma_max": 1.5,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 40,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 2.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.08,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.5,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.5,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "datasets": {
+        "d2kb": {
+          "fitness": 0.9492527435414364,
+          "S_bh": 0.9492527435414364
+        }
+      },
+      "_varyant": "B0"
+    }
+  },
+  "mutasyonlar": [
+    {
+      "j": 1,
+      "varyant": "B2_tune_d2kb_m01",
+      "hyp": {
+        "hsv_h": 0.015,
+        "hsv_s": 0.9,
+        "hsv_v": 0.4,
+        "degrees": 5.96757,
+        "translate": 0.00748,
+        "scale": 0.5,
+        "shear": 0.33493,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "bgr": 0.0,
+        "mosaic": 0.81105,
+        "mixup": 0.0,
+        "cutmix": 0.0191,
+        "copy_paste": 0.00712,
+        "close_mosaic": 9,
+        "motion_blur_p": 0.05937,
+        "motion_blur_k_max": 14.56467,
+        "gauss_blur_p": 0.03208,
+        "gauss_blur_sigma_max": 1.5,
+        "jpeg_p": 0.07317,
+        "jpeg_kalite_alt": 33.98272,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 2.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.08,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.46861,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.5,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m01.json",
+      "sha256": "af47fca2fdae570b05d35bd13c472d8a73a1fd56712c4e9e002f7c3dee8d2be9",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "motion_blur",
+        "gauss_blur",
+        "jpeg"
+      ],
+      "ozet": "hsv_s=0.9 degrees=5.96757 translate=0.00748 shear=0.33493 mosaic=0.81105 motion_blur_p=0.05937 motion_blur_k_max=15 gauss_blur_p=0.03208 jpeg_p=0.07317 jpeg_kalite_alt=35",
+      "onerilme": "2026-10-11T15:24:16",
+      "gecmis_uzunlugu": 1,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur1",
+          "zaman": "2026-10-11T15:24:16",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur1",
+          "zaman": "2026-10-11T15:24:16",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-155105_B2_tune_d2kb_m01_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9181550778442243,
+            "val_blur_mAP50_95": 0.8923154949404468,
+            "weather_dev_mAP50_95": 0.9169904775852803,
+            "val_tilt_mAP50_95": 0.9223713657649382,
+            "val_db_mAP50_95": 0.9169535664316528,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9046529862628636,
+          "sure_sn": 866.0
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-163404_B2_tune_d2kb_m01_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9056337032908024,
+            "val_blur_mAP50_95": 0.8892305041980177,
+            "weather_dev_mAP50_95": 0.9023912700954803,
+            "val_tilt_mAP50_95": 0.9146057537794337,
+            "val_db_mAP50_95": 0.9035881744599195,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.895810887146749,
+          "sure_sn": 802.4
+        }
+      },
+      "uygunluk": 0.0,
+      "delta_T": -0.049722896719073095,
+      "uygunluk_neden": "koruma ihlali: val_mAP50_95 ort 0.91189 < 0.9685014949709554; val_tilt_mAP50_95 ort 0.91849 < 0.9665908823729727; val_db_mAP50_95 ort 0.91027 < 0.9571892967518194"
+    },
+    {
+      "j": 2,
+      "varyant": "B2_tune_d2kb_m02",
+      "hyp": {
+        "hsv_h": 0.01565,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "degrees": 0.0,
+        "translate": 0.254,
+        "scale": 0.47633,
+        "shear": 0.0,
+        "perspective": 0.00024,
+        "flipud": 0.0,
+        "fliplr": 0.32626,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 11.13463,
+        "gauss_blur_p": 0.0,
+        "gauss_blur_sigma_max": 1.14557,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 27.69285,
+        "dusuk_isik_gama_p": 0.06606,
+        "dusuk_isik_gama_max": 2.54423,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.02,
+        "alt_ornek_buyut_p": 0.06119,
+        "alt_ornek_oran": 0.75,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.36352,
+        "dikey_olcek_p": 0.05843,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m02.json",
+      "sha256": "85e662da6a11850c41b91a5e2875168ee08fbe9dd9f7d0452ddfb7db85d9d375",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "hsv_h=0.01565 translate=0.254 scale=0.47633 perspective=0.00024 fliplr=0.32626 dusuk_isik_gama_p=0.06606 dusuk_isik_gama_max=2.54423 alt_ornek_buyut_p=0.06119 alt_ornek_oran=0.75 dikey_olcek_p=0.05843",
+      "onerilme": "2026-10-11T16:51:16",
+      "gecmis_uzunlugu": 2,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur2",
+          "zaman": "2026-10-11T16:51:16",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur2",
+          "zaman": "2026-10-11T16:51:16",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-172139_B2_tune_d2kb_m02_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9634285824820836,
+            "val_blur_mAP50_95": 0.9320547869199143,
+            "weather_dev_mAP50_95": 0.949224945058065,
+            "val_tilt_mAP50_95": 0.9630338701208692,
+            "val_db_mAP50_95": 0.9530823877332866,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9406398659889896,
+          "sure_sn": 768.2
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-180015_B2_tune_d2kb_m02_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9584372828973529,
+            "val_blur_mAP50_95": 0.932719304148488,
+            "weather_dev_mAP50_95": 0.9480223097954262,
+            "val_tilt_mAP50_95": 0.9562261569932542,
+            "val_db_mAP50_95": 0.9499078512142886,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9403708069719572,
+          "sure_sn": 712.1
+        }
+      },
+      "uygunluk": 0.0,
+      "delta_T": -0.009449496943405966,
+      "uygunluk_neden": "koruma ihlali: val_mAP50_95 ort 0.96093 < 0.9685014949709554; val_tilt_mAP50_95 ort 0.95963 < 0.9665908823729727; val_db_mAP50_95 ort 0.95150 < 0.9571892967518194"
+    },
+    {
+      "j": 3,
+      "varyant": "B2_tune_d2kb_m03",
+      "hyp": {
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "degrees": 0.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.47521,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 11.0,
+        "gauss_blur_p": 0.06275,
+        "gauss_blur_sigma_max": 1.5,
+        "jpeg_p": 0.04851,
+        "jpeg_kalite_alt": 41.90297,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 3.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.04413,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.50856,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.51825,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m03.json",
+      "sha256": "1636437d9617a5dde94a0d61ed96e286352c54eaca8df6e19533e43c3b4fddbd",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur",
+        "jpeg"
+      ],
+      "ozet": "fliplr=0.47521 gauss_blur_p=0.06275 jpeg_p=0.04851",
+      "onerilme": "2026-10-11T18:16:05",
+      "gecmis_uzunlugu": 3,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur3",
+          "zaman": "2026-10-11T18:16:05",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur3",
+          "zaman": "2026-10-11T18:16:05",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-184247_B2_tune_d2kb_m03_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9700123165809641,
+            "val_blur_mAP50_95": 0.9462698224929598,
+            "weather_dev_mAP50_95": 0.9554414973318345,
+            "val_tilt_mAP50_95": 0.9679979520607904,
+            "val_db_mAP50_95": 0.9604046204442007,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9508556599123972,
+          "sure_sn": 744.6
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-192150_B2_tune_d2kb_m03_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9704969357571491,
+            "val_blur_mAP50_95": 0.9444639668681696,
+            "weather_dev_mAP50_95": 0.9578002399531899,
+            "val_tilt_mAP50_95": 0.9717683870133106,
+            "val_db_mAP50_95": 0.9611196951034826,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9511321034106797,
+          "sure_sn": 742.3
+        }
+      },
+      "uygunluk": 0.9502917917790954,
+      "delta_T": 0.001039048237659046,
+      "uygunluk_neden": "ok"
+    },
+    {
+      "j": 4,
+      "varyant": "B2_tune_d2kb_m04",
+      "hyp": {
+        "hsv_h": 0.00447,
+        "hsv_s": 0.47239,
+        "hsv_v": 0.49338,
+        "degrees": 0.0,
+        "translate": 0.0,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.47521,
+        "bgr": 0.05191,
+        "mosaic": 1.0,
+        "mixup": 0.15406,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 11.0,
+        "gauss_blur_p": 0.06275,
+        "gauss_blur_sigma_max": 2.40612,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 41.90297,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 2.87227,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.03326,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.53314,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.59291,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.17173
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m04.json",
+      "sha256": "957774089b872666a38786ae5bbc2e588a67ec627bff67ab4d26ed4750a445a1",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur"
+      ],
+      "ozet": "hsv_h=0.00447 hsv_s=0.47239 hsv_v=0.49338 translate=0 fliplr=0.47521 mixup=0.15406 gauss_blur_p=0.06275 gauss_blur_sigma_max=2.40612",
+      "onerilme": "2026-10-11T19:37:51",
+      "gecmis_uzunlugu": 4,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur4",
+          "zaman": "2026-10-11T19:37:51",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur4",
+          "zaman": "2026-10-11T19:37:51",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-200305_B2_tune_d2kb_m04_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9703390491200461,
+            "val_blur_mAP50_95": 0.9466258401509855,
+            "weather_dev_mAP50_95": 0.9526981227072179,
+            "val_tilt_mAP50_95": 0.9711497398755554,
+            "val_db_mAP50_95": 0.9588841080736483,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9496619814291016,
+          "sure_sn": 747.3
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-204046_B2_tune_d2kb_m04_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9672842402920111,
+            "val_blur_mAP50_95": 0.9428283269601003,
+            "weather_dev_mAP50_95": 0.958912187400264,
+            "val_tilt_mAP50_95": 0.9639251333484624,
+            "val_db_mAP50_95": 0.9595004374555627,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.9949649999999999
+          },
+          "S_bh": 0.9508702571801821,
+          "sure_sn": 743.6
+        }
+      },
+      "uygunluk": 0.949564029422199,
+      "delta_T": 0.00031128588076251296,
+      "uygunluk_neden": "ok"
+    },
+    {
+      "j": 5,
+      "varyant": "B2_tune_d2kb_m05",
+      "hyp": {
+        "hsv_h": 0.01052,
+        "hsv_s": 0.54368,
+        "hsv_v": 0.4,
+        "degrees": 1.28639,
+        "translate": 0.23965,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.13254,
+        "fliplr": 0.85408,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 16.70945,
+        "gauss_blur_p": 2e-05,
+        "gauss_blur_sigma_max": 1.66066,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 40.0,
+        "dusuk_isik_gama_p": 0.14252,
+        "dusuk_isik_gama_max": 2.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.08,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.5,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.31804,
+        "dikey_olcek_p": 0.1381,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m05.json",
+      "sha256": "d533897a74d5ecf936dd8dc87e7080694f0ec5f87563f00b2b0ef4f296c52894",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur"
+      ],
+      "ozet": "hsv_h=0.01052 hsv_s=0.54368 degrees=1.28639 translate=0.23965 fliplr=0.85408 gauss_blur_p=2e-05 gauss_blur_sigma_max=1.66066 dusuk_isik_gama_p=0.14252 dikey_olcek_p=0.1381",
+      "onerilme": "2026-10-11T20:57:40",
+      "gecmis_uzunlugu": 5,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur5",
+          "zaman": "2026-10-11T20:57:40",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur5",
+          "zaman": "2026-10-11T20:57:40",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-212308_B2_tune_d2kb_m05_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9372533759994385,
+            "val_blur_mAP50_95": 0.912146737340908,
+            "weather_dev_mAP50_95": 0.9344077306134861,
+            "val_tilt_mAP50_95": 0.9454847693304668,
+            "val_db_mAP50_95": 0.9331152260826296,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9232772339771971,
+          "sure_sn": 735.3
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-220007_B2_tune_d2kb_m05_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9327013231934993,
+            "val_blur_mAP50_95": 0.9048749382194223,
+            "weather_dev_mAP50_95": 0.9270510516772126,
+            "val_tilt_mAP50_95": 0.9356388516413808,
+            "val_db_mAP50_95": 0.9270368766026463,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9159629949483175,
+          "sure_sn": 736.2
+        }
+      },
+      "uygunluk": 0.0,
+      "delta_T": -0.03033471896112211,
+      "uygunluk_neden": "koruma ihlali: val_mAP50_95 ort 0.93498 < 0.9685014949709554; val_tilt_mAP50_95 ort 0.94056 < 0.9665908823729727; val_db_mAP50_95 ort 0.93008 < 0.9571892967518194"
+    },
+    {
+      "j": 6,
+      "varyant": "B2_tune_d2kb_m06",
+      "hyp": {
+        "hsv_h": 0.03219,
+        "hsv_s": 0.64038,
+        "hsv_v": 0.54668,
+        "degrees": 0.0,
+        "translate": 0.1,
+        "scale": 0.40832,
+        "shear": 1.32712,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.46513,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.13984,
+        "cutmix": 0.0,
+        "copy_paste": 0.09006,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.20898,
+        "motion_blur_k_max": 11.0,
+        "gauss_blur_p": 0.00997,
+        "gauss_blur_sigma_max": 1.5,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 41.90297,
+        "dusuk_isik_gama_p": 0.05088,
+        "dusuk_isik_gama_max": 3.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.06114,
+        "alt_ornek_buyut_p": 0.01151,
+        "alt_ornek_oran": 0.658,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.51825,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.23363
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune_d2kb/politika_m06.json",
+      "sha256": "9da52a135930357d6d936013d6be4eac7ea3abf55352c1fb06b5a84ccbb4df52",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "hsv_h=0.03219 hsv_s=0.64038 hsv_v=0.54668 scale=0.40832 shear=1.32712 fliplr=0.46513 mixup=0.13984 motion_blur_p=0.20898 gauss_blur_p=0.00997 dusuk_isik_gama_p=0.05088 dusuk_isik_gama_max=3 alt_ornek_buyut_p=0.01151 alt_ornek_oran=0.658",
+      "onerilme": "2026-10-11T22:16:46",
+      "gecmis_uzunlugu": 6,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-d2kb-tur6",
+          "zaman": "2026-10-11T22:16:46",
+          "neden": "yeni mutasyon"
+        },
+        {
+          "seed": 2,
+          "kuyruk": "k4-d2kb-tur6",
+          "zaman": "2026-10-11T22:16:46",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-224242_B2_tune_d2kb_m06_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9413162551307567,
+            "val_blur_mAP50_95": 0.918205566845864,
+            "weather_dev_mAP50_95": 0.937362609339265,
+            "val_tilt_mAP50_95": 0.9516818302251412,
+            "val_db_mAP50_95": 0.9400667906425969,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9277840880925645,
+          "sure_sn": 743.9
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-232104_B2_tune_d2kb_m06_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9442630463672804,
+            "val_blur_mAP50_95": 0.9191991699678994,
+            "weather_dev_mAP50_95": 0.9388834388378993,
+            "val_tilt_mAP50_95": 0.9570853655018121,
+            "val_db_mAP50_95": 0.9396723419035832,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9290413044028993,
+          "sure_sn": 729.5
+        }
+      },
+      "uygunluk": 0.0,
+      "delta_T": -0.021542137176147447,
+      "uygunluk_neden": "koruma ihlali: val_mAP50_95 ort 0.94279 < 0.9685014949709554; val_tilt_mAP50_95 ort 0.95438 < 0.9665908823729727; val_db_mAP50_95 ort 0.93987 < 0.9571892967518194"
+    }
+  ],
+  "gunluk": [
+    "2026-10-11T15:24:14 baslat (Ç3 d2kb, tohum 1, mod B SABİT): 20261011-054223_baseline_d2kb_s1 S_bh=0.94925274 = d2kb-esikler.json S_bh[1] OK",
+    "2026-10-11T15:24:16 oner → k4-d2kb-tur1: yeni B2_tune_d2kb_m01 seed'ler ['1', '2'] (hsv_s=0.9 degrees=5.96757 translate=0.00748 shear=0.33493 mosaic=0.81105 motion_blur_p=0.05937 motion_blur_k_max=15 gaus)",
+    "2026-10-11T16:47:46 oku: B2_tune_d2kb_m01/s1: TAMAM S_bh=0.90465; B2_tune_d2kb_m01/s2: TAMAM S_bh=0.89581",
+    "2026-10-11T16:51:16 oner → k4-d2kb-tur2: yeni B2_tune_d2kb_m02 seed'ler ['1', '2'] (hsv_h=0.01565 translate=0.254 scale=0.47633 perspective=0.00024 fliplr=0.32626 dusuk_isik_gama_p=0.06606 dusuk_isik_gama)",
+    "2026-10-11T18:12:46 oku: B2_tune_d2kb_m02/s1: TAMAM S_bh=0.94064; B2_tune_d2kb_m02/s2: TAMAM S_bh=0.94037",
+    "2026-10-11T18:16:05 oner → k4-d2kb-tur3: yeni B2_tune_d2kb_m03 seed'ler ['1', '2'] (fliplr=0.47521 gauss_blur_p=0.06275 jpeg_p=0.04851)",
+    "2026-10-11T19:34:29 oku: B2_tune_d2kb_m03/s1: TAMAM S_bh=0.95086; B2_tune_d2kb_m03/s2: TAMAM S_bh=0.95113",
+    "2026-10-11T19:37:51 oner → k4-d2kb-tur4: yeni B2_tune_d2kb_m04 seed'ler ['1', '2'] (hsv_h=0.00447 hsv_s=0.47239 hsv_v=0.49338 translate=0 fliplr=0.47521 mixup=0.15406 gauss_blur_p=0.06275 gauss_blur_sigma)",
+    "2026-10-11T20:54:14 oku: B2_tune_d2kb_m04/s1: TAMAM S_bh=0.94966; B2_tune_d2kb_m04/s2: TAMAM S_bh=0.95087",
+    "2026-10-11T20:57:40 oner → k4-d2kb-tur5: yeni B2_tune_d2kb_m05 seed'ler ['1', '2'] (hsv_h=0.01052 hsv_s=0.54368 degrees=1.28639 translate=0.23965 fliplr=0.85408 gauss_blur_p=2e-05 gauss_blur_sigma_max=1.6)",
+    "2026-10-11T22:13:14 oku: B2_tune_d2kb_m05/s1: TAMAM S_bh=0.92328; B2_tune_d2kb_m05/s2: TAMAM S_bh=0.91596",
+    "2026-10-11T22:16:46 oner → k4-d2kb-tur6: yeni B2_tune_d2kb_m06 seed'ler ['1', '2'] (hsv_h=0.03219 hsv_s=0.64038 hsv_v=0.54668 scale=0.40832 shear=1.32712 fliplr=0.46513 mixup=0.13984 motion_blur_p=0.20898)",
+    "2026-10-11T23:33:28 oku: B2_tune_d2kb_m06/s1: TAMAM S_bh=0.92778; B2_tune_d2kb_m06/s2: TAMAM S_bh=0.92904"
+  ]
+}

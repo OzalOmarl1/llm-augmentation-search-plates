@@ -1,0 +1,133 @@
+{
+  "_aciklama": "B2 sürücü durumu (varyantlar/B2_tune/surucu.py). Elle düzenleme.",
+  "olusturma": "2026-10-08T11:29:28",
+  "surum": "arama_uzayi/2",
+  "operator": "ultralytics Tuner._mutate(n=9, sigma=0.2)",
+  "tohum": 0,
+  "rng_durumu": {
+    "bit_generator": "PCG64",
+    "state": {
+      "state": 162866791589851778908628017844043527576,
+      "inc": 87136372517582989555478159403783844777
+    },
+    "has_uint32": 0,
+    "uinteger": 0
+  },
+  "varyant_onek": "k4_duman_B2_m",
+  "rejim": "duman",
+  "mod": null,
+  "b0": {
+    "run_id": "20261007-170711_baseline_proxy_s1",
+    "S_bh": 0.96313,
+    "dogrulama": "20261007-170711_baseline_proxy_s1 S_bh=0.96312707 → 5 ondalık 0.96313 (§1) OK",
+    "tune_satiri": {
+      "iteration": 1,
+      "fitness": 0.96313,
+      "hyperparameters": {
+        "hsv_h": 0.015,
+        "hsv_s": 0.7,
+        "hsv_v": 0.4,
+        "degrees": 0.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "bgr": 0.0,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.0,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 11,
+        "gauss_blur_p": 0.0,
+        "gauss_blur_sigma_max": 1.5,
+        "jpeg_p": 0.0,
+        "jpeg_kalite_alt": 40,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 2.0,
+        "gurultu_p": 0.0,
+        "gurultu_std_max": 0.08,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.5,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.5,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.25
+      },
+      "datasets": {
+        "proxy": {
+          "fitness": 0.96313,
+          "S_bh": 0.96313
+        }
+      },
+      "_varyant": "B0"
+    }
+  },
+  "mutasyonlar": [
+    {
+      "j": 1,
+      "varyant": "k4_duman_B2_m01",
+      "hyp": {
+        "hsv_h": 0.02582,
+        "hsv_s": 0.73864,
+        "hsv_v": 0.46397,
+        "degrees": 0.0,
+        "translate": 0.1,
+        "scale": 0.5,
+        "shear": 0.0,
+        "perspective": 0.0,
+        "flipud": 0.0,
+        "fliplr": 0.5,
+        "bgr": 0.15626,
+        "mosaic": 1.0,
+        "mixup": 0.0,
+        "cutmix": 0.0,
+        "copy_paste": 0.39205,
+        "close_mosaic": 10,
+        "motion_blur_p": 0.0,
+        "motion_blur_k_max": 12.42952,
+        "gauss_blur_p": 0.0,
+        "gauss_blur_sigma_max": 1.49777,
+        "jpeg_p": 0.06565,
+        "jpeg_kalite_alt": 40.0,
+        "dusuk_isik_gama_p": 0.0,
+        "dusuk_isik_gama_max": 2.0,
+        "gurultu_p": 0.0696,
+        "gurultu_std_max": 0.08,
+        "alt_ornek_buyut_p": 0.0,
+        "alt_ornek_oran": 0.5,
+        "sis_p": 0.0,
+        "sis_yogunluk_max": 0.5,
+        "dikey_olcek_p": 0.0,
+        "dikey_olcek_oran_max": 1.27961
+      },
+      "politika": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/varyantlar/B2_tune/_duman/politika_m01.json",
+      "sha256": "01f9e49c25d134b54b6b9b0eb542404e2ae2e49c598c5378fb9bf1bed46988aa",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02582 hsv_s=0.73864 hsv_v=0.46397 jpeg_p=0.06565 gurultu_p=0.0696",
+      "onerilme": "2026-10-08T11:29:30",
+      "gecmis_uzunlugu": 1,
+      "istekler": [
+        {
+          "seed": 1,
+          "kuyruk": "k4-duman",
+          "zaman": "2026-10-08T11:29:30",
+          "neden": "yeni mutasyon"
+        }
+      ],
+      "sonuclar": {},
+      "uygunluk": null
+    }
+  ],
+  "gunluk": [
+    "2026-10-08T11:29:28 baslat: 20261007-170711_baseline_proxy_s1 S_bh=0.96312707 → 5 ondalık 0.96313 (§1) OK",
+    "2026-10-08T11:29:30 oner → k4-duman: yeni k4_duman_B2_m01 seed'ler ['1'] (hsv_h=0.02582 hsv_s=0.73864 hsv_v=0.46397 jpeg_p=0.06565 gurultu_p=0.0696)"
+  ]
+}
