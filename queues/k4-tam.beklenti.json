@@ -1,0 +1,26 @@
+{
+  "_aciklama": "ÖN-KAYIT (k4-tam; K4 TAM rejim, §4.3/§6.4 + Ek A3). Kuyruk başlatılmadan önce yazıldı (2026-10-10T08:45:38); sonra DEĞİŞTİRİLMEZ (M1). Mekanik kurallar; bilimsel karar k4_karar/onay.",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "TAM 100k×30 (full_s0.yaml) — mekanik: rc, NaN, val_mAP50 ≥ 0.97",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.97,
+          "ust": 1.0,
+          "kaynak": "k3-baseline-v4 aşama 3 ile aynı (literatür 0.980–0.993, tol 0.010)"
+        }
+      ]
+    }
+  }
+}

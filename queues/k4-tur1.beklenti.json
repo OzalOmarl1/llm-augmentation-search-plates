@@ -1,0 +1,57 @@
+{
+  "_aciklama": "ÖN-KAYIT (k4-tur1; K4 proxy, protokol v2 + Ek A). Kuyruk ilk kez başlatılmadan önce yazıldı (2026-10-08T11:29:32); sonra DEĞİŞTİRİLMEZ (M1). Tur 1 (§6.3) + B0 E1 s4/s5 (Ek A2).",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "PROXY 10k×30 (§6.1) — mekanik: rc, NaN, val_mAP50 ≥ 0.5, B0 kurulum çıpası, seed/kol bağlılığı (plasebo yok)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 14
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_proxy",
+          "alt": 0.9,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §1: B0 proxy val_mAP50_95 0.98019/0.98149/0.98250; alt 0.90 = k3-baseline-v4 kaynak alanı (proxy min 0.980 − 0.08 → kurulum hatası sınırı), üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §11.6 mekanik kapı: val_mAP50 ≥ 0.5 (öğrenmiyor/boru hattı kırık sınırı); üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 900,
+          "ust": 9500,
+          "kaynak": "rakip/KURULUM.md + k3-baseline-v3 aşama 2: B0 proxy toplam_sn 2469–2632 (ort 0.714 sa); alt ≈0.35×, üst ≈3.6× (CPU'ya düşüş/takılma teşhisi; ek_aug CPU yükü için +%12 plan payı §6.5 aralığın içinde)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "MEKANİK KAPI satırı (k4_mekanik_kapi.py, CPU) — kendi rc'si kuyruk damgasına yazılır",
+      "kurallar": [
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "_mekanik_kapi": "aşama 3 satırı: M1 rc=0 · M2 NaN yok · M3 val_mAP50≥0.5 · M4 politika sha256 = kayıt · M5 ek_aug.json var ve etkin = politika · M6 plasebo yok · M7 test_/onay_ anahtarı/dilimi yok",
+  "_bilimsel_beklenti": "hipotezler/H0x.md (bant + İNCELE eşiği) ve K4-protokol §4 — koşumdan ÖNCE yazıldı; k4_karar.py tarama/dogrulama uygular"
+}

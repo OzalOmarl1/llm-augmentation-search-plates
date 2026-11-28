@@ -1,0 +1,57 @@
+{
+  "_aciklama": "ÖN-KAYIT (k4-duman; K4 duman 2k×3, workers 4). Kuyruk başlatılmadan önce yazıldı (2026-10-08T11:29:30); sonra DEĞİŞTİRİLMEZ (M1). Amaç: uzay/2'nin 8 ek grubu açıkken kod yolu + CPU maliyeti, B1/B2 politika dosyaları ve B2 sürücüsü geri besleme yolu.",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — kod yolu çalışıyor mu, kollar farklı mı, maliyet makul mü",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "k3-baseline.beklenti.json aşama 1 (≈94 optimizer adımı, 2/3'ü warmup); B0 duman ölçümü 0.884 (orkestrasyon_durumu 15:52)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §11.6 mekanik kapı: val_mAP50 ≥ 0.5 (öğrenmiyor/boru hattı kırık sınırı); üst 1.0 metrik tanımı · B0 duman ölçümü 0.995"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 30,
+          "ust": 1800,
+          "kaynak": "k3 duman 335 s (workers 8); üst sınır 1800 s ≈ 5.4× (ek_aug 8 grup CPU yükü: sis 12, motion 16, dikey 5, alt_ornek 4 ms/görüntü, teklif notu) + CPU'ya düşüş teşhisi"
+        },
+        {
+          "tur": "sure_orani",
+          "referans": "k4_duman_B0",
+          "en_cok": 4.0
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "MEKANİK KAPI satırı (k4_mekanik_kapi.py, CPU)",
+      "kurallar": [
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "_mekanik_kapi": "aşama 2 satırı: M1–M7 (k4_mekanik_kapi.py)"
+}
