@@ -1,0 +1,71 @@
+{
+ "yontem": "aynı plaka dizisi koşullu aday daraltma + sha1 (salt-okur, scratchpad)",
+ "hashlenen": 49617,
+ "sure_sn": 6.0,
+ "val_aday": 19442,
+ "weather_aday": 2344,
+ "val_test_bayt_ozdes_val_goruntusu": 1177,
+ "weather_test_bayt_ozdes": 110,
+ "val_kirli_test_alt_kume": {
+  "ccpd_fn": 389,
+  "ccpd_tilt": 124,
+  "ccpd_db": 202,
+  "ccpd_blur": 377,
+  "ccpd_rotate": 118
+ },
+ "weather_kirli_test_alt_kume": {
+  "ccpd_fn": 43,
+  "ccpd_blur": 60,
+  "ccpd_rotate": 5,
+  "ccpd_tilt": 4,
+  "ccpd_db": 1
+ },
+ "val_test_bayt_ozdes_test_giris": 1210,
+ "listeler": {
+  "proxy_val_s0": {
+   "n": 2000,
+   "test_ile_bayt_ozdes": 29
+  },
+  "val5k_s0": {
+   "n": 5000,
+   "test_ile_bayt_ozdes": 60
+  },
+  "val_sec_s0": {
+   "n": 10000,
+   "test_ile_bayt_ozdes": 119
+  },
+  "val_tilt_s0": {
+   "n": 2000,
+   "test_ile_bayt_ozdes": 61
+  },
+  "val_blur_s0": {
+   "n": 2000,
+   "test_ile_bayt_ozdes": 106
+  },
+  "val_db_s0": {
+   "n": 2000,
+   "test_ile_bayt_ozdes": 82
+  },
+  "weather_dev_s0": {
+   "n": 2000,
+   "test_ile_bayt_ozdes": 23
+  },
+  "val_tilt(tam)": {
+   "n": 11108,
+   "test_ile_bayt_ozdes": 342
+  },
+  "val_blur(tam)": {
+   "n": 10701,
+   "test_ile_bayt_ozdes": 496
+  },
+  "val_db(tam)": {
+   "n": 10274,
+   "test_ile_bayt_ozdes": 429
+  },
+  "weather_dev(tam)": {
+   "n": 9999,
+   "test_ile_bayt_ozdes": 110
+  }
+ },
+ "proxy_train_s0_test_ile_bayt_ozdes": null
+}

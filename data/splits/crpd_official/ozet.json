@@ -1,0 +1,35 @@
+{
+ "single": {
+  "goruntu": 1070,
+  "etiket": 1070,
+  "etiketsiz_goruntu": 0,
+  "disk_eslesme": true,
+  "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\crpd_official\\single_test.txt",
+  "sha256": "f99635e1747d7f84403d8234d8de504596ff985e821b04523c97b282cc8c0c31",
+  "zip_merkez_dizin_sha256": "733a360991ce465d75e6f1ed8255cd12bddd5f920209e743103a8e8d66530164",
+  "zip_boyut": 13947768531,
+  "zip_last_modified": "Mon, 27 Jun 2022 07:48:17 GMT"
+ },
+ "double": {
+  "goruntu": 1102,
+  "etiket": 1102,
+  "etiketsiz_goruntu": 0,
+  "disk_eslesme": true,
+  "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\crpd_official\\double_test.txt",
+  "sha256": "4429ed3b3b9b313fb27601a7b9e9c0005a22364300205e0a0e42c637f79459f3",
+  "zip_merkez_dizin_sha256": "465c787bf8a08a7f25c6ca8763688eb47c2558230ff0a726787cfd481ef9eaec",
+  "zip_boyut": 4264198895,
+  "zip_last_modified": "Thu, 10 Mar 2022 14:32:26 GMT"
+ },
+ "multi": {
+  "goruntu": 335,
+  "etiket": 335,
+  "etiketsiz_goruntu": 0,
+  "disk_eslesme": true,
+  "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\crpd_official\\multi_test.txt",
+  "sha256": "1792047f33d2493bd2f015529c3fe02a3220804a4152c3f07002b902aa97d38a",
+  "zip_merkez_dizin_sha256": "15891f9ae5cb8c649d1b2b19120074d801aa6e029d66f0f777aa6c45602b222c",
+  "zip_boyut": 1106543684,
+  "zip_last_modified": "Thu, 10 Mar 2022 14:43:36 GMT"
+ }
+}

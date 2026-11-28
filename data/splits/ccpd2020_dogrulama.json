@@ -1,0 +1,141 @@
+{
+ "zaman": "2026-10-08T12:18:15",
+ "ham_kok": "C:\\Users\\SLCONV~1\\Desktop\\YZMAKA~1\\DENEY_~1\\2-5-AG~1\\data\\raw\\ccpd2020\\CCPD2020",
+ "resmi_liste_sha256": {
+  "train": "c968d6e05ebbdad07350f206d00c0554d277cbaf9c96c9acd1771ac264ae1df0",
+  "val": "1321abe4648c6cf662bccb34465be2126f3a796f99714b488fb7f4d9aae6a357",
+  "test": "250d4c9315871dbc271be2856f2d0d1978e541dabd84753298f7516a8d2ef357"
+ },
+ "bolumler": {
+  "train": {
+   "jpg": 5769,
+   "ayristirilamayan": 0,
+   "ayristirilamayan_ornek": [],
+   "plaka_uzunlugu": {
+    "8": 5769
+   },
+   "plaka_cozulemeyen": 0,
+   "plaka_O_iceren": 0,
+   "benzersiz_plaka": 1913,
+   "il_dagilimi": {
+    "皖": 5573,
+    "沪": 115,
+    "苏": 50,
+    "粤": 14,
+    "浙": 11,
+    "鄂": 2,
+    "鲁": 2,
+    "宁": 1
+   },
+   "ucuncu_karakter": {
+    "D": 5220,
+    "F": 540,
+    "0": 8,
+    "9": 1
+   },
+   "boyut_dagilimi": {
+    "720x1160": 5769
+   },
+   "bbox_goruntu_disi": 1,
+   "kose_goruntu_disi": 1,
+   "kose_sirasi_readme_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "bbox_zarf_iou": {
+    "n": 5769,
+    "medyan": 1.0,
+    "p10": 1.0,
+    "p1": 1.0,
+    "min": 1.0,
+    "ortalama": 1.0,
+    "iou_lt_0.75": 0,
+    "iou_lt_0.9": 0,
+    "iou_eq_1": 5769
+   }
+  },
+  "val": {
+   "jpg": 1001,
+   "ayristirilamayan": 0,
+   "ayristirilamayan_ornek": [],
+   "plaka_uzunlugu": {
+    "8": 1001
+   },
+   "plaka_cozulemeyen": 0,
+   "plaka_O_iceren": 0,
+   "benzersiz_plaka": 678,
+   "il_dagilimi": {
+    "皖": 965,
+    "沪": 18,
+    "苏": 9,
+    "浙": 9
+   },
+   "ucuncu_karakter": {
+    "D": 875,
+    "F": 126
+   },
+   "boyut_dagilimi": {
+    "720x1160": 1001
+   },
+   "bbox_goruntu_disi": 0,
+   "kose_goruntu_disi": 0,
+   "kose_sirasi_readme_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "bbox_zarf_iou": {
+    "n": 1001,
+    "medyan": 1.0,
+    "p10": 1.0,
+    "p1": 1.0,
+    "min": 1.0,
+    "ortalama": 1.0,
+    "iou_lt_0.75": 0,
+    "iou_lt_0.9": 0,
+    "iou_eq_1": 1001
+   }
+  },
+  "test": {
+   "jpg": 5006,
+   "ayristirilamayan": 0,
+   "ayristirilamayan_ornek": [],
+   "plaka_uzunlugu": {
+    "8": 5006
+   },
+   "plaka_cozulemeyen": 0,
+   "plaka_O_iceren": 0,
+   "benzersiz_plaka": 1850,
+   "il_dagilimi": {
+    "皖": 4835,
+    "苏": 125,
+    "沪": 18,
+    "粤": 8,
+    "贵": 5,
+    "浙": 5,
+    "鲁": 3,
+    "湘": 3
+   },
+   "ucuncu_karakter": {
+    "D": 4260,
+    "F": 739,
+    "0": 7
+   },
+   "boyut_dagilimi": {
+    "720x1160": 5006
+   },
+   "bbox_goruntu_disi": 2,
+   "kose_goruntu_disi": 2,
+   "kose_sirasi_readme_disi": 6,
+   "bbox_kose_farki_gt3px": 0,
+   "bbox_zarf_iou": {
+    "n": 5006,
+    "medyan": 1.0,
+    "p10": 1.0,
+    "p1": 1.0,
+    "min": 1.0,
+    "ortalama": 1.0,
+    "iou_lt_0.75": 0,
+    "iou_lt_0.9": 0,
+    "iou_eq_1": 5006
+   }
+  }
+ },
+ "toplam_jpg": 11776,
+ "sure_sn": 1.4
+}

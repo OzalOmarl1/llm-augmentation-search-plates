@@ -1,0 +1,605 @@
+{
+ "zaman": "2026-10-12T16:06:59",
+ "kaynak": "yalnız etiket dosyaları + başlık boyutu; model tahmini YOK",
+ "crpd": {
+  "crpd_test_single": {
+   "goruntu": 1067,
+   "plaka": 1067,
+   "plaka_per_goruntu": 1.0,
+   "cozunurluk": {
+    "1920x1080": 787,
+    "1600x1200": 280
+   },
+   "cozunurluk_cesit": 2,
+   "n": 1067,
+   "goreli_alan": {
+    "p1": 0.001042,
+    "p10": 0.001753,
+    "p25": 0.002125,
+    "p50": 0.002581,
+    "p75": 0.003332,
+    "p90": 0.004634,
+    "p99": 0.007885
+   },
+   "w640_px": {
+    "p1": 26.67,
+    "p10": 34.67,
+    "p25": 38.33,
+    "p50": 42.67,
+    "p75": 48.67,
+    "p90": 58.4,
+    "p99": 73.33
+   },
+   "h640_px": {
+    "p1": 9.6,
+    "p10": 12.0,
+    "p25": 13.33,
+    "p50": 15.0,
+    "p75": 17.33,
+    "p90": 21.2,
+    "p99": 30.0
+   },
+   "coco640": {
+    "kucuk_lt32kare": 898,
+    "orta": 169,
+    "buyuk_ge96kare": 0
+   },
+   "coco640_oran": {
+    "kucuk": 0.8416,
+    "orta": 0.1584,
+    "buyuk": 0.0
+   },
+   "h640_lt8px": 3,
+   "h640_lt8px_oran": 0.0028,
+   "uc_oran": {
+    "kucuk_lt_p5": 1.0,
+    "buyuk_gt_p95": 0.0
+   }
+  },
+  "crpd_test_double": {
+   "goruntu": 1101,
+   "plaka": 2202,
+   "plaka_per_goruntu": 2.0,
+   "cozunurluk": {
+    "1920x1080": 836,
+    "1600x1200": 265
+   },
+   "cozunurluk_cesit": 2,
+   "n": 2202,
+   "goreli_alan": {
+    "p1": 0.000618,
+    "p10": 0.000937,
+    "p25": 0.001301,
+    "p50": 0.001962,
+    "p75": 0.00253,
+    "p90": 0.003139,
+    "p99": 0.004956
+   },
+   "w640_px": {
+    "p1": 20.33,
+    "p10": 25.0,
+    "p25": 30.0,
+    "p50": 37.0,
+    "p75": 42.33,
+    "p90": 47.6,
+    "p99": 60.33
+   },
+   "h640_px": {
+    "p1": 7.33,
+    "p10": 9.0,
+    "p25": 10.67,
+    "p50": 12.8,
+    "p75": 15.0,
+    "p90": 16.8,
+    "p99": 23.0
+   },
+   "coco640": {
+    "kucuk_lt32kare": 2138,
+    "orta": 64,
+    "buyuk_ge96kare": 0
+   },
+   "coco640_oran": {
+    "kucuk": 0.9709,
+    "orta": 0.0291,
+    "buyuk": 0.0
+   },
+   "h640_lt8px": 85,
+   "h640_lt8px_oran": 0.0386,
+   "uc_oran": {
+    "kucuk_lt_p5": 1.0,
+    "buyuk_gt_p95": 0.0
+   }
+  },
+  "crpd_test_multi": {
+   "goruntu": 334,
+   "plaka": 1087,
+   "plaka_per_goruntu": 3.254,
+   "cozunurluk": {
+    "1920x1080": 247,
+    "1600x1200": 87
+   },
+   "cozunurluk_cesit": 2,
+   "n": 1087,
+   "goreli_alan": {
+    "p1": 0.000513,
+    "p10": 0.000764,
+    "p25": 0.000986,
+    "p50": 0.001508,
+    "p75": 0.002219,
+    "p90": 0.002809,
+    "p99": 0.004343
+   },
+   "w640_px": {
+    "p1": 18.33,
+    "p10": 22.67,
+    "p25": 25.67,
+    "p50": 32.0,
+    "p75": 39.33,
+    "p90": 44.4,
+    "p99": 54.0
+   },
+   "h640_px": {
+    "p1": 6.4,
+    "p10": 8.33,
+    "p25": 9.33,
+    "p50": 11.67,
+    "p75": 14.0,
+    "p90": 16.0,
+    "p99": 20.0
+   },
+   "coco640": {
+    "kucuk_lt32kare": 1070,
+    "orta": 17,
+    "buyuk_ge96kare": 0
+   },
+   "coco640_oran": {
+    "kucuk": 0.9844,
+    "orta": 0.0156,
+    "buyuk": 0.0
+   },
+   "h640_lt8px": 96,
+   "h640_lt8px_oran": 0.0883,
+   "uc_oran": {
+    "kucuk_lt_p5": 1.0,
+    "buyuk_gt_p95": 0.0
+   }
+  },
+  "crpd_test": {
+   "goruntu": 2502,
+   "plaka": 4356,
+   "plaka_per_goruntu": 1.741,
+   "cozunurluk": {
+    "1920x1080": 1870,
+    "1600x1200": 632
+   },
+   "cozunurluk_cesit": 2,
+   "n": 4356,
+   "goreli_alan": {
+    "p1": 0.000594,
+    "p10": 0.000925,
+    "p25": 0.001331,
+    "p50": 0.002066,
+    "p75": 0.002654,
+    "p90": 0.003403,
+    "p99": 0.006337
+   },
+   "w640_px": {
+    "p1": 19.67,
+    "p10": 24.67,
+    "p25": 30.33,
+    "p50": 38.0,
+    "p75": 43.33,
+    "p90": 49.33,
+    "p99": 66.8
+   },
+   "h640_px": {
+    "p1": 7.0,
+    "p10": 9.0,
+    "p25": 11.0,
+    "p50": 13.2,
+    "p75": 15.33,
+    "p90": 18.0,
+    "p99": 24.8
+   },
+   "coco640": {
+    "kucuk_lt32kare": 4106,
+    "orta": 250,
+    "buyuk_ge96kare": 0
+   },
+   "coco640_oran": {
+    "kucuk": 0.9426,
+    "orta": 0.0574,
+    "buyuk": 0.0
+   },
+   "h640_lt8px": 184,
+   "h640_lt8px_oran": 0.0422,
+   "uc_oran": {
+    "kucuk_lt_p5": 1.0,
+    "buyuk_gt_p95": 0.0
+   }
+  }
+ },
+ "ccpd": {
+  "ccpd2019_train": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\train.txt",
+   "n": 100000,
+   "goreli_alan": {
+    "p1": 0.008331,
+    "p10": 0.01611,
+    "p25": 0.022311,
+    "p50": 0.030937,
+    "p75": 0.042349,
+    "p90": 0.055132,
+    "p99": 0.083491
+   },
+   "w640_px": {
+    "p1": 73.38,
+    "p10": 101.52,
+    "p25": 118.62,
+    "p50": 139.59,
+    "p75": 163.31,
+    "p90": 187.59,
+    "p99": 244.41
+   },
+   "h640_px": {
+    "p1": 28.14,
+    "p10": 38.62,
+    "p25": 45.79,
+    "p50": 55.17,
+    "p75": 66.76,
+    "p90": 80.55,
+    "p99": 111.45
+   },
+   "coco640": {
+    "kucuk_lt32kare": 12,
+    "orta": 63169,
+    "buyuk_ge96kare": 36819
+   },
+   "coco640_oran": {
+    "kucuk": 0.0001,
+    "orta": 0.6317,
+    "buyuk": 0.3682
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.0498,
+    "buyuk_gt_p95": 0.05
+   }
+  },
+  "ccpd2019_blur": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_blur.txt",
+   "n": 20611,
+   "goreli_alan": {
+    "p1": 0.004009,
+    "p10": 0.007483,
+    "p25": 0.015086,
+    "p50": 0.025278,
+    "p75": 0.037153,
+    "p90": 0.050694,
+    "p99": 0.087425
+   },
+   "w640_px": {
+    "p1": 49.1,
+    "p10": 67.86,
+    "p25": 96.0,
+    "p50": 124.69,
+    "p75": 150.62,
+    "p90": 176.0,
+    "p99": 236.69
+   },
+   "h640_px": {
+    "p1": 19.31,
+    "p10": 27.59,
+    "p25": 38.62,
+    "p50": 50.76,
+    "p75": 62.9,
+    "p90": 77.24,
+    "p99": 110.34
+   },
+   "coco640": {
+    "kucuk_lt32kare": 216,
+    "orta": 14948,
+    "buyuk_ge96kare": 5447
+   },
+   "coco640_oran": {
+    "kucuk": 0.0105,
+    "orta": 0.7252,
+    "buyuk": 0.2643
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.2107,
+    "buyuk_gt_p95": 0.0425
+   }
+  },
+  "ccpd2019_challenge": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_challenge.txt",
+   "n": 50003,
+   "goreli_alan": {
+    "p1": 0.003677,
+    "p10": 0.006058,
+    "p25": 0.010848,
+    "p50": 0.018186,
+    "p75": 0.024875,
+    "p90": 0.032854,
+    "p99": 0.057621
+   },
+   "w640_px": {
+    "p1": 45.24,
+    "p10": 59.03,
+    "p25": 76.14,
+    "p50": 97.1,
+    "p75": 116.41,
+    "p90": 133.52,
+    "p99": 174.9
+   },
+   "h640_px": {
+    "p1": 18.76,
+    "p10": 25.38,
+    "p25": 34.21,
+    "p50": 45.24,
+    "p75": 56.83,
+    "p90": 70.07,
+    "p99": 100.97
+   },
+   "coco640": {
+    "kucuk_lt32kare": 816,
+    "orta": 45766,
+    "buyuk_ge96kare": 3421
+   },
+   "coco640_oran": {
+    "kucuk": 0.0163,
+    "orta": 0.9153,
+    "buyuk": 0.0684
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.3122,
+    "buyuk_gt_p95": 0.0063
+   }
+  },
+  "ccpd2019_db": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_db.txt",
+   "n": 10132,
+   "goreli_alan": {
+    "p1": 0.006034,
+    "p10": 0.016703,
+    "p25": 0.024171,
+    "p50": 0.035872,
+    "p75": 0.05236,
+    "p90": 0.072642,
+    "p99": 0.128649
+   },
+   "w640_px": {
+    "p1": 59.59,
+    "p10": 96.55,
+    "p25": 118.62,
+    "p50": 144.0,
+    "p75": 173.79,
+    "p90": 209.1,
+    "p99": 293.52
+   },
+   "h640_px": {
+    "p1": 24.28,
+    "p10": 40.28,
+    "p25": 49.1,
+    "p50": 61.79,
+    "p75": 78.9,
+    "p90": 98.76,
+    "p99": 146.76
+   },
+   "coco640": {
+    "kucuk_lt32kare": 9,
+    "orta": 5142,
+    "buyuk_ge96kare": 4981
+   },
+   "coco640_oran": {
+    "kucuk": 0.0009,
+    "orta": 0.5075,
+    "buyuk": 0.4916
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.0594,
+    "buyuk_gt_p95": 0.1515
+   }
+  },
+  "ccpd2019_fn": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_fn.txt",
+   "n": 20967,
+   "goreli_alan": {
+    "p1": 0.00318,
+    "p10": 0.00467,
+    "p25": 0.005987,
+    "p50": 0.075951,
+    "p75": 0.090704,
+    "p90": 0.112538,
+    "p99": 0.211695
+   },
+   "w640_px": {
+    "p1": 42.48,
+    "p10": 52.97,
+    "p25": 60.14,
+    "p50": 161.66,
+    "p75": 226.76,
+    "p90": 271.45,
+    "p99": 371.86
+   },
+   "h640_px": {
+    "p1": 17.66,
+    "p10": 21.52,
+    "p25": 25.38,
+    "p50": 87.17,
+    "p75": 115.86,
+    "p90": 144.0,
+    "p99": 189.24
+   },
+   "coco640": {
+    "kucuk_lt32kare": 866,
+    "orta": 7516,
+    "buyuk_ge96kare": 12585
+   },
+   "coco640_oran": {
+    "kucuk": 0.0413,
+    "orta": 0.3585,
+    "buyuk": 0.6002
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.3998,
+    "buyuk_gt_p95": 0.6002
+   }
+  },
+  "ccpd2019_rotate": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_rotate.txt",
+   "n": 10053,
+   "goreli_alan": {
+    "p1": 0.011225,
+    "p10": 0.023006,
+    "p25": 0.031278,
+    "p50": 0.042529,
+    "p75": 0.055603,
+    "p90": 0.070122,
+    "p99": 0.116928
+   },
+   "w640_px": {
+    "p1": 57.93,
+    "p10": 83.86,
+    "p25": 97.1,
+    "p50": 114.76,
+    "p75": 133.52,
+    "p90": 151.17,
+    "p99": 196.97
+   },
+   "h640_px": {
+    "p1": 46.9,
+    "p10": 67.86,
+    "p25": 80.0,
+    "p50": 93.79,
+    "p75": 107.59,
+    "p90": 121.93,
+    "p99": 158.9
+   },
+   "coco640": {
+    "kucuk_lt32kare": 1,
+    "orta": 3605,
+    "buyuk_ge96kare": 6447
+   },
+   "coco640_oran": {
+    "kucuk": 0.0001,
+    "orta": 0.3586,
+    "buyuk": 0.6413
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.0151,
+    "buyuk_gt_p95": 0.1463
+   }
+  },
+  "ccpd2019_tilt": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd_official\\ccpd_tilt.txt",
+   "n": 30216,
+   "goreli_alan": {
+    "p1": 0.012608,
+    "p10": 0.024986,
+    "p25": 0.033693,
+    "p50": 0.046499,
+    "p75": 0.062805,
+    "p90": 0.081944,
+    "p99": 0.142766
+   },
+   "w640_px": {
+    "p1": 56.28,
+    "p10": 83.31,
+    "p25": 98.76,
+    "p50": 119.72,
+    "p75": 144.55,
+    "p90": 169.38,
+    "p99": 235.59
+   },
+   "h640_px": {
+    "p1": 51.86,
+    "p10": 70.62,
+    "p25": 82.21,
+    "p50": 97.1,
+    "p75": 115.31,
+    "p90": 135.72,
+    "p99": 179.86
+   },
+   "coco640": {
+    "kucuk_lt32kare": 1,
+    "orta": 9062,
+    "buyuk_ge96kare": 21153
+   },
+   "coco640_oran": {
+    "kucuk": 0.0,
+    "orta": 0.2999,
+    "buyuk": 0.7001
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.011,
+    "buyuk_gt_p95": 0.2411
+   }
+  },
+  "ccpd2020_test": {
+   "kaynak": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\splits\\ccpd2020_official\\test.txt",
+   "n": 5006,
+   "goreli_alan": {
+    "p1": 0.006539,
+    "p10": 0.011528,
+    "p25": 0.037931,
+    "p50": 0.043337,
+    "p75": 0.049373,
+    "p90": 0.061328,
+    "p99": 0.099042
+   },
+   "w640_px": {
+    "p1": 64.55,
+    "p10": 89.93,
+    "p25": 171.59,
+    "p50": 194.21,
+    "p75": 215.72,
+    "p90": 248.83,
+    "p99": 309.52
+   },
+   "h640_px": {
+    "p1": 23.72,
+    "p10": 33.1,
+    "p25": 50.21,
+    "p50": 55.17,
+    "p75": 61.24,
+    "p90": 73.38,
+    "p99": 109.24
+   },
+   "coco640": {
+    "kucuk_lt32kare": 27,
+    "orta": 1047,
+    "buyuk_ge96kare": 3932
+   },
+   "coco640_oran": {
+    "kucuk": 0.0054,
+    "orta": 0.2091,
+    "buyuk": 0.7855
+   },
+   "h640_lt8px": 0,
+   "h640_lt8px_oran": 0.0,
+   "uc_oran": {
+    "kucuk_lt_p5": 0.1173,
+    "buyuk_gt_p95": 0.0861
+   }
+  }
+ },
+ "ccpd_eksik_liste": [],
+ "uc_esik_ccpd2019_train": {
+  "p5": 0.013000478927203065,
+  "p95": 0.06367456896551724
+ }
+}

@@ -1,0 +1,865 @@
+{
+  "_aciklama": "A3 (geri beslemeli LLM ajanı) sürücü durumu — varyantlar/A3_llm/surucu_a3.py (Ek E §3.2). Elle düzenleme.",
+  "calisma": "d2kb",
+  "ek_e_sha256": "10b44acd90494a6f2cdf4be68ed438db207510cf2d115ed4af1005869085537a",
+  "model": "claude-opus-5-5",
+  "olusturma": "2026-10-11T06:45:59",
+  "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+  "esik_cekirdek_sha256": "7f0a8e4f783ff2696f506b9f61d498111b4ecbbd9d1d7e88fb3a423d2baacf3e",
+  "turlar": {
+    "1": {
+      "j": 1,
+      "varyant": "A3_llm_j01_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j01_istem.md",
+      "istem_sha256": "e6f4adbdaa95b14c7a3010217c760c108f7d6c7a33f76b1d9df5c25a78a781c6",
+      "istem_zaman": "2026-10-11T06:45:59",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T15:24:08",
+          "yanit": "varyantlar/A3_llm/turlar/j01_yanit.md",
+          "yanit_sha256": "3d6c27f6ba75d5f70bf012bb7f28c059b208e92d32f0e315da79452bb9834e07",
+          "arac": "varyantlar/A3_llm/turlar/j01_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j01.json",
+        "sha256": "b4e85870c0f1cc67ed25623c8b5d1698c82c07d52d5b63033397cc69c9a7dd0f",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.5,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 1.0,
+          "mixup": 0.0,
+          "motion_blur_p": 0.2,
+          "motion_blur_k_max": 11,
+          "gauss_blur_p": 0.15,
+          "gauss_blur_sigma_max": 1.5,
+          "jpeg_p": 0.1,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.05,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.05,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.15,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.15,
+          "sis_yogunluk_max": 0.5,
+          "dikey_olcek_p": 0.1,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "motion_blur_p=0.2 gauss_blur_p=0.15 jpeg_p=0.1 dusuk_isik_gama_p=0.05 dusuk_isik_gama_max=1.8 gurultu_p=0.05 gurultu_std_max=0.06 alt_ornek_buyut_p=0.15 sis_p=0.15 dikey_olcek_p=0.1 dikey_olcek_oran_max=1.15",
+        "zaman": "2026-10-11T15:24:08",
+        "yanit_sha256": "3d6c27f6ba75d5f70bf012bb7f28c059b208e92d32f0e315da79452bb9834e07",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-152421_A3_llm_j01_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9678340266110382,
+            "val_blur_mAP50_95": 0.9418763643723154,
+            "weather_dev_mAP50_95": 0.9523023023307504,
+            "val_tilt_mAP50_95": 0.9685294442952606,
+            "val_db_mAP50_95": 0.9582646371645446,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9470893333515329
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-160534_A3_llm_j01_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9706828379227744,
+            "val_blur_mAP50_95": 0.944309980238238,
+            "weather_dev_mAP50_95": 0.9551558044491655,
+            "val_tilt_mAP50_95": 0.9678324213828837,
+            "val_db_mAP50_95": 0.9614001415376581,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9497328923437017
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          -0.002163410189903514,
+          -0.0009240309626206145
+        ],
+        "delta_T": -0.0015437205762620643,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": false
+      }
+    },
+    "2": {
+      "j": 2,
+      "varyant": "A3_llm_j02_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j02_istem.md",
+      "istem_sha256": "ab6aa866b466f4b84eb6528451ec2ed17ebbe3eaad7a6120ea07fcfc300f588c",
+      "istem_zaman": "2026-10-11T16:47:54",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T16:51:14",
+          "yanit": "varyantlar/A3_llm/turlar/j02_yanit.md",
+          "yanit_sha256": "3d32062e93fa8fbb9b0159ea7584483292f1a598011b7b8040a1e60adaf29473",
+          "arac": "varyantlar/A3_llm/turlar/j02_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j02.json",
+        "sha256": "04bfb7a4769a3b7a2d362b6dfec3181bb103e5fa809b0560253eecbc3e997de0",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.5,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 1.0,
+          "mixup": 0.0,
+          "motion_blur_p": 0.1,
+          "motion_blur_k_max": 9,
+          "gauss_blur_p": 0.08,
+          "gauss_blur_sigma_max": 1.2,
+          "jpeg_p": 0.0,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.0,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.0,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.08,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.12,
+          "sis_yogunluk_max": 0.45,
+          "dikey_olcek_p": 0.15,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "motion_blur_p=0.1 motion_blur_k_max=9 gauss_blur_p=0.08 gauss_blur_sigma_max=1.2 alt_ornek_buyut_p=0.08 sis_p=0.12 sis_yogunluk_max=0.45 dikey_olcek_p=0.15 dikey_olcek_oran_max=1.15",
+        "zaman": "2026-10-11T16:51:14",
+        "yanit_sha256": "3d32062e93fa8fbb9b0159ea7584483292f1a598011b7b8040a1e60adaf29473",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-165120_A3_llm_j02_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9690727882626055,
+            "val_blur_mAP50_95": 0.9420735273958541,
+            "weather_dev_mAP50_95": 0.9532920579805936,
+            "val_tilt_mAP50_95": 0.9666351705796126,
+            "val_db_mAP50_95": 0.9599829154537828,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9476827926882239
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-173430_A3_llm_j02_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9704568121748631,
+            "val_blur_mAP50_95": 0.9437622567601325,
+            "weather_dev_mAP50_95": 0.9564444593143684,
+            "val_tilt_mAP50_95": 0.9692342304834745,
+            "val_db_mAP50_95": 0.9626215563965616,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9501033580372504
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          -0.0015699508532125428,
+          -0.0005535652690719095
+        ],
+        "delta_T": -0.0010617580611422262,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": false
+      }
+    },
+    "3": {
+      "j": 3,
+      "varyant": "A3_llm_j03_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j03_istem.md",
+      "istem_sha256": "15e4ceb24f3881fa4d1ceb5d1a9fc952e019e61b73016dd9d1ad94f0af83a8b8",
+      "istem_zaman": "2026-10-11T18:12:46",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T18:16:03",
+          "yanit": "varyantlar/A3_llm/turlar/j03_yanit.md",
+          "yanit_sha256": "d67c8f0f7a88309cdc2d6954fd033d57efa807e517ceadc185e1fb57c9a8ae6f",
+          "arac": "varyantlar/A3_llm/turlar/j03_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j03.json",
+        "sha256": "ece52812a98df552f61fbd16569d1a7f82a6a67f0619b23d0702bf07887c8598",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.4,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 0.6,
+          "mixup": 0.0,
+          "motion_blur_p": 0.0,
+          "motion_blur_k_max": 9,
+          "gauss_blur_p": 0.0,
+          "gauss_blur_sigma_max": 1.2,
+          "jpeg_p": 0.0,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.0,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.0,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.0,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.0,
+          "sis_yogunluk_max": 0.45,
+          "dikey_olcek_p": 0.0,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "scale=0.4 mosaic=0.6",
+        "zaman": "2026-10-11T18:16:03",
+        "yanit_sha256": "d67c8f0f7a88309cdc2d6954fd033d57efa807e517ceadc185e1fb57c9a8ae6f",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-181605_A3_llm_j03_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9714128646460054,
+            "val_blur_mAP50_95": 0.9470284205780886,
+            "weather_dev_mAP50_95": 0.9552692515438377,
+            "val_tilt_mAP50_95": 0.9686071383915088,
+            "val_db_mAP50_95": 0.9597047388823409,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9511488360609631
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-185514_A3_llm_j03_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9713349335683299,
+            "val_blur_mAP50_95": 0.944170511420538,
+            "weather_dev_mAP50_95": 0.9587221299085995,
+            "val_tilt_mAP50_95": 0.9698897276329899,
+            "val_db_mAP50_95": 0.9600140517671036,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9514463206645687
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          0.0018960925195267153,
+          0.0007893973582463465
+        ],
+        "delta_T": 0.001342744938886531,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": true
+      }
+    },
+    "4": {
+      "j": 4,
+      "varyant": "A3_llm_j04_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j04_istem.md",
+      "istem_sha256": "783c4dc331db5901fdaa47a8b996e3377cf9f0db7e54ef43c92942e3e7354bd1",
+      "istem_zaman": "2026-10-11T19:34:29",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T19:37:49",
+          "yanit": "varyantlar/A3_llm/turlar/j04_yanit.md",
+          "yanit_sha256": "bec96fa78f40ce85cebe7c2e865c29333d676daa6c2e39acd6d4231297bf773a",
+          "arac": "varyantlar/A3_llm/turlar/j04_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j04.json",
+        "sha256": "176c92458f987168a7275a8849bf4d4900ca3b56f1b50d59af1bd7534a7b7199",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.35,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 0.35,
+          "mixup": 0.0,
+          "motion_blur_p": 0.0,
+          "motion_blur_k_max": 9,
+          "gauss_blur_p": 0.0,
+          "gauss_blur_sigma_max": 1.2,
+          "jpeg_p": 0.0,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.0,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.0,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.0,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.0,
+          "sis_yogunluk_max": 0.45,
+          "dikey_olcek_p": 0.0,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "scale=0.35 mosaic=0.35",
+        "zaman": "2026-10-11T19:37:49",
+        "yanit_sha256": "bec96fa78f40ce85cebe7c2e865c29333d676daa6c2e39acd6d4231297bf773a",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-193752_A3_llm_j04_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9708716056250803,
+            "val_blur_mAP50_95": 0.9451162407682059,
+            "weather_dev_mAP50_95": 0.9567459932651078,
+            "val_tilt_mAP50_95": 0.9697955834878007,
+            "val_db_mAP50_95": 0.9596435845070881,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.9509311170166568
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-201535_A3_llm_j04_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9734194271433989,
+            "val_blur_mAP50_95": 0.9457085233787575,
+            "weather_dev_mAP50_95": 0.9584059260741103,
+            "val_tilt_mAP50_95": 0.9731547678766175,
+            "val_db_mAP50_95": 0.9626372294101863,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.952057224726434
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          0.0016783734752203738,
+          0.0014003014201116049
+        ],
+        "delta_T": 0.0015393374476659893,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": true
+      }
+    },
+    "5": {
+      "j": 5,
+      "varyant": "A3_llm_j05_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j05_istem.md",
+      "istem_sha256": "c32dbc0144e8c209ac9113243dde45e30a56b03a77998f82dd421b260967c44b",
+      "istem_zaman": "2026-10-11T20:54:17",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T20:57:38",
+          "yanit": "varyantlar/A3_llm/turlar/j05_yanit.md",
+          "yanit_sha256": "00fd10f43548b90eb8ceb6a7c143880a8e7696595d8e3d153d94fae59cc117e3",
+          "arac": "varyantlar/A3_llm/turlar/j05_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j05.json",
+        "sha256": "fd9349869d16a66c8f1833e20cef3985b0af8b4ecbc08e06e58b134ad9f3f077",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.3,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 0.2,
+          "mixup": 0.0,
+          "motion_blur_p": 0.0,
+          "motion_blur_k_max": 9,
+          "gauss_blur_p": 0.0,
+          "gauss_blur_sigma_max": 1.2,
+          "jpeg_p": 0.0,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.0,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.0,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.0,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.0,
+          "sis_yogunluk_max": 0.45,
+          "dikey_olcek_p": 0.0,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "scale=0.3 mosaic=0.2",
+        "zaman": "2026-10-11T20:57:38",
+        "yanit_sha256": "00fd10f43548b90eb8ceb6a7c143880a8e7696595d8e3d153d94fae59cc117e3",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-205745_A3_llm_j05_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.972727985853618,
+            "val_blur_mAP50_95": 0.948056792812826,
+            "weather_dev_mAP50_95": 0.957865304494234,
+            "val_tilt_mAP50_95": 0.9739181367251828,
+            "val_db_mAP50_95": 0.9637832218838078,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.95296104865353
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-213526_A3_llm_j05_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9721693183506959,
+            "val_blur_mAP50_95": 0.9457842510131782,
+            "weather_dev_mAP50_95": 0.9590413823193178,
+            "val_tilt_mAP50_95": 0.9715795132651243,
+            "val_db_mAP50_95": 0.9607158822776144,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.952412816666248
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          0.003708305112093635,
+          0.0017558933599256532
+        ],
+        "delta_T": 0.002732099236009644,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": true
+      }
+    },
+    "6": {
+      "j": 6,
+      "varyant": "A3_llm_j06_d2kb",
+      "istem": "varyantlar/A3_llm/turlar/j06_istem.md",
+      "istem_sha256": "facd3647c39c242ab547f684718edd3422655a0ca5dd70b5d4882348f5535da6",
+      "istem_zaman": "2026-10-11T22:13:14",
+      "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+      "hata_analizi_sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "denetim": {
+        "gecti": true,
+        "genel_ihlal": [],
+        "hata_analizi_ihlal": [],
+        "hata_analizi_istisnasi": {
+          "kaynak": "sonuclar/hata-analizi.md",
+          "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+          "bayt_bayt_ayni": true,
+          "izinli_eslesme_sayilari": {
+            "test": 8,
+            "onay": 4,
+            "kart": 11,
+            "ajan": 3,
+            "B1_B2": 2,
+            "K4_K5": 13
+          },
+          "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı (mtime 2026-10-08 07:49 < ilk K4 koşumu 2026-10-08 16:38); 'test/onay/kart/ajan/B1/B2/K4/K5' tasarım metninde meşru geçer, sonuç taşımaz (Ek E §3.2(c))."
+        },
+        "sablon_sha256": "bc26aa7a16f276e17c1d9c7029ecf5532557770c69936dd8ee191b6541194265",
+        "desen_sayisi": {
+          "genel": 14,
+          "hata_analizi": 7
+        }
+      },
+      "denemeler": [
+        {
+          "n": 1,
+          "zaman": "2026-10-11T22:16:44",
+          "yanit": "varyantlar/A3_llm/turlar/j06_yanit.md",
+          "yanit_sha256": "b5ea76157373ab304750b192922d7b20ab38e712141a0a43222cd201a989e88b",
+          "arac": "varyantlar/A3_llm/turlar/j06_arac.json",
+          "arac_sha256": "f54e91a9f045d7fab94f0823afee192f6d6a11066fb62bdfc68780e86a240b00",
+          "gecerli": true,
+          "hatalar": [],
+          "kirpmalar": [],
+          "yok_sayilan": [],
+          "model": "claude-opus-5-5"
+        }
+      ],
+      "politika": {
+        "yol": "varyantlar/A3_llm/politika_j06.json",
+        "sha256": "fa7037de756d1ff1bd5827ecfe4fb8bb52ba90e9d7d19a3ec8d5b01bdcf06d32",
+        "politika": {
+          "hsv_h": 0.015,
+          "hsv_s": 0.7,
+          "hsv_v": 0.4,
+          "degrees": 0.0,
+          "translate": 0.1,
+          "scale": 0.25,
+          "shear": 0.0,
+          "perspective": 0.0,
+          "fliplr": 0.5,
+          "mosaic": 0.1,
+          "mixup": 0.0,
+          "motion_blur_p": 0.0,
+          "motion_blur_k_max": 9,
+          "gauss_blur_p": 0.0,
+          "gauss_blur_sigma_max": 1.2,
+          "jpeg_p": 0.0,
+          "jpeg_kalite_alt": 40,
+          "dusuk_isik_gama_p": 0.0,
+          "dusuk_isik_gama_max": 1.8,
+          "gurultu_p": 0.0,
+          "gurultu_std_max": 0.06,
+          "alt_ornek_buyut_p": 0.0,
+          "alt_ornek_oran": 0.5,
+          "sis_p": 0.0,
+          "sis_yogunluk_max": 0.45,
+          "dikey_olcek_p": 0.0,
+          "dikey_olcek_oran_max": 1.15
+        },
+        "kirpmalar": [],
+        "b0_yedek": false,
+        "ozet": "scale=0.25 mosaic=0.1",
+        "zaman": "2026-10-11T22:16:44",
+        "yanit_sha256": "b5ea76157373ab304750b192922d7b20ab38e712141a0a43222cd201a989e88b",
+        "deneme": 1
+      },
+      "sonuclar": {
+        "1": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-221647_A3_llm_j06_d2kb_s1",
+          "metrics": {
+            "val_mAP50_95": 0.9724389591135193,
+            "val_blur_mAP50_95": 0.9474443536498741,
+            "weather_dev_mAP50_95": 0.955540104861462,
+            "val_tilt_mAP50_95": 0.9725506109242879,
+            "val_db_mAP50_95": 0.9635363573841008,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.951492229255668
+        },
+        "2": {
+          "durum": "TAMAM",
+          "ariza": 0,
+          "run_id": "20261011-225508_A3_llm_j06_d2kb_s2",
+          "metrics": {
+            "val_mAP50_95": 0.9726211122923074,
+            "val_blur_mAP50_95": 0.9459895797873139,
+            "weather_dev_mAP50_95": 0.9618417490531981,
+            "val_tilt_mAP50_95": 0.973062408625897,
+            "val_db_mAP50_95": 0.9640020564860272,
+            "val_mAP50": 0.995,
+            "val_blur_mAP50": 0.995,
+            "val_tilt_mAP50": 0.995,
+            "val_db_mAP50": 0.995,
+            "weather_dev_mAP50": 0.995
+          },
+          "S_bh": 0.953915664420256
+        }
+      },
+      "degerlendirme": {
+        "durum": "TAMAM",
+        "deltalar": [
+          0.002239485714231604,
+          0.0032587411139336497
+        ],
+        "delta_T": 0.0027491134140826268,
+        "koruma": {
+          "gecti": true,
+          "ihlal": [],
+          "boru_hatti_suphesi": false
+        },
+        "aday": true
+      }
+    }
+  },
+  "gunluk": [
+    "2026-10-11T06:45:59 istem tur 1: varyantlar/A3_llm/turlar/j01_istem.md sha256 e6f4adbdaa95…",
+    "2026-10-11T15:24:08 kaydet tur 1 deneme 1: geçerli → varyantlar/A3_llm/politika_j01.json (0 kırpma)",
+    "2026-10-11T16:47:47 oku: A3_llm_j01_d2kb/s1: TAMAM S_bh=0.94709; A3_llm_j01_d2kb/s2: TAMAM S_bh=0.94973",
+    "2026-10-11T16:47:54 istem tur 2: varyantlar/A3_llm/turlar/j02_istem.md sha256 ab6aa866b466…",
+    "2026-10-11T16:51:14 kaydet tur 2 deneme 1: geçerli → varyantlar/A3_llm/politika_j02.json (0 kırpma)",
+    "2026-10-11T18:12:46 oku: A3_llm_j02_d2kb/s1: TAMAM S_bh=0.94768; A3_llm_j02_d2kb/s2: TAMAM S_bh=0.95010",
+    "2026-10-11T18:12:46 istem tur 3: varyantlar/A3_llm/turlar/j03_istem.md sha256 15e4ceb24f38…",
+    "2026-10-11T18:16:03 kaydet tur 3 deneme 1: geçerli → varyantlar/A3_llm/politika_j03.json (0 kırpma)",
+    "2026-10-11T19:34:29 oku: A3_llm_j03_d2kb/s1: TAMAM S_bh=0.95115; A3_llm_j03_d2kb/s2: TAMAM S_bh=0.95145",
+    "2026-10-11T19:34:29 istem tur 4: varyantlar/A3_llm/turlar/j04_istem.md sha256 783c4dc331db…",
+    "2026-10-11T19:37:49 kaydet tur 4 deneme 1: geçerli → varyantlar/A3_llm/politika_j04.json (0 kırpma)",
+    "2026-10-11T20:54:13 oku: A3_llm_j04_d2kb/s1: TAMAM S_bh=0.95093; A3_llm_j04_d2kb/s2: TAMAM S_bh=0.95206",
+    "2026-10-11T20:54:17 istem tur 5: varyantlar/A3_llm/turlar/j05_istem.md sha256 c32dbc0144e8…",
+    "2026-10-11T20:57:38 kaydet tur 5 deneme 1: geçerli → varyantlar/A3_llm/politika_j05.json (0 kırpma)",
+    "2026-10-11T22:13:14 oku: A3_llm_j05_d2kb/s1: TAMAM S_bh=0.95296; A3_llm_j05_d2kb/s2: TAMAM S_bh=0.95241",
+    "2026-10-11T22:13:14 istem tur 6: varyantlar/A3_llm/turlar/j06_istem.md sha256 facd3647c39c…",
+    "2026-10-11T22:16:44 kaydet tur 6 deneme 1: geçerli → varyantlar/A3_llm/politika_j06.json (0 kırpma)",
+    "2026-10-11T23:30:13 oku: A3_llm_j06_d2kb/s1: TAMAM S_bh=0.95149; A3_llm_j06_d2kb/s2: TAMAM S_bh=0.95392"
+  ]
+}

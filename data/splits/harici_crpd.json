@@ -1,0 +1,77 @@
+{
+ "ad": "HARİCİ = CRPD test (Chinese Road Plate Dataset; Gong ve ark., JVCIR 86:103541, 2022)",
+ "kaynak": {
+  "repo": "github.com/yxgong0/CRPD",
+  "pin": "0999f83dc9c13bac55bb573f710ff5fbdd45d6f7",
+  "gd_id": {
+   "single": "1IBBHlg4VXXYSzq6TJR5S-6i_hTyh-6dD",
+   "double": "14zZ8FG0dnjzAO84Rl4v76GuhYN22bY4C",
+   "multi": "1Ud1QB-y9kXCWf1J9pegpMUnW5wkPgvis"
+  },
+  "erisim": "2026-10-12",
+  "indirme": "scripts/veri_indir_crpd.py (HTTP Range; yalnız test üyeleri; CRC32)"
+ },
+ "kume": {
+  "crpd_test_single": {
+   "goruntu": 1067,
+   "plaka": 1067,
+   "liste": "data/yolo/lists/crpd_test_single.txt",
+   "liste_sha256": "912fd673a91db1e8dc457188b8daa9681d0be43c055a33806d1b68750842acc6",
+   "yaml": "data/yolo/yaml/KILITLI_crpd_test_single.yaml",
+   "yaml_sha256": "121ca534f34e92d76bee44ea79dc4562157cd9444f16a8f186c104462c5039e2"
+  },
+  "crpd_test_double": {
+   "goruntu": 1101,
+   "plaka": 2202,
+   "liste": "data/yolo/lists/crpd_test_double.txt",
+   "liste_sha256": "1d263702d7931ae4fa8cefa1c69aa9968bf46b938fe9a91435e2e262472b2354",
+   "yaml": "data/yolo/yaml/KILITLI_crpd_test_double.yaml",
+   "yaml_sha256": "16b68024179f6637c18adc870f9eda05db0ade2b132df1ac8cf3cf0d00ede7c7"
+  },
+  "crpd_test_multi": {
+   "goruntu": 334,
+   "plaka": 1087,
+   "liste": "data/yolo/lists/crpd_test_multi.txt",
+   "liste_sha256": "8cf48e35c42939291ff73db413b801942306a5d5ac05d059cba991f3498d47c8",
+   "yaml": "data/yolo/yaml/KILITLI_crpd_test_multi.yaml",
+   "yaml_sha256": "c6b1abc5b2354fd9908b5858b6b206289adfe126befd324dbef56bc56ec6eec9"
+  },
+  "crpd_test": {
+   "goruntu": 2502,
+   "plaka": 4356,
+   "liste": "data/yolo/lists/crpd_test.txt",
+   "liste_sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+   "yaml": "data/yolo/yaml/KILITLI_crpd_test.yaml",
+   "yaml_sha256": "31eb9051d0805fcd4c31a46707148c70438fa5ef74f5696c541ce0890673c526"
+  }
+ },
+ "resmi_liste_sha256": {
+  "single": "f99635e1747d7f84403d8234d8de504596ff985e821b04523c97b282cc8c0c31",
+  "double": "4429ed3b3b9b313fb27601a7b9e9c0005a22364300205e0a0e42c637f79459f3",
+  "multi": "1792047f33d2493bd2f015529c3fe02a3220804a4152c3f07002b902aa97d38a"
+ },
+ "ham_sha256_listesi": {
+  "single": "a9f6aa48882ad4b5ae6e6fa959c96be5880c698d248babe5a140e0b3f6f7c33c",
+  "double": "b7628f337b1b32223990f56b3bafef42bafef069075fb521d86ad80c2b3ae077",
+  "multi": "1a8559aaf67b8b6288aab601713ec3d13c2da766e0793a36304dcdfb3936c5c5"
+ },
+ "cikarilan": [
+  "CRPD_double/test/images/64_0222.jpg",
+  "CRPD_multi/test/images/48_0899.jpg",
+  "CRPD_single/test/images/41_0311.jpg",
+  "CRPD_single/test/images/41_0428.jpg",
+  "CRPD_single/test/images/52_0017.jpg"
+ ],
+ "cikarma_kurali": "sha1 eş ∨ dHash64 ≤ 4 ∨ (dHash64 ≤ 8 ∧ dHash256 ≤ 32)",
+ "etiket": "4 köşe eksen-hizalı zarfı (ccpd_to_yolo.etiket_kutusu 'kose_zarfi') + görüntüye kırpma; tek sınıf plate; görüntü başına ≥1 plaka",
+ "dosyalar_sha256": {
+  "data/splits/crpd_dogrulama.json": "5864c656378e3e35eab9ec52248264e7681a13b5f556241a4f2be0bec01c6502",
+  "data/splits/crpd_sizinti.json": "cf08aa1738d7aaa0756471eebd947e120b4726fec7509fdb5de638acf52df47d",
+  "data/splits/crpd_istatistik.json": "f11403cab04ca95f4325d762167a296f40a31e69287d3d48adc8391473328c0e",
+  "data/yolo/crpd_kurulum_raporu.json": "3a9fe4520177720b613fd9a31954b5a58fc3cf079a805bec26b2e0ed3dbc08f0",
+  "scripts/crpd_to_yolo.py": "aacb270b082f3bbed196199ee1421c8cc011e35b2f37925177c0285f18bcef13",
+  "scripts/veri_indir_crpd.py": "92088bde2551d56916f9df5bf745d95a380661ecc63915987abe019a073b53c1",
+  "scripts/testler/test_crpd_to_yolo.py": "04d55ada2330c5435a3b72eb4c3bba3f37a6334d74212d6eabcad6e4126d0a21",
+  "scripts/ccpd_to_yolo.py": "0496acaae14ec601afcbf1c222e3ebfcd081c7f4d33dccad79e5abae8b18e340"
+ }
+}

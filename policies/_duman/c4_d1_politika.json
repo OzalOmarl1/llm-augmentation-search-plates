@@ -1,0 +1,89 @@
+{
+  "hsv_h": 0.015,
+  "hsv_s": 0.7,
+  "hsv_v": 0.4,
+  "degrees": 0.0,
+  "translate": 0.1,
+  "scale": 0.5,
+  "shear": 0.0,
+  "perspective": 0.0,
+  "fliplr": 0.5,
+  "mosaic": 1.0,
+  "mixup": 0.0,
+  "flipud": 0.5,
+  "bgr": 0.1,
+  "cutmix": 0.2,
+  "copy_paste": 0.1,
+  "close_mosaic": 2,
+  "_surum": "arama_uzayi/3",
+  "_aciklama": "Ç4 duman D1 (Ek F §7.1): uzay/3 uç politikası",
+  "_politika": {
+    "hsv_h": 0.015,
+    "hsv_s": 0.7,
+    "hsv_v": 0.4,
+    "degrees": 0.0,
+    "translate": 0.1,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.0,
+    "motion_blur_p": 0.5,
+    "motion_blur_k_max": 11,
+    "gauss_blur_p": 0.5,
+    "gauss_blur_sigma_max": 1.5,
+    "jpeg_p": 0.5,
+    "jpeg_kalite_alt": 40,
+    "dusuk_isik_gama_p": 0.5,
+    "dusuk_isik_gama_max": 2.0,
+    "gurultu_p": 0.5,
+    "gurultu_std_max": 0.08,
+    "alt_ornek_buyut_p": 0.5,
+    "alt_ornek_oran": 0.5,
+    "sis_p": 0.5,
+    "sis_yogunluk_max": 0.5,
+    "dikey_olcek_p": 0.5,
+    "dikey_olcek_oran_max": 1.25,
+    "flipud": 0.5,
+    "bgr": 0.1,
+    "cutmix": 0.2,
+    "copy_paste": 0.1,
+    "close_mosaic": 2
+  },
+  "_ek_aug": {
+    "_surum": "arama_uzayi/3",
+    "motion_blur": {
+      "p": 0.5,
+      "k_max": 11
+    },
+    "gauss_blur": {
+      "p": 0.5,
+      "sigma_max": 1.5
+    },
+    "jpeg": {
+      "p": 0.5,
+      "kalite_alt": 40
+    },
+    "dusuk_isik_gama": {
+      "p": 0.5,
+      "gama_max": 2.0
+    },
+    "gurultu": {
+      "p": 0.5,
+      "std_max": 0.08
+    },
+    "alt_ornek_buyut": {
+      "p": 0.5,
+      "oran": 0.5
+    },
+    "sis": {
+      "p": 0.5,
+      "yogunluk_max": 0.5
+    },
+    "dikey_olcek": {
+      "p": 0.5,
+      "oran_max": 1.25
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+ "zaman": "2026-10-07T15:27:30",
+ "ham_kok": "C:\\Users\\SLCONV~1\\Desktop\\YZMAKA~1\\DENEY_~1\\2-5-AG~1\\data\\raw\\CCPD2019",
+ "bolumler": {
+  "train": {
+   "liste": 100000,
+   "diskte": 100000,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 98071,
+   "boyut_dagilimi": {
+    "720x1160": 500
+   },
+   "boyut_ornek_n": 500
+  },
+  "val": {
+   "liste": 99996,
+   "diskte": 99996,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 98022,
+   "boyut_dagilimi": {
+    "720x1160": 500
+   },
+   "boyut_ornek_n": 500
+  },
+  "ccpd_blur": {
+   "liste": 20611,
+   "diskte": 20611,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 104
+   },
+   "boyut_ornek_n": 104
+  },
+  "ccpd_challenge": {
+   "liste": 50003,
+   "diskte": 50003,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 251
+   },
+   "boyut_ornek_n": 251
+  },
+  "ccpd_db": {
+   "liste": 10132,
+   "diskte": 10132,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 51
+   },
+   "boyut_ornek_n": 51
+  },
+  "ccpd_fn": {
+   "liste": 20967,
+   "diskte": 20967,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 105
+   },
+   "boyut_ornek_n": 105
+  },
+  "ccpd_rotate": {
+   "liste": 10053,
+   "diskte": 10053,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 51
+   },
+   "boyut_ornek_n": 51
+  },
+  "ccpd_tilt": {
+   "liste": 30216,
+   "diskte": 30216,
+   "eksik": 0,
+   "eksik_ornek": [],
+   "ayristirilamayan": 0,
+   "bbox_720x1160_disi": 0,
+   "bbox_kose_farki_gt3px": 0,
+   "boyut_dagilimi": {
+    "720x1160": 152
+   },
+   "boyut_ornek_n": 152
+  }
+ },
+ "disk_alt_kumeler": {
+  "ccpd_base": {
+   "jpg": 199996,
+   "ayristirilamayan": 0
+  },
+  "ccpd_blur": {
+   "jpg": 20611,
+   "ayristirilamayan": 0
+  },
+  "ccpd_challenge": {
+   "jpg": 50003,
+   "ayristirilamayan": 0
+  },
+  "ccpd_db": {
+   "jpg": 10132,
+   "ayristirilamayan": 0
+  },
+  "ccpd_fn": {
+   "jpg": 20967,
+   "ayristirilamayan": 0
+  },
+  "ccpd_np": {
+   "jpg": 3036,
+   "ayristirilamayan": 3036
+  },
+  "ccpd_rotate": {
+   "jpg": 10053,
+   "ayristirilamayan": 0
+  },
+  "ccpd_tilt": {
+   "jpg": 30216,
+   "ayristirilamayan": 0
+  },
+  "ccpd_weather": {
+   "jpg": 9999,
+   "ayristirilamayan": 0
+  },
+  "splits": {
+   "jpg": 0,
+   "ayristirilamayan": 0
+  }
+ },
+ "ccpd_base_listede_olmayan": [],
+ "ccpd_base_listede_olmayan_n": 0,
+ "boyut_adim": 200,
+ "sure_sn": 67.5
+}

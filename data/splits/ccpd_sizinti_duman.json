@@ -1,0 +1,115 @@
+{
+ "zaman": "2026-10-07T15:28:39",
+ "limit": 3000,
+ "gruplar": {
+  "train": 3000,
+  "val": 3000,
+  "test": 3000,
+  "weather_dev": 3000
+ },
+ "ad_cakisma": {
+  "train∩val": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  },
+  "train∩test": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  },
+  "train∩weather_dev": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  },
+  "val∩test": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  },
+  "val∩weather_dev": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  },
+  "test∩weather_dev": {
+   "yol": 0,
+   "taban_ad": 0,
+   "bbox+kose+plaka": 0
+  }
+ },
+ "ayni_plaka": {
+  "train∩val": {
+   "ortak_plaka_dizisi": 37,
+   "val_goruntu_plakasi_train_te_var": 39
+  },
+  "train∩test": {
+   "ortak_plaka_dizisi": 21,
+   "test_goruntu_plakasi_train_te_var": 21
+  },
+  "train∩weather_dev": {
+   "ortak_plaka_dizisi": 34,
+   "weather_dev_goruntu_plakasi_train_te_var": 34
+  },
+  "val∩test": {
+   "ortak_plaka_dizisi": 22,
+   "test_goruntu_plakasi_val_te_var": 22
+  },
+  "val∩weather_dev": {
+   "ortak_plaka_dizisi": 36,
+   "weather_dev_goruntu_plakasi_val_te_var": 38
+  },
+  "test∩weather_dev": {
+   "ortak_plaka_dizisi": 37,
+   "weather_dev_goruntu_plakasi_test_te_var": 40
+  }
+ },
+ "hash_okunamayan": 0,
+ "bayt_ozdes": {
+  "train∩val": 0,
+  "train∩test": 0,
+  "train∩weather_dev": 0,
+  "val∩test": 0,
+  "val∩weather_dev": 0,
+  "test∩weather_dev": 0
+ },
+ "bayt_ozdes_grup_ici": {
+  "train": 0,
+  "val": 0,
+  "test": 20,
+  "weather_dev": 0
+ },
+ "dhash_okunamayan": 0,
+ "dhash_hesaplanan": 183,
+ "yakin_kopya_dhash": {
+  "train→test": {
+   "plakasi_trainde_olan": 21,
+   "min_hamming_hist": {
+    ">12": 21
+   },
+   "yakin_kopya_le4": 0,
+   "yakin_kopya_le8": 0,
+   "toplam": 3000
+  },
+  "train→val": {
+   "plakasi_trainde_olan": 39,
+   "min_hamming_hist": {
+    ">12": 39
+   },
+   "yakin_kopya_le4": 0,
+   "yakin_kopya_le8": 0,
+   "toplam": 3000
+  },
+  "train→weather_dev": {
+   "plakasi_trainde_olan": 34,
+   "min_hamming_hist": {
+    ">12": 34
+   },
+   "yakin_kopya_le4": 0,
+   "yakin_kopya_le8": 0,
+   "toplam": 3000
+  }
+ },
+ "sure_sn": 2.2
+}

@@ -1,0 +1,89 @@
+{
+  "hsv_h": 0.029,
+  "hsv_s": 0.739,
+  "hsv_v": 0.223,
+  "degrees": 0.0,
+  "translate": 0.016,
+  "scale": 0.5,
+  "shear": 0.0,
+  "perspective": 0.0,
+  "fliplr": 0.244,
+  "mosaic": 0.766,
+  "mixup": 0.0,
+  "flipud": 0.175,
+  "bgr": 0.0,
+  "cutmix": 0.0,
+  "copy_paste": 0.0,
+  "close_mosaic": 8,
+  "_surum": "arama_uzayi/3",
+  "_aciklama": "A3' geri beslemeli LLM ajanı tur 6 (claude-opus-5-5; Ek F §5.1, ortak m04 başlangıcı)",
+  "_politika": {
+    "hsv_h": 0.029,
+    "hsv_s": 0.739,
+    "hsv_v": 0.223,
+    "degrees": 0.0,
+    "translate": 0.016,
+    "scale": 0.5,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.244,
+    "mosaic": 0.766,
+    "mixup": 0.0,
+    "motion_blur_p": 0.0,
+    "motion_blur_k_max": 11,
+    "gauss_blur_p": 0.17,
+    "gauss_blur_sigma_max": 1.5,
+    "jpeg_p": 0.24,
+    "jpeg_kalite_alt": 40,
+    "dusuk_isik_gama_p": 0.084,
+    "dusuk_isik_gama_max": 2.0,
+    "gurultu_p": 0.037,
+    "gurultu_std_max": 0.041,
+    "alt_ornek_buyut_p": 0.07,
+    "alt_ornek_oran": 0.55,
+    "sis_p": 0.04,
+    "sis_yogunluk_max": 0.35,
+    "dikey_olcek_p": 0.1,
+    "dikey_olcek_oran_max": 1.25,
+    "flipud": 0.175,
+    "bgr": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "close_mosaic": 8
+  },
+  "_ek_aug": {
+    "_surum": "arama_uzayi/3",
+    "motion_blur": {
+      "p": 0.0,
+      "k_max": 11
+    },
+    "gauss_blur": {
+      "p": 0.17,
+      "sigma_max": 1.5
+    },
+    "jpeg": {
+      "p": 0.24,
+      "kalite_alt": 40
+    },
+    "dusuk_isik_gama": {
+      "p": 0.084,
+      "gama_max": 2.0
+    },
+    "gurultu": {
+      "p": 0.037,
+      "std_max": 0.041
+    },
+    "alt_ornek_buyut": {
+      "p": 0.07,
+      "oran": 0.55
+    },
+    "sis": {
+      "p": 0.04,
+      "yogunluk_max": 0.35
+    },
+    "dikey_olcek": {
+      "p": 0.1,
+      "oran_max": 1.25
+    }
+  }
+}

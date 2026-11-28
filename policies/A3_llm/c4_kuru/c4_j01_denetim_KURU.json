@@ -1,0 +1,31 @@
+{
+  "zaman": "2026-10-12T16:35:42",
+  "istem": "varyantlar/A3_llm/c4_kuru/c4_j01_istem_KURU.md",
+  "istem_sha256": "7355914888bb1f58a1a2273ccbfc66fb4265259e20e77a1f4a9c5a2ae2361982",
+  "denetim": {
+    "gecti": true,
+    "genel_ihlal": [],
+    "hata_analizi_ihlal": [],
+    "hata_analizi_istisnasi": {
+      "kaynak": "sonuclar/hata-analizi.md",
+      "sha256": "bc1ca53df08ff7208ddfdb08c4bd04db55846ca6611cd5766515dd476a72dd64",
+      "izinli_eslesme_sayilari": {
+        "test": 8,
+        "onay": 4,
+        "kart": 11,
+        "ajan": 3,
+        "B1_B2": 2,
+        "K4_K5": 13
+      },
+      "gerekce": "K3.5 hata analizi Ç1'den önce yazıldı; Ek F §9 'görür'"
+    },
+    "sablon_sha256": "ac2acc64e0be18f69b907dbcc7b4bde29f53e56f7046fa015b424cb243afb573",
+    "mod": "c4",
+    "kuru": true,
+    "yer_tutucu_sayisi": 8,
+    "desen_sayisi": {
+      "genel": 18,
+      "hata_analizi": 12
+    }
+  }
+}

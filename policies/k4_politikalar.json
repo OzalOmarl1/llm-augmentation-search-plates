@@ -1,0 +1,1641 @@
+{
+  "_aciklama": "K4 politika kaydı (k4_kartlar.py / rastgele_arama / B2 sürücüsü). sha256 = ilk K4 koşumundan önce kaydedilen dosya özeti; k4_mekanik_kapi.py koşum anında yeniden sınar.",
+  "politikalar": {
+    "H01_altornek": {
+      "kol": "ajan",
+      "kart": "H01",
+      "yol": "varyantlar/H01_alt_ornek/politika.json",
+      "sha256": "51a4dfa9e4426f2bf5eda167f7080f42329fa335ca2303fc51d6751b37933cc7",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "alt_ornek_buyut"
+      ],
+      "ozet": "alt_ornek_buyut_p=0.5 alt_ornek_oran=0.4",
+      "m2": {
+        "fark": [
+          "alt_ornek_buyut_p",
+          "alt_ornek_oran"
+        ],
+        "gruplar": [
+          "alt_ornek_buyut"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H02_motion": {
+      "kol": "ajan",
+      "kart": "H02",
+      "yol": "varyantlar/H02_motion/politika.json",
+      "sha256": "de246f91c7dbb1e753587d432d13f24524bc5b5b68cc5cf645ec0add6e1511c8",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "motion_blur"
+      ],
+      "ozet": "motion_blur_p=0.5 motion_blur_k_max=23",
+      "m2": {
+        "fark": [
+          "motion_blur_p",
+          "motion_blur_k_max"
+        ],
+        "gruplar": [
+          "motion_blur"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H03_dikey": {
+      "kol": "ajan",
+      "kart": "H03",
+      "yol": "varyantlar/H03_dikey/politika.json",
+      "sha256": "d94ce648bbe23f77663b4de3894fec61676a166eab54fb8a42d2c93922ba99c6",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek"
+      ],
+      "ozet": "dikey_olcek_p=0.5",
+      "m2": {
+        "fark": [
+          "dikey_olcek_p"
+        ],
+        "gruplar": [
+          "dikey_olcek"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H04_sis": {
+      "kol": "ajan",
+      "kart": "H04",
+      "yol": "varyantlar/H04_sis/politika.json",
+      "sha256": "4b61edd866aadaa031fdff3780da1a540762a0e0eaeff2fd134d61df2e6bab8c",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "sis"
+      ],
+      "ozet": "sis_p=0.5 sis_yogunluk_max=0.714",
+      "m2": {
+        "fark": [
+          "sis_p",
+          "sis_yogunluk_max"
+        ],
+        "gruplar": [
+          "sis"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H05_gauss": {
+      "kol": "ajan",
+      "kart": "H05",
+      "yol": "varyantlar/H05_gauss/politika.json",
+      "sha256": "ed178116530a255b1beffa6577977e4b1b8bed4dd767f1a12fba386571a545ee",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur"
+      ],
+      "ozet": "gauss_blur_p=0.5 gauss_blur_sigma_max=3",
+      "m2": {
+        "fark": [
+          "gauss_blur_p",
+          "gauss_blur_sigma_max"
+        ],
+        "gruplar": [
+          "gauss_blur"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H06_jpeg": {
+      "kol": "ajan",
+      "kart": "H06",
+      "yol": "varyantlar/H06_jpeg/politika.json",
+      "sha256": "132cf3f581b3d65cbfb00132c933731089ec45584a303c464a32fddcffc46b0d",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "jpeg"
+      ],
+      "ozet": "jpeg_p=0.5 jpeg_kalite_alt=15",
+      "m2": {
+        "fark": [
+          "jpeg_p",
+          "jpeg_kalite_alt"
+        ],
+        "gruplar": [
+          "jpeg"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "H07_scale09": {
+      "kol": "ajan",
+      "kart": "H07",
+      "yol": "varyantlar/H07_scale/politika.json",
+      "sha256": "37e7dcb0a86d418abea1b3c01186924bcb5efef120e06b0e29cac49902598791",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.9",
+      "m2": {
+        "fark": [
+          "scale"
+        ],
+        "gruplar": [
+          "scale"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38"
+    },
+    "B1_rs_k00": {
+      "kol": "B1",
+      "k": 0,
+      "yol": "varyantlar/B1_rastgele/politika_00.json",
+      "sha256": "3b03dfe93e38729c8c484b44fcba8403ba1f5fe679a3ed85029e3cc6c893a3b3",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0844 hsv_s=0.6822 hsv_v=0.3785 degrees=11.651 translate=0.4601 scale=0.3847 shear=7.838 perspective=0.000303 fliplr=0.4766 mosaic=0.5834 mixup=0.9081 motion_blur_p=0.2523 motion_blur_k_max=13 gauss_blur_p=0.0699 gauss_blur_sigma_max=0.737 jpeg_p=0.3997 jpeg_kalite_alt=55 dusuk_isik_gama_p=0.4914 dusuk_isik_gama_max=2.658 gurultu_p=0.4511 gurultu_std_max=0.0696 alt_ornek_buyut_p=0.3649 alt_ornek_oran=0.699 sis_p=0.342 sis_yogunluk_max=0.46 dikey_olcek_p=0.0504 dikey_olcek_oran_max=1.245",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k01": {
+      "kol": "B1",
+      "k": 1,
+      "yol": "varyantlar/B1_rastgele/politika_01.json",
+      "sha256": "bb4e395db7f3ab8e8616db6e5ccb971eae3b653b082447daa354fac4c759fb55",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0611 hsv_s=0.8217 hsv_v=0.8699 degrees=21.465 translate=0.7788 scale=0.2475 shear=8.05 perspective=0.000549 fliplr=0.014 mosaic=0.7197 mixup=0.3988 motion_blur_p=0.4124 motion_blur_k_max=25 gauss_blur_p=0.3126 gauss_blur_sigma_max=2.03 jpeg_p=0.414 dusuk_isik_gama_p=0.122 dusuk_isik_gama_max=1.785 gurultu_p=0.4352 gurultu_std_max=0.0506 alt_ornek_buyut_p=0.2838 alt_ornek_oran=0.369 sis_p=0.4838 sis_yogunluk_max=0.642 dikey_olcek_p=0.224 dikey_olcek_oran_max=1.086",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k02": {
+      "kol": "B1",
+      "k": 2,
+      "yol": "varyantlar/B1_rastgele/politika_02.json",
+      "sha256": "96d1be26fac6216c74659a1dd05e46ca9767f9d26f5d07307f0e7edc617023d1",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.032 hsv_s=0.4571 hsv_v=0.8396 degrees=4.908 translate=0.4961 scale=0.6712 shear=5.474 perspective=0.000814 fliplr=0.5403 mosaic=0.9638 mixup=0.6032 motion_blur_p=0.2938 motion_blur_k_max=19 gauss_blur_p=0.0458 gauss_blur_sigma_max=2.495 jpeg_p=0.1585 jpeg_kalite_alt=30 dusuk_isik_gama_p=0.1452 dusuk_isik_gama_max=1.541 gurultu_p=0.0934 gurultu_std_max=0.118 alt_ornek_buyut_p=0.3283 alt_ornek_oran=0.488 sis_p=0.0449 sis_yogunluk_max=0.617 dikey_olcek_p=0.4384 dikey_olcek_oran_max=1.466",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k03": {
+      "kol": "B1",
+      "k": 3,
+      "yol": "varyantlar/B1_rastgele/politika_03.json",
+      "sha256": "583c0649b22cc44f05c0c0e90a1cbd8c19ebe2eb0febee88e8802e9ee458da20",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0842 hsv_s=0.8084 hsv_v=0.8308 degrees=24.327 translate=0.3522 scale=0.67 shear=2.756 perspective=0.000812 fliplr=0.8495 mosaic=0.895 mixup=0.5898 motion_blur_p=0.4749 motion_blur_k_max=23 gauss_blur_p=0.1376 gauss_blur_sigma_max=1.732 jpeg_p=0.3206 jpeg_kalite_alt=70 dusuk_isik_gama_p=0.4585 dusuk_isik_gama_max=2.628 gurultu_p=0.0412 gurultu_std_max=0.118 alt_ornek_buyut_p=0.2432 alt_ornek_oran=0.565 sis_p=0.4225 sis_yogunluk_max=0.334 dikey_olcek_p=0.3657 dikey_olcek_oran_max=1.103",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k04": {
+      "kol": "B1",
+      "k": 4,
+      "yol": "varyantlar/B1_rastgele/politika_04.json",
+      "sha256": "7697fd3425a355261475e559f8cfabe112cd68980cb4aca404224029d75fd4db",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.022 hsv_s=0.7151 hsv_v=0.2993 degrees=36.716 translate=0.0905 scale=0.139 shear=6.977 perspective=4.5e-05 fliplr=0.5739 mosaic=0.91 mixup=0.5342 motion_blur_p=0.3403 motion_blur_k_max=5 gauss_blur_p=0.0622 gauss_blur_sigma_max=0.971 jpeg_p=0.415 jpeg_kalite_alt=20 dusuk_isik_gama_p=0.1956 dusuk_isik_gama_max=1.866 gurultu_p=0.4903 gurultu_std_max=0.0258 alt_ornek_buyut_p=0.0108 alt_ornek_oran=0.731 sis_p=0.0925 sis_yogunluk_max=0.268 dikey_olcek_p=0.1053 dikey_olcek_oran_max=1.41",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k05": {
+      "kol": "B1",
+      "k": 5,
+      "yol": "varyantlar/B1_rastgele/politika_05.json",
+      "sha256": "b850c00f42f1bd713b7e73b7edb5e6265856f9830fd8b808e6b503088cab6fbe",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0937 hsv_s=0.0205 hsv_v=0.3831 degrees=4.568 translate=0.2339 scale=0.2098 shear=6.469 perspective=0.00035 fliplr=0.1803 mosaic=0.5036 mixup=0.0394 motion_blur_p=0.0505 motion_blur_k_max=17 gauss_blur_p=0.0997 gauss_blur_sigma_max=1.396 jpeg_p=0.3658 jpeg_kalite_alt=60 dusuk_isik_gama_p=0.0847 dusuk_isik_gama_max=2.411 gurultu_p=0.4833 gurultu_std_max=0.0293 alt_ornek_buyut_p=0.3381 alt_ornek_oran=0.673 sis_p=0.1712 sis_yogunluk_max=0.338 dikey_olcek_p=0.2984 dikey_olcek_oran_max=1.249",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k06": {
+      "kol": "B1",
+      "k": 6,
+      "yol": "varyantlar/B1_rastgele/politika_06.json",
+      "sha256": "c2c00580debe323f23ab66c4cb4f093b38c76bcf241fba39d5002a7d474e0616",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0175 hsv_s=0.4245 hsv_v=0.3689 degrees=25.61 translate=0.4577 scale=0.2959 shear=3.572 perspective=0.000838 fliplr=0.2509 mosaic=0.5606 mixup=0.0124 motion_blur_p=0.3708 motion_blur_k_max=15 gauss_blur_p=0.3695 gauss_blur_sigma_max=1.861 jpeg_p=0.0674 jpeg_kalite_alt=75 dusuk_isik_gama_p=0.4766 dusuk_isik_gama_max=1.834 gurultu_p=0.1439 gurultu_std_max=0.0775 alt_ornek_buyut_p=0.4735 alt_ornek_oran=0.567 sis_p=0.3105 sis_yogunluk_max=0.594 dikey_olcek_p=0.194 dikey_olcek_oran_max=1.236",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "B1_rs_k07": {
+      "kol": "B1",
+      "k": 7,
+      "yol": "varyantlar/B1_rastgele/politika_07.json",
+      "sha256": "8eb8d4fafe030186b88af413c5975baf9731a877bfbb0163ac97678c51507f5e",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0651 hsv_s=0.0014 hsv_v=0.1731 degrees=15.048 translate=0.2155 scale=0.6055 shear=3.786 perspective=0.000875 fliplr=0.5682 mosaic=0.4144 mixup=0.4023 motion_blur_p=0.3509 motion_blur_k_max=17 gauss_blur_p=0.3861 gauss_blur_sigma_max=2.273 jpeg_p=0.0828 jpeg_kalite_alt=20 dusuk_isik_gama_p=0.1296 dusuk_isik_gama_max=1.484 gurultu_p=0.2638 gurultu_std_max=0.098 alt_ornek_buyut_p=0.2807 alt_ornek_oran=0.628 sis_p=0.4419 sis_yogunluk_max=0.472 dikey_olcek_p=0.156 dikey_olcek_oran_max=1.26",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "k4_duman_hepsi8": {
+      "kol": "duman",
+      "yol": "varyantlar/_duman/hepsi8_politika.json",
+      "sha256": "adce6f220e9cf327ad4afd052e1681c356dc46b7f77d81f2a2049d9375634297",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "motion_blur_p=0.5 motion_blur_k_max=23 gauss_blur_p=0.5 gauss_blur_sigma_max=3 jpeg_p=0.5 jpeg_kalite_alt=15 dusuk_isik_gama_p=0.5 gurultu_p=0.5 alt_ornek_buyut_p=0.5 alt_ornek_oran=0.4 sis_p=0.5 sis_yogunluk_max=0.714 dikey_olcek_p=0.5",
+      "uretim": "2026-10-08T11:29:28"
+    },
+    "k4_duman_B1_k00": {
+      "kol": "duman",
+      "k": 0,
+      "yol": "varyantlar/B1_rastgele/politika_00.json",
+      "sha256": "3b03dfe93e38729c8c484b44fcba8403ba1f5fe679a3ed85029e3cc6c893a3b3",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0844 hsv_s=0.6822 hsv_v=0.3785 degrees=11.651 translate=0.4601 scale=0.3847 shear=7.838 perspective=0.000303 fliplr=0.4766 mosaic=0.5834 mixup=0.9081 motion_blur_p=0.2523 motion_blur_k_max=13 gauss_blur_p=0.0699 gauss_blur_sigma_max=0.737 jpeg_p=0.3997 jpeg_kalite_alt=55 dusuk_isik_gama_p=0.4914 dusuk_isik_gama_max=2.658 gurultu_p=0.4511 gurultu_std_max=0.0696 alt_ornek_buyut_p=0.3649 alt_ornek_oran=0.699 sis_p=0.342 sis_yogunluk_max=0.46 dikey_olcek_p=0.0504 dikey_olcek_oran_max=1.245",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0"
+    },
+    "k4_duman_B2_m01": {
+      "kol": "B2_duman",
+      "yol": "varyantlar/B2_tune/_duman/politika_m01.json",
+      "sha256": "01f9e49c25d134b54b6b9b0eb542404e2ae2e49c598c5378fb9bf1bed46988aa",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02582 hsv_s=0.73864 hsv_v=0.46397 jpeg_p=0.06565 gurultu_p=0.0696",
+      "uretim": "2026-10-08T11:29:30"
+    },
+    "B2_tune_m01": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m01.json",
+      "sha256": "01f9e49c25d134b54b6b9b0eb542404e2ae2e49c598c5378fb9bf1bed46988aa",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02582 hsv_s=0.73864 hsv_v=0.46397 jpeg_p=0.06565 gurultu_p=0.0696",
+      "uretim": "2026-10-08T11:29:32"
+    },
+    "B2_tune_m02": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m02.json",
+      "sha256": "2b2f3258fd0b7f373fa6bbb0e45fc5f527e462a1f3c9e1bc680888e69fa417e6",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.22255 fliplr=0.24392 gauss_blur_p=0.06942 gauss_blur_sigma_max=1.49777 jpeg_p=0.06565 dusuk_isik_gama_p=0.08437 gurultu_p=0.0696 alt_ornek_buyut_p=0.00756",
+      "uretim": "2026-10-09T03:26:24"
+    },
+    "B2_tune_m03": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m03.json",
+      "sha256": "56fd9da81bd583d8be7d0b76c2a0efc0030fe1460dc8f4c763e078f1d27523e4",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.18004 degrees=16.3483 perspective=0.00033 fliplr=0.24392 mixup=0.07419 motion_blur_p=0.10289 motion_blur_k_max=13 gauss_blur_p=0.04543 gauss_blur_sigma_max=1.39551 dusuk_isik_gama_p=0.06434 gurultu_p=0.0696 gurultu_std_max=0.06475 alt_ornek_buyut_p=0.00756 alt_ornek_oran=0.53515",
+      "uretim": "2026-10-09T13:55:24"
+    },
+    "H08_doz_H04": {
+      "kol": "ajan",
+      "kart": "H08",
+      "yol": "varyantlar/H08_doz/politika.json",
+      "sha256": "430635b5c67ef415a326c7b1185fa612a83ec092356db76ed684dbe500b82646",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "sis"
+      ],
+      "ozet": "sis_p=0.5 sis_yogunluk_max=0.75",
+      "denetim": {
+        "fark_E_H08": [
+          "sis_yogunluk_max"
+        ],
+        "fark_B0_H08": [
+          "sis_p",
+          "sis_yogunluk_max"
+        ]
+      },
+      "secim": {
+        "E": "H04",
+        "boyut": "sis_yogunluk_max",
+        "deger": 0.75,
+        "tablo": [
+          {
+            "kart": "H01",
+            "aday": true,
+            "delta_T": 0.0007006537595156681,
+            "uygun": true
+          },
+          {
+            "kart": "H02",
+            "aday": false,
+            "delta_T": null,
+            "uygun": true
+          },
+          {
+            "kart": "H03",
+            "aday": true,
+            "delta_T": 0.000497313825828738,
+            "uygun": true
+          },
+          {
+            "kart": "H04",
+            "aday": true,
+            "delta_T": 0.0016546933044949697,
+            "uygun": true
+          }
+        ]
+      },
+      "uretim": "2026-10-09T16:58:12",
+      "kaynak": "k4_karar.py h08 --mod B"
+    },
+    "B2_tune_m04": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m04.json",
+      "sha256": "3e4abb828b34eec56cd38a1e63ca8c63c897e3762772da71653d52bca70d8ed5",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.22255 translate=0.01568 fliplr=0.24392 mosaic=0.76555 gauss_blur_p=0.15419 gauss_blur_sigma_max=1.49777 jpeg_p=0.24031 dusuk_isik_gama_p=0.08437 gurultu_p=0.03741 gurultu_std_max=0.04123 alt_ornek_buyut_p=0.02759 dikey_olcek_p=0.07983 dikey_olcek_oran_max=1.27961",
+      "uretim": "2026-10-09T18:19:51"
+    },
+    "H09_birlesim_H04_H01": {
+      "kol": "ajan",
+      "kart": "H09",
+      "yol": "varyantlar/H09_birlesim/politika.json",
+      "sha256": "b58f874860d0b68f352505ae4e3e5025aa90f981ea93efd44c7e950a6a06de61",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "sis",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "alt_ornek_buyut_p=0.5 alt_ornek_oran=0.4 sis_p=0.5 sis_yogunluk_max=0.714",
+      "denetim": {
+        "fark_R1_H09": [
+          "alt_ornek_buyut_p",
+          "alt_ornek_oran"
+        ],
+        "fark_B0_H09": [
+          "alt_ornek_buyut_p",
+          "alt_ornek_oran",
+          "sis_p",
+          "sis_yogunluk_max"
+        ],
+        "gruplar_B0_H09": [
+          "alt_ornek_buyut",
+          "sis"
+        ]
+      },
+      "secim": {
+        "R1": "H04",
+        "R2": "H01",
+        "tablo": [
+          {
+            "grup": "sis",
+            "temsilci": "H04",
+            "delta_T": 0.0016546933044949697
+          },
+          {
+            "grup": "alt_ornek_buyut",
+            "temsilci": "H01",
+            "delta_T": 0.0007006537595156681
+          },
+          {
+            "grup": "dikey_olcek",
+            "temsilci": "H03",
+            "delta_T": 0.000497313825828738
+          }
+        ],
+        "R1_grup": "sis",
+        "R2_grup": "alt_ornek_buyut"
+      },
+      "uretim": "2026-10-09T21:20:51",
+      "kaynak": "k4_karar.py h09 --mod B"
+    },
+    "B2_tune_m05": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m05.json",
+      "sha256": "fd8c9acb6e67eac6aef351c1701202529bd711fff7b8c2129806b56c3272fcd6",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.52794 hsv_v=0 degrees=5.75867 scale=0.3178 shear=1.1248 fliplr=0.24392 gauss_blur_p=0.06942 gauss_blur_sigma_max=1.49777 jpeg_p=0.06565 jpeg_kalite_alt=35 dusuk_isik_gama_p=0.08437 alt_ornek_buyut_p=0.00756 alt_ornek_oran=0.41957 dikey_olcek_p=0.06751 dikey_olcek_oran_max=1.31092",
+      "uretim": "2026-10-09T22:49:20"
+    },
+    "B2_tune_m06": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune/politika_m06.json",
+      "sha256": "efc8b162911a633539b345101464aadeaa44c4d1c9ea2e1a729cf83bfd43d421",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.01159 hsv_s=0.73864 hsv_v=0.21367 translate=0.13907 scale=0.65924 fliplr=0.43178 mosaic=0.83758 motion_blur_p=0.08048 motion_blur_k_max=13 gauss_blur_p=0.06942 gauss_blur_sigma_max=1.86196 jpeg_p=0.06565 dusuk_isik_gama_p=0.02452 gurultu_p=0.0696 gurultu_std_max=0.0872 alt_ornek_buyut_p=0.12287 dikey_olcek_p=0.01216 dikey_olcek_oran_max=1.27961",
+      "uretim": "2026-10-10T02:57:45"
+    },
+    "H01_altornek_d2k": {
+      "kol": "ajan",
+      "kart": "H01",
+      "yol": "varyantlar/H01_alt_ornek/politika.json",
+      "sha256": "51a4dfa9e4426f2bf5eda167f7080f42329fa335ca2303fc51d6751b37933cc7",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "alt_ornek_buyut"
+      ],
+      "ozet": "alt_ornek_buyut_p=0.5 alt_ornek_oran=0.4",
+      "m2": {
+        "fark": [
+          "alt_ornek_buyut_p",
+          "alt_ornek_oran"
+        ],
+        "gruplar": [
+          "alt_ornek_buyut"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H01_altornek",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H02_motion_d2k": {
+      "kol": "ajan",
+      "kart": "H02",
+      "yol": "varyantlar/H02_motion/politika.json",
+      "sha256": "de246f91c7dbb1e753587d432d13f24524bc5b5b68cc5cf645ec0add6e1511c8",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "motion_blur"
+      ],
+      "ozet": "motion_blur_p=0.5 motion_blur_k_max=23",
+      "m2": {
+        "fark": [
+          "motion_blur_p",
+          "motion_blur_k_max"
+        ],
+        "gruplar": [
+          "motion_blur"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H02_motion",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H03_dikey_d2k": {
+      "kol": "ajan",
+      "kart": "H03",
+      "yol": "varyantlar/H03_dikey/politika.json",
+      "sha256": "d94ce648bbe23f77663b4de3894fec61676a166eab54fb8a42d2c93922ba99c6",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek"
+      ],
+      "ozet": "dikey_olcek_p=0.5",
+      "m2": {
+        "fark": [
+          "dikey_olcek_p"
+        ],
+        "gruplar": [
+          "dikey_olcek"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H03_dikey",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H04_sis_d2k": {
+      "kol": "ajan",
+      "kart": "H04",
+      "yol": "varyantlar/H04_sis/politika.json",
+      "sha256": "4b61edd866aadaa031fdff3780da1a540762a0e0eaeff2fd134d61df2e6bab8c",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "sis"
+      ],
+      "ozet": "sis_p=0.5 sis_yogunluk_max=0.714",
+      "m2": {
+        "fark": [
+          "sis_p",
+          "sis_yogunluk_max"
+        ],
+        "gruplar": [
+          "sis"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H04_sis",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H05_gauss_d2k": {
+      "kol": "ajan",
+      "kart": "H05",
+      "yol": "varyantlar/H05_gauss/politika.json",
+      "sha256": "ed178116530a255b1beffa6577977e4b1b8bed4dd767f1a12fba386571a545ee",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur"
+      ],
+      "ozet": "gauss_blur_p=0.5 gauss_blur_sigma_max=3",
+      "m2": {
+        "fark": [
+          "gauss_blur_p",
+          "gauss_blur_sigma_max"
+        ],
+        "gruplar": [
+          "gauss_blur"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H05_gauss",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H06_jpeg_d2k": {
+      "kol": "ajan",
+      "kart": "H06",
+      "yol": "varyantlar/H06_jpeg/politika.json",
+      "sha256": "132cf3f581b3d65cbfb00132c933731089ec45584a303c464a32fddcffc46b0d",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "jpeg"
+      ],
+      "ozet": "jpeg_p=0.5 jpeg_kalite_alt=15",
+      "m2": {
+        "fark": [
+          "jpeg_p",
+          "jpeg_kalite_alt"
+        ],
+        "gruplar": [
+          "jpeg"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H06_jpeg",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "H07_scale09_d2k": {
+      "kol": "ajan",
+      "kart": "H07",
+      "yol": "varyantlar/H07_scale/politika.json",
+      "sha256": "37e7dcb0a86d418abea1b3c01186924bcb5efef120e06b0e29cac49902598791",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.9",
+      "m2": {
+        "fark": [
+          "scale"
+        ],
+        "gruplar": [
+          "scale"
+        ],
+        "gecti": true
+      },
+      "uretim": "2026-10-08T11:00:38",
+      "calisma": "d2k",
+      "c1_varyant": "H07_scale09",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k00_d2k": {
+      "kol": "B1",
+      "k": 0,
+      "yol": "varyantlar/B1_rastgele/politika_00.json",
+      "sha256": "3b03dfe93e38729c8c484b44fcba8403ba1f5fe679a3ed85029e3cc6c893a3b3",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0844 hsv_s=0.6822 hsv_v=0.3785 degrees=11.651 translate=0.4601 scale=0.3847 shear=7.838 perspective=0.000303 fliplr=0.4766 mosaic=0.5834 mixup=0.9081 motion_blur_p=0.2523 motion_blur_k_max=13 gauss_blur_p=0.0699 gauss_blur_sigma_max=0.737 jpeg_p=0.3997 jpeg_kalite_alt=55 dusuk_isik_gama_p=0.4914 dusuk_isik_gama_max=2.658 gurultu_p=0.4511 gurultu_std_max=0.0696 alt_ornek_buyut_p=0.3649 alt_ornek_oran=0.699 sis_p=0.342 sis_yogunluk_max=0.46 dikey_olcek_p=0.0504 dikey_olcek_oran_max=1.245",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k00",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k01_d2k": {
+      "kol": "B1",
+      "k": 1,
+      "yol": "varyantlar/B1_rastgele/politika_01.json",
+      "sha256": "bb4e395db7f3ab8e8616db6e5ccb971eae3b653b082447daa354fac4c759fb55",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0611 hsv_s=0.8217 hsv_v=0.8699 degrees=21.465 translate=0.7788 scale=0.2475 shear=8.05 perspective=0.000549 fliplr=0.014 mosaic=0.7197 mixup=0.3988 motion_blur_p=0.4124 motion_blur_k_max=25 gauss_blur_p=0.3126 gauss_blur_sigma_max=2.03 jpeg_p=0.414 dusuk_isik_gama_p=0.122 dusuk_isik_gama_max=1.785 gurultu_p=0.4352 gurultu_std_max=0.0506 alt_ornek_buyut_p=0.2838 alt_ornek_oran=0.369 sis_p=0.4838 sis_yogunluk_max=0.642 dikey_olcek_p=0.224 dikey_olcek_oran_max=1.086",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k01",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k02_d2k": {
+      "kol": "B1",
+      "k": 2,
+      "yol": "varyantlar/B1_rastgele/politika_02.json",
+      "sha256": "96d1be26fac6216c74659a1dd05e46ca9767f9d26f5d07307f0e7edc617023d1",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.032 hsv_s=0.4571 hsv_v=0.8396 degrees=4.908 translate=0.4961 scale=0.6712 shear=5.474 perspective=0.000814 fliplr=0.5403 mosaic=0.9638 mixup=0.6032 motion_blur_p=0.2938 motion_blur_k_max=19 gauss_blur_p=0.0458 gauss_blur_sigma_max=2.495 jpeg_p=0.1585 jpeg_kalite_alt=30 dusuk_isik_gama_p=0.1452 dusuk_isik_gama_max=1.541 gurultu_p=0.0934 gurultu_std_max=0.118 alt_ornek_buyut_p=0.3283 alt_ornek_oran=0.488 sis_p=0.0449 sis_yogunluk_max=0.617 dikey_olcek_p=0.4384 dikey_olcek_oran_max=1.466",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k02",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k03_d2k": {
+      "kol": "B1",
+      "k": 3,
+      "yol": "varyantlar/B1_rastgele/politika_03.json",
+      "sha256": "583c0649b22cc44f05c0c0e90a1cbd8c19ebe2eb0febee88e8802e9ee458da20",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0842 hsv_s=0.8084 hsv_v=0.8308 degrees=24.327 translate=0.3522 scale=0.67 shear=2.756 perspective=0.000812 fliplr=0.8495 mosaic=0.895 mixup=0.5898 motion_blur_p=0.4749 motion_blur_k_max=23 gauss_blur_p=0.1376 gauss_blur_sigma_max=1.732 jpeg_p=0.3206 jpeg_kalite_alt=70 dusuk_isik_gama_p=0.4585 dusuk_isik_gama_max=2.628 gurultu_p=0.0412 gurultu_std_max=0.118 alt_ornek_buyut_p=0.2432 alt_ornek_oran=0.565 sis_p=0.4225 sis_yogunluk_max=0.334 dikey_olcek_p=0.3657 dikey_olcek_oran_max=1.103",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k03",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k04_d2k": {
+      "kol": "B1",
+      "k": 4,
+      "yol": "varyantlar/B1_rastgele/politika_04.json",
+      "sha256": "7697fd3425a355261475e559f8cfabe112cd68980cb4aca404224029d75fd4db",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.022 hsv_s=0.7151 hsv_v=0.2993 degrees=36.716 translate=0.0905 scale=0.139 shear=6.977 perspective=4.5e-05 fliplr=0.5739 mosaic=0.91 mixup=0.5342 motion_blur_p=0.3403 motion_blur_k_max=5 gauss_blur_p=0.0622 gauss_blur_sigma_max=0.971 jpeg_p=0.415 jpeg_kalite_alt=20 dusuk_isik_gama_p=0.1956 dusuk_isik_gama_max=1.866 gurultu_p=0.4903 gurultu_std_max=0.0258 alt_ornek_buyut_p=0.0108 alt_ornek_oran=0.731 sis_p=0.0925 sis_yogunluk_max=0.268 dikey_olcek_p=0.1053 dikey_olcek_oran_max=1.41",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k04",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B1_rs_k05_d2k": {
+      "kol": "B1",
+      "k": 5,
+      "yol": "varyantlar/B1_rastgele/politika_05.json",
+      "sha256": "b850c00f42f1bd713b7e73b7edb5e6265856f9830fd8b808e6b503088cab6fbe",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0937 hsv_s=0.0205 hsv_v=0.3831 degrees=4.568 translate=0.2339 scale=0.2098 shear=6.469 perspective=0.00035 fliplr=0.1803 mosaic=0.5036 mixup=0.0394 motion_blur_p=0.0505 motion_blur_k_max=17 gauss_blur_p=0.0997 gauss_blur_sigma_max=1.396 jpeg_p=0.3658 jpeg_kalite_alt=60 dusuk_isik_gama_p=0.0847 dusuk_isik_gama_max=2.411 gurultu_p=0.4833 gurultu_std_max=0.0293 alt_ornek_buyut_p=0.3381 alt_ornek_oran=0.673 sis_p=0.1712 sis_yogunluk_max=0.338 dikey_olcek_p=0.2984 dikey_olcek_oran_max=1.249",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2k",
+      "c1_varyant": "B1_rs_k05",
+      "uretim_d2k": "2026-10-10T09:39:13",
+      "kaynak_d2k": "Ek C §3: Ç1 politika dosyası, sha256 değişmez (k4_kuyruk_uret.py d2k-kaydet)"
+    },
+    "B2_tune_d2k_m01": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m01.json",
+      "sha256": "c6f0e0485d36d227bd42b61f9d59267edf21e503e44a3c32d2bdfad8bc02ac69",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02582 hsv_s=0.73864 hsv_v=0.46397 jpeg_p=0.06565 gurultu_p=0.0696",
+      "uretim": "2026-10-10T15:39:45"
+    },
+    "B2_tune_d2k_m02": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m02.json",
+      "sha256": "8b8bc0c27dd1e9b5b289df3ec275cd088b46ebe1ce187f05c1df8ae190a2e810",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.22255 fliplr=0.24392 gauss_blur_p=0.06942 gauss_blur_sigma_max=1.49777 jpeg_p=0.06565 dusuk_isik_gama_p=0.08437 gurultu_p=0.0696 alt_ornek_buyut_p=0.00756",
+      "uretim": "2026-10-10T17:52:45"
+    },
+    "H08_doz_H01_d2k": {
+      "kol": "ajan",
+      "kart": "H08",
+      "yol": "varyantlar/H08_doz_d2k/politika.json",
+      "sha256": "1190605fb052e9ead08fbf9b4e81f56c6e5a4b5500e1fdc3f61665aacecc95b7",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "alt_ornek_buyut"
+      ],
+      "ozet": "alt_ornek_buyut_p=0.5 alt_ornek_oran=0.25",
+      "denetim": {
+        "fark_E_H08": [
+          "alt_ornek_oran"
+        ],
+        "fark_B0_H08": [
+          "alt_ornek_buyut_p",
+          "alt_ornek_oran"
+        ]
+      },
+      "secim": {
+        "E": "H01",
+        "boyut": "alt_ornek_oran",
+        "deger": 0.25,
+        "tablo": [
+          {
+            "kart": "H01",
+            "aday": true,
+            "delta_T": 0.000358592909513622,
+            "uygun": true
+          },
+          {
+            "kart": "H02",
+            "aday": false,
+            "delta_T": null,
+            "uygun": true
+          },
+          {
+            "kart": "H03",
+            "aday": false,
+            "delta_T": null,
+            "uygun": true
+          },
+          {
+            "kart": "H04",
+            "aday": false,
+            "delta_T": null,
+            "uygun": true
+          }
+        ]
+      },
+      "uretim": "2026-10-10T20:00:37",
+      "calisma": "d2k",
+      "kaynak": "k4_karar.py --calisma d2k h08"
+    },
+    "B2_tune_d2k_m03": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m03.json",
+      "sha256": "915cb98325cf027f56d1bb061a69acf511051b55db211a0595f3fd53181d9c53",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.18004 degrees=16.3483 perspective=0.00033 fliplr=0.24392 mixup=0.07419 motion_blur_p=0.10289 motion_blur_k_max=13 gauss_blur_p=0.04543 gauss_blur_sigma_max=1.39551 dusuk_isik_gama_p=0.06434 gurultu_p=0.0696 gurultu_std_max=0.06475 alt_ornek_buyut_p=0.00756 alt_ornek_oran=0.53515",
+      "uretim": "2026-10-10T20:00:42"
+    },
+    "B2_tune_d2k_m04": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m04.json",
+      "sha256": "c89255a25e92d7bddeae9d3e4dc6b261215880ff3cf461f01c672d028a470133",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.22255 translate=0.01568 fliplr=0.24392 mosaic=0.76555 gauss_blur_p=0.15419 gauss_blur_sigma_max=1.49777 jpeg_p=0.24031 dusuk_isik_gama_p=0.08437 gurultu_p=0.03741 gurultu_std_max=0.04123 alt_ornek_buyut_p=0.02759 dikey_olcek_p=0.07983 dikey_olcek_oran_max=1.27961",
+      "uretim": "2026-10-10T21:16:29"
+    },
+    "B2_tune_d2k_m05": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m05.json",
+      "sha256": "83abf58d90d8d8f91c7375780397520feb445516b4eec8d2ae86f72698269bb3",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.53132 hsv_v=0 degrees=5.66653 translate=0.01568 scale=0.32072 shear=1.1068 fliplr=0.24392 mosaic=0.76555 gauss_blur_p=0.15419 gauss_blur_sigma_max=1.49777 jpeg_p=0.24031 jpeg_kalite_alt=35 dusuk_isik_gama_p=0.08437 alt_ornek_buyut_p=0.02759 alt_ornek_oran=0.42086 dikey_olcek_p=0.14626 dikey_olcek_oran_max=1.31042",
+      "uretim": "2026-10-10T22:29:14"
+    },
+    "B2_tune_d2k_m06": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2k/politika_m06.json",
+      "sha256": "33729d8ff3a7c7eb18fdcfde5137f838b8aa4936498f4a01e1e50499949725aa",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.01187 hsv_s=0.73864 hsv_v=0.21381 translate=0.05412 scale=0.65668 fliplr=0.42875 mosaic=0.60575 motion_blur_p=0.07918 motion_blur_k_max=13 gauss_blur_p=0.15419 gauss_blur_sigma_max=1.85608 jpeg_p=0.24031 dusuk_isik_gama_p=0.02549 gurultu_p=0.03741 gurultu_std_max=0.04831 alt_ornek_buyut_p=0.14104 dikey_olcek_p=0.09179 dikey_olcek_oran_max=1.27961",
+      "uretim": "2026-10-10T23:05:51"
+    },
+    "B1_rs_k06_d2kb": {
+      "kol": "B1",
+      "k": 6,
+      "yol": "varyantlar/B1_rastgele/politika_06.json",
+      "sha256": "c2c00580debe323f23ab66c4cb4f093b38c76bcf241fba39d5002a7d474e0616",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0175 hsv_s=0.4245 hsv_v=0.3689 degrees=25.61 translate=0.4577 scale=0.2959 shear=3.572 perspective=0.000838 fliplr=0.2509 mosaic=0.5606 mixup=0.0124 motion_blur_p=0.3708 motion_blur_k_max=15 gauss_blur_p=0.3695 gauss_blur_sigma_max=1.861 jpeg_p=0.0674 jpeg_kalite_alt=75 dusuk_isik_gama_p=0.4766 dusuk_isik_gama_max=1.834 gurultu_p=0.1439 gurultu_std_max=0.0775 alt_ornek_buyut_p=0.4735 alt_ornek_oran=0.567 sis_p=0.3105 sis_yogunluk_max=0.594 dikey_olcek_p=0.194 dikey_olcek_oran_max=1.236",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2kb",
+      "c1_varyant": "B1_rs_k06",
+      "uretim_d2kb": "2026-10-11T05:32:45",
+      "kaynak_d2kb": "Ek E §3.3: Ç1 B1 politika dosyası (rastgele_arama seed 0), sha256 değişmez (k4_kuyruk_uret.py d2kb-kaydet)"
+    },
+    "B1_rs_k07_d2kb": {
+      "kol": "B1",
+      "k": 7,
+      "yol": "varyantlar/B1_rastgele/politika_07.json",
+      "sha256": "8eb8d4fafe030186b88af413c5975baf9731a877bfbb0163ac97678c51507f5e",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0651 hsv_s=0.0014 hsv_v=0.1731 degrees=15.048 translate=0.2155 scale=0.6055 shear=3.786 perspective=0.000875 fliplr=0.5682 mosaic=0.4144 mixup=0.4023 motion_blur_p=0.3509 motion_blur_k_max=17 gauss_blur_p=0.3861 gauss_blur_sigma_max=2.273 jpeg_p=0.0828 jpeg_kalite_alt=20 dusuk_isik_gama_p=0.1296 dusuk_isik_gama_max=1.484 gurultu_p=0.2638 gurultu_std_max=0.098 alt_ornek_buyut_p=0.2807 alt_ornek_oran=0.628 sis_p=0.4419 sis_yogunluk_max=0.472 dikey_olcek_p=0.156 dikey_olcek_oran_max=1.26",
+      "uretim": "2026-10-08T11:00:49",
+      "kaynak": "rastgele_arama.py --uzay arama_uzayi/2 --n 8 --seed 0",
+      "calisma": "d2kb",
+      "c1_varyant": "B1_rs_k07",
+      "uretim_d2kb": "2026-10-11T05:32:45",
+      "kaynak_d2kb": "Ek E §3.3: Ç1 B1 politika dosyası (rastgele_arama seed 0), sha256 değişmez (k4_kuyruk_uret.py d2kb-kaydet)"
+    },
+    "B1_rs_k08_d2kb": {
+      "kol": "B1",
+      "k": 8,
+      "yol": "varyantlar/B1_rastgele_d2kb/politika_08.json",
+      "sha256": "c528af991d867f68c146a2af012b3988d69277b7df48dfa4914edc454a7aaeba",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0809 hsv_s=0.7875 hsv_v=0.7312 degrees=8.46 translate=0.8995 scale=0.6014 shear=0.835 perspective=0.000726 fliplr=0.9868 mosaic=0.4018 mixup=0.6785 motion_blur_p=0.1581 gauss_blur_p=0.0071 gauss_blur_sigma_max=2.387 jpeg_p=0.4901 jpeg_kalite_alt=65 dusuk_isik_gama_p=0.2642 dusuk_isik_gama_max=1.376 gurultu_p=0.0595 gurultu_std_max=0.1239 alt_ornek_buyut_p=0.4368 alt_ornek_oran=0.39 sis_p=0.4893 sis_yogunluk_max=0.255 dikey_olcek_p=0.427 dikey_olcek_oran_max=1.229",
+      "uretim": "2026-10-11T05:32:45",
+      "calisma": "d2kb",
+      "kaynak": "rastgele_arama.politikalar_uret(12, seed 0, arama_uzayi/2)[8] — Ç1 B1 RNG akışının devamı (Ek E §3.3; k00–k07 yeniden üretimi Ç1 dosyalarıyla birebir)"
+    },
+    "B1_rs_k09_d2kb": {
+      "kol": "B1",
+      "k": 9,
+      "yol": "varyantlar/B1_rastgele_d2kb/politika_09.json",
+      "sha256": "f3c2b512754703267ef84dbeac225ff57ac5b740406cb47751b4b16b3caa4ac9",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0081 hsv_s=0.2472 hsv_v=0.4077 degrees=35.655 translate=0.7752 scale=0.1267 shear=5.209 perspective=0.000651 fliplr=0.3471 mosaic=0.8719 mixup=0.2784 motion_blur_p=0.0093 motion_blur_k_max=5 gauss_blur_p=0.1029 gauss_blur_sigma_max=1.149 jpeg_p=0.1574 dusuk_isik_gama_p=0.4692 dusuk_isik_gama_max=2.838 gurultu_p=0.021 gurultu_std_max=0.1399 alt_ornek_buyut_p=0.3507 alt_ornek_oran=0.578 sis_p=0.3562 sis_yogunluk_max=0.696 dikey_olcek_p=0.3201 dikey_olcek_oran_max=1.218",
+      "uretim": "2026-10-11T05:32:45",
+      "calisma": "d2kb",
+      "kaynak": "rastgele_arama.politikalar_uret(12, seed 0, arama_uzayi/2)[9] — Ç1 B1 RNG akışının devamı (Ek E §3.3; k00–k07 yeniden üretimi Ç1 dosyalarıyla birebir)"
+    },
+    "B1_rs_k10_d2kb": {
+      "kol": "B1",
+      "k": 10,
+      "yol": "varyantlar/B1_rastgele_d2kb/politika_10.json",
+      "sha256": "8f733aa8f136b72f44dd87358acb6ad3964c1940d3363955916adc5525dd78ab",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0538 hsv_s=0.1871 hsv_v=0.5284 degrees=0.4 translate=0.1359 scale=0.3167 shear=7.896 perspective=0.000718 fliplr=0.3383 mosaic=0.6205 mixup=0.0412 motion_blur_p=0.0819 motion_blur_k_max=23 gauss_blur_p=0.1448 gauss_blur_sigma_max=1.487 jpeg_p=0.2742 jpeg_kalite_alt=35 dusuk_isik_gama_p=0.0574 dusuk_isik_gama_max=2.515 gurultu_p=0.4669 gurultu_std_max=0.0693 alt_ornek_buyut_p=0.4285 alt_ornek_oran=0.614 sis_p=0.1513 sis_yogunluk_max=0.66 dikey_olcek_p=0.1496 dikey_olcek_oran_max=1.099",
+      "uretim": "2026-10-11T05:32:45",
+      "calisma": "d2kb",
+      "kaynak": "rastgele_arama.politikalar_uret(12, seed 0, arama_uzayi/2)[10] — Ç1 B1 RNG akışının devamı (Ek E §3.3; k00–k07 yeniden üretimi Ç1 dosyalarıyla birebir)"
+    },
+    "B1_rs_k11_d2kb": {
+      "kol": "B1",
+      "k": 11,
+      "yol": "varyantlar/B1_rastgele_d2kb/politika_11.json",
+      "sha256": "35e4b6472fca98bd8323023ca2af39d78176f65015c2000cbc930990b5d95b18",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.0561 hsv_s=0.4331 hsv_v=0.3034 degrees=35.904 translate=0.7311 scale=0.1181 shear=1.16 perspective=0.000498 fliplr=0.0378 mosaic=0.3351 mixup=0.6871 motion_blur_p=0.0778 motion_blur_k_max=9 gauss_blur_p=0.3134 gauss_blur_sigma_max=1.439 jpeg_p=0.4873 jpeg_kalite_alt=65 dusuk_isik_gama_p=0.0435 dusuk_isik_gama_max=2.654 gurultu_p=0.099 gurultu_std_max=0.0554 alt_ornek_buyut_p=0.1924 alt_ornek_oran=0.299 sis_p=0.2782 sis_yogunluk_max=0.359 dikey_olcek_p=0.4601 dikey_olcek_oran_max=1.405",
+      "uretim": "2026-10-11T05:32:45",
+      "calisma": "d2kb",
+      "kaynak": "rastgele_arama.politikalar_uret(12, seed 0, arama_uzayi/2)[11] — Ç1 B1 RNG akışının devamı (Ek E §3.3; k00–k07 yeniden üretimi Ç1 dosyalarıyla birebir)"
+    },
+    "A3_llm_j01_d2kb": {
+      "kol": "A3",
+      "j": 1,
+      "yol": "varyantlar/A3_llm/politika_j01.json",
+      "sha256": "b4e85870c0f1cc67ed25623c8b5d1698c82c07d52d5b63033397cc69c9a7dd0f",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "motion_blur_p=0.2 gauss_blur_p=0.15 jpeg_p=0.1 dusuk_isik_gama_p=0.05 dusuk_isik_gama_max=1.8 gurultu_p=0.05 gurultu_std_max=0.06 alt_ornek_buyut_p=0.15 sis_p=0.15 dikey_olcek_p=0.1 dikey_olcek_oran_max=1.15",
+      "uretim": "2026-10-11T15:24:08",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "e6f4adbdaa95b14c7a3010217c760c108f7d6c7a33f76b1d9df5c25a78a781c6",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "3d6c27f6ba75d5f70bf012bb7f28c059b208e92d32f0e315da79452bb9834e07",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m01": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m01.json",
+      "sha256": "af47fca2fdae570b05d35bd13c472d8a73a1fd56712c4e9e002f7c3dee8d2be9",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "motion_blur",
+        "gauss_blur",
+        "jpeg"
+      ],
+      "ozet": "hsv_s=0.9 degrees=5.96757 translate=0.00748 shear=0.33493 mosaic=0.81105 motion_blur_p=0.05937 motion_blur_k_max=15 gauss_blur_p=0.03208 jpeg_p=0.07317 jpeg_kalite_alt=35",
+      "uretim": "2026-10-11T15:24:16"
+    },
+    "A3_llm_j02_d2kb": {
+      "kol": "A3",
+      "j": 2,
+      "yol": "varyantlar/A3_llm/politika_j02.json",
+      "sha256": "04bfb7a4769a3b7a2d362b6dfec3181bb103e5fa809b0560253eecbc3e997de0",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "motion_blur_p=0.1 motion_blur_k_max=9 gauss_blur_p=0.08 gauss_blur_sigma_max=1.2 alt_ornek_buyut_p=0.08 sis_p=0.12 sis_yogunluk_max=0.45 dikey_olcek_p=0.15 dikey_olcek_oran_max=1.15",
+      "uretim": "2026-10-11T16:51:14",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "ab6aa866b466f4b84eb6528451ec2ed17ebbe3eaad7a6120ea07fcfc300f588c",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "3d32062e93fa8fbb9b0159ea7584483292f1a598011b7b8040a1e60adaf29473",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m02": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m02.json",
+      "sha256": "85e662da6a11850c41b91a5e2875168ee08fbe9dd9f7d0452ddfb7db85d9d375",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "hsv_h=0.01565 translate=0.254 scale=0.47633 perspective=0.00024 fliplr=0.32626 dusuk_isik_gama_p=0.06606 dusuk_isik_gama_max=2.54423 alt_ornek_buyut_p=0.06119 alt_ornek_oran=0.75 dikey_olcek_p=0.05843",
+      "uretim": "2026-10-11T16:51:16"
+    },
+    "A3_llm_j03_d2kb": {
+      "kol": "A3",
+      "j": 3,
+      "yol": "varyantlar/A3_llm/politika_j03.json",
+      "sha256": "ece52812a98df552f61fbd16569d1a7f82a6a67f0619b23d0702bf07887c8598",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.4 mosaic=0.6",
+      "uretim": "2026-10-11T18:16:03",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "15e4ceb24f3881fa4d1ceb5d1a9fc952e019e61b73016dd9d1ad94f0af83a8b8",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "d67c8f0f7a88309cdc2d6954fd033d57efa807e517ceadc185e1fb57c9a8ae6f",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m03": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m03.json",
+      "sha256": "1636437d9617a5dde94a0d61ed96e286352c54eaca8df6e19533e43c3b4fddbd",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur",
+        "jpeg"
+      ],
+      "ozet": "fliplr=0.47521 gauss_blur_p=0.06275 jpeg_p=0.04851",
+      "uretim": "2026-10-11T18:16:05"
+    },
+    "A3_llm_j04_d2kb": {
+      "kol": "A3",
+      "j": 4,
+      "yol": "varyantlar/A3_llm/politika_j04.json",
+      "sha256": "176c92458f987168a7275a8849bf4d4900ca3b56f1b50d59af1bd7534a7b7199",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.35 mosaic=0.35",
+      "uretim": "2026-10-11T19:37:49",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "783c4dc331db5901fdaa47a8b996e3377cf9f0db7e54ef43c92942e3e7354bd1",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "bec96fa78f40ce85cebe7c2e865c29333d676daa6c2e39acd6d4231297bf773a",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m04": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m04.json",
+      "sha256": "957774089b872666a38786ae5bbc2e588a67ec627bff67ab4d26ed4750a445a1",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur"
+      ],
+      "ozet": "hsv_h=0.00447 hsv_s=0.47239 hsv_v=0.49338 translate=0 fliplr=0.47521 mixup=0.15406 gauss_blur_p=0.06275 gauss_blur_sigma_max=2.40612",
+      "uretim": "2026-10-11T19:37:51"
+    },
+    "A3_llm_j05_d2kb": {
+      "kol": "A3",
+      "j": 5,
+      "yol": "varyantlar/A3_llm/politika_j05.json",
+      "sha256": "fd9349869d16a66c8f1833e20cef3985b0af8b4ecbc08e06e58b134ad9f3f077",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.3 mosaic=0.2",
+      "uretim": "2026-10-11T20:57:38",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "c32dbc0144e8c209ac9113243dde45e30a56b03a77998f82dd421b260967c44b",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "00fd10f43548b90eb8ceb6a7c143880a8e7696595d8e3d153d94fae59cc117e3",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m05": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m05.json",
+      "sha256": "d533897a74d5ecf936dd8dc87e7080694f0ec5f87563f00b2b0ef4f296c52894",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur"
+      ],
+      "ozet": "hsv_h=0.01052 hsv_s=0.54368 degrees=1.28639 translate=0.23965 fliplr=0.85408 gauss_blur_p=2e-05 gauss_blur_sigma_max=1.66066 dusuk_isik_gama_p=0.14252 dikey_olcek_p=0.1381",
+      "uretim": "2026-10-11T20:57:40"
+    },
+    "A3_llm_j06_d2kb": {
+      "kol": "A3",
+      "j": 6,
+      "yol": "varyantlar/A3_llm/politika_j06.json",
+      "sha256": "fa7037de756d1ff1bd5827ecfe4fb8bb52ba90e9d7d19a3ec8d5b01bdcf06d32",
+      "ek_aug_gerek": false,
+      "beklenen_etkin": [],
+      "ozet": "scale=0.25 mosaic=0.1",
+      "uretim": "2026-10-11T22:16:44",
+      "calisma": "d2kb",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "facd3647c39c242ab547f684718edd3422655a0ca5dd70b5d4882348f5535da6",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "b5ea76157373ab304750b192922d7b20ab38e712141a0a43222cd201a989e88b",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py kaydet (Ek E §3.2; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_d2kb_m06": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_d2kb/politika_m06.json",
+      "sha256": "9da52a135930357d6d936013d6be4eac7ea3abf55352c1fb06b5a84ccbb4df52",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut"
+      ],
+      "ozet": "hsv_h=0.03219 hsv_s=0.64038 hsv_v=0.54668 scale=0.40832 shear=1.32712 fliplr=0.46513 mixup=0.13984 motion_blur_p=0.20898 gauss_blur_p=0.00997 dusuk_isik_gama_p=0.05088 dusuk_isik_gama_max=3 alt_ornek_buyut_p=0.01151 alt_ornek_oran=0.658",
+      "uretim": "2026-10-11T22:16:46"
+    },
+    "c4_duman_D1": {
+      "kol": "c4_duman",
+      "yol": "varyantlar/_duman/c4_d1_politika.json",
+      "sha256": "f3146acb6a8d63439d32490df2fdf9868c5ebadce550fe861ee40665b9730e01",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "motion_blur_p=0.5 gauss_blur_p=0.5 jpeg_p=0.5 dusuk_isik_gama_p=0.5 gurultu_p=0.5 alt_ornek_buyut_p=0.5 sis_p=0.5 dikey_olcek_p=0.5 flipud=0.5 bgr=0.1 cutmix=0.2 copy_paste=0.1 close_mosaic=2",
+      "uretim": "2026-10-12T17:10:32",
+      "calisma": "c4",
+      "kaynak": "k4_kuyruk_uret.py c4-duman (Ek F §7.1 D1)"
+    },
+    "A3_llm_c4_j01": {
+      "kol": "A3",
+      "j": 1,
+      "yol": "varyantlar/A3_llm/c4/politika_j01.json",
+      "sha256": "4f5e61991a84efc894f5fba823d51ea31296096baf6a51eec6ae7b4e635718c1",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "motion_blur",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02 hsv_v=0.25 translate=0.05 scale=0.55 fliplr=0.25 mosaic=0.8 motion_blur_p=0.15 gauss_blur_p=0.15 jpeg_p=0.2 dusuk_isik_gama_p=0.1 gurultu_p=0.05 gurultu_std_max=0.05 alt_ornek_buyut_p=0.1 sis_p=0.08 sis_yogunluk_max=0.4 dikey_olcek_p=0.1 flipud=0.05 close_mosaic=12",
+      "uretim": "2026-10-12T21:25:31",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "4e4f20c1585870806fbc4523887809192df7042d123fb072560ce7ef25a74cdb",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "eae53a9bcfed50af3c6d2dcb3b1721409e649062510fb9ec717df12cea726e89",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m01": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m01.json",
+      "sha256": "1ad635acebcea5507cd9a107d57ff0533f57c8201b8fde823f34c5b6e5917c64",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.04349 hsv_s=0.73864 hsv_v=0.27368 translate=0.01568 scale=0.28535 perspective=5e-05 fliplr=0.24392 mosaic=0.65289 gauss_blur_p=0.01232 gauss_blur_sigma_max=1.57456 jpeg_p=0.24031 dusuk_isik_gama_p=0.08437 dusuk_isik_gama_max=2.85496 gurultu_p=0.03741 gurultu_std_max=0.03226 alt_ornek_buyut_p=0.02759 alt_ornek_oran=0.56481 dikey_olcek_p=0.07983 dikey_olcek_oran_max=1.27961 flipud=0.17461 close_mosaic=8",
+      "uretim": "2026-10-12T21:25:34"
+    },
+    "A3_llm_c4_j02": {
+      "kol": "A3",
+      "j": 2,
+      "yol": "varyantlar/A3_llm/c4/politika_j02.json",
+      "sha256": "faea6af6794029ccaeeb7a9e516b7098268ed7b92437d81df620c5c4216d67b5",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.029 hsv_s=0.739 hsv_v=0.223 translate=0.016 fliplr=0.244 mosaic=0.766 gauss_blur_p=0.2 jpeg_p=0.24 dusuk_isik_gama_p=0.084 gurultu_p=0.037 gurultu_std_max=0.041 alt_ornek_buyut_p=0.028 dikey_olcek_p=0.08 dikey_olcek_oran_max=1.28 flipud=0.175 close_mosaic=8",
+      "uretim": "2026-10-13T00:45:00",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "963d965fc1b823ee1bbd8b5a02243eee2902696bc87a111e606122e92638d045",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "32a2eab8e5c2c35950cb3b191f33a0008e8b1de56bef169ffe3aba50f3c81d9e",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m02": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m02.json",
+      "sha256": "3e71cfedbde9b6de38ab808d2fc2c137d5dbe68b648061870a36ddb47a3fbb17",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.01509 hsv_s=0.6176 hsv_v=0.22255 translate=0.01568 fliplr=0.24392 mosaic=0.76555 gauss_blur_p=0.13849 gauss_blur_sigma_max=1.0178 jpeg_p=0.24031 jpeg_kalite_alt=50 dusuk_isik_gama_p=0.08891 gurultu_p=0.03311 gurultu_std_max=0.03603 alt_ornek_buyut_p=0.09949 alt_ornek_oran=0.57917 dikey_olcek_p=0.02705 dikey_olcek_oran_max=1.15914 flipud=0.17461 cutmix=0.19215 close_mosaic=8",
+      "uretim": "2026-10-13T00:45:07"
+    },
+    "A3_llm_c4_j03": {
+      "kol": "A3",
+      "j": 3,
+      "yol": "varyantlar/A3_llm/c4/politika_j03.json",
+      "sha256": "ea2b587ae51675ee40cf7619675226848cfbf53569f63c555b9110be33de3aee",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.029 hsv_s=0.739 hsv_v=0.223 translate=0.016 fliplr=0.244 mosaic=0.766 gauss_blur_p=0.17 jpeg_p=0.24 dusuk_isik_gama_p=0.084 gurultu_p=0.037 gurultu_std_max=0.041 alt_ornek_buyut_p=0.07 alt_ornek_oran=0.55 dikey_olcek_p=0.1 flipud=0.175 close_mosaic=8",
+      "uretim": "2026-10-13T03:53:03",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "487e7bf008a55cef7c1e89bed338318a4e4eb35ebde791732cf4feafee38c1f9",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "1bfbb2d156ce40cfebe1615c3b07e05b24cc6906e42092c3759be415aa7c2831",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m03": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m03.json",
+      "sha256": "815c57cccc3368c97006124dbd0c59046982cbcdf22e059f6dc5091668f30ff2",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.01509 hsv_s=0.47508 hsv_v=0.22255 translate=0.01568 scale=0.4552 perspective=0.00019 fliplr=0.28741 mosaic=0.76555 mixup=0.06813 gauss_blur_p=0.13849 gauss_blur_sigma_max=1.57687 jpeg_p=0.24031 jpeg_kalite_alt=35 dusuk_isik_gama_p=0.08891 dusuk_isik_gama_max=2.03608 gurultu_p=0.00961 gurultu_std_max=0.03603 alt_ornek_buyut_p=0.09949 alt_ornek_oran=0.57917 dikey_olcek_p=0.05754 dikey_olcek_oran_max=1.23587 flipud=0.30605 cutmix=0.01803 copy_paste=0.20532 close_mosaic=8",
+      "uretim": "2026-10-13T03:53:06"
+    },
+    "A3_llm_c4_j04": {
+      "kol": "A3",
+      "j": 4,
+      "yol": "varyantlar/A3_llm/c4/politika_j04.json",
+      "sha256": "217c30cd76a88ab014df190ad36928818aab6624d907c7b94ed9ed41ddcc0f19",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.029 hsv_s=0.739 hsv_v=0.223 translate=0.016 fliplr=0.244 mosaic=0.766 gauss_blur_p=0.17 jpeg_p=0.24 dusuk_isik_gama_p=0.084 gurultu_p=0.037 gurultu_std_max=0.041 alt_ornek_buyut_p=0.1 alt_ornek_oran=0.55 dikey_olcek_p=0.12 flipud=0.175 close_mosaic=8",
+      "uretim": "2026-10-13T07:03:16",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "5f73a659ae5d6632bc0934a36906f8c6b4f66456cdb98bd249d64b3968095101",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "4fc5e47269f7de476895bb573ec2daa57f6d736f19f018a276b2f8e180ed850b",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m04": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m04.json",
+      "sha256": "ffe16feff0bfa283c2a2e94660a68c352b35b663fd5ddc0973939c903340bc2b",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.634 hsv_v=0 translate=0 scale=0.41252 shear=5.5547 perspective=0.00042 fliplr=0.15502 mosaic=0.76555 mixup=0.0208 gauss_blur_p=0.16978 gauss_blur_sigma_max=1.49777 jpeg_p=0.24031 jpeg_kalite_alt=25 gurultu_p=0.03741 gurultu_std_max=0.04123 alt_ornek_buyut_p=0.02759 flipud=0.36078 close_mosaic=8",
+      "uretim": "2026-10-13T07:03:19"
+    },
+    "A3_llm_c4_j05": {
+      "kol": "A3",
+      "j": 5,
+      "yol": "varyantlar/A3_llm/c4/politika_j05.json",
+      "sha256": "584171a00994342b345791784caa1937e826fda88923f2999656a8d7e0b48ea9",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.029 hsv_s=0.739 hsv_v=0.223 translate=0.016 fliplr=0.244 mosaic=0.766 gauss_blur_p=0.17 jpeg_p=0.24 dusuk_isik_gama_p=0.084 gurultu_p=0.037 gurultu_std_max=0.041 alt_ornek_buyut_p=0.07 alt_ornek_oran=0.55 dikey_olcek_p=0.09 flipud=0.175 close_mosaic=8",
+      "uretim": "2026-10-13T11:49:27",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "02ef009d278c43d0a84c7dea3b9fce36a68a61811c999476b0cc87f5eb336e4f",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "7e63e806a73db9af3b9714f9cf993a8aff8ecbae9a58a02ec0a5725429305a6d",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m05": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m05.json",
+      "sha256": "34ebf01f0698f8eeae180f733c76fd60161b203cd76a8d96238698b1a5e0cbe9",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.03486 hsv_s=0.9 hsv_v=0.22255 degrees=10.047 translate=0.01568 scale=0.54983 fliplr=0.24392 mosaic=0.76555 mixup=0.09647 gauss_blur_p=0.05777 gauss_blur_sigma_max=1.49777 jpeg_p=0.27965 dusuk_isik_gama_p=0.12376 flipud=0.17461 bgr=0.30643 copy_paste=0.29704 close_mosaic=15",
+      "uretim": "2026-10-13T11:49:30"
+    },
+    "A3_llm_c4_j06": {
+      "kol": "A3",
+      "j": 6,
+      "yol": "varyantlar/A3_llm/c4/politika_j06.json",
+      "sha256": "a328b76e5c1299c0886900fa3609839964b7c34fdb386891971cef345737933c",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "sis",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.029 hsv_s=0.739 hsv_v=0.223 translate=0.016 fliplr=0.244 mosaic=0.766 gauss_blur_p=0.17 jpeg_p=0.24 dusuk_isik_gama_p=0.084 gurultu_p=0.037 gurultu_std_max=0.041 alt_ornek_buyut_p=0.07 alt_ornek_oran=0.55 sis_p=0.04 sis_yogunluk_max=0.35 dikey_olcek_p=0.1 flipud=0.175 close_mosaic=8",
+      "uretim": "2026-10-13T21:00:18",
+      "calisma": "c4",
+      "model": "claude-opus-5-5",
+      "istem_sha256": "9fabed9c4843df9f25ea6cba9ed1140918cee7c4df86ce3ba720012fe9dbd755",
+      "kirpmalar": [],
+      "b0_yedek": false,
+      "yanit_sha256": "3cd631999f19667d7cb1185279cc89379446e90b6829f4bd7abf922777217f72",
+      "deneme": 1,
+      "kaynak": "varyantlar/A3_llm/surucu_a3.py --calisma c4 kaydet (Ek F §5.1; öneri alt-ajandan, şef değiştirmedi)"
+    },
+    "B2_tune_c4_m06": {
+      "kol": "B2",
+      "yol": "varyantlar/B2_tune_c4/politika_m06.json",
+      "sha256": "0cae4b90f6598f351a1b928d098b3f1790058f9675f395ccf1a8e02cfc9dfb17",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.01509 hsv_s=0.6176 hsv_v=0.3924 translate=0.06789 shear=0.11127 fliplr=0.14895 mosaic=0.99198 gauss_blur_p=0.181 gauss_blur_sigma_max=0.5 jpeg_p=0.23456 jpeg_kalite_alt=50 dusuk_isik_gama_p=0.20941 dusuk_isik_gama_max=1.96411 gurultu_p=0.03311 gurultu_std_max=0.03603 alt_ornek_buyut_p=0.08148 alt_ornek_oran=0.5364 flipud=0.17461 cutmix=0.36983 close_mosaic=8",
+      "uretim": "2026-10-13T21:00:21"
+    },
+    "B2_tune_m04_c4": {
+      "kol": "m04",
+      "yol": "varyantlar/B2_tune/politika_m04.json",
+      "sha256": "3e4abb828b34eec56cd38a1e63ca8c63c897e3762772da71653d52bca70d8ed5",
+      "ek_aug_gerek": true,
+      "beklenen_etkin": [
+        "dikey_olcek",
+        "dusuk_isik_gama",
+        "gauss_blur",
+        "alt_ornek_buyut",
+        "gurultu",
+        "jpeg"
+      ],
+      "ozet": "hsv_h=0.02904 hsv_s=0.73864 hsv_v=0.22255 translate=0.01568 fliplr=0.24392 mosaic=0.76555 gauss_blur_p=0.15419 gauss_blur_sigma_max=1.49777 jpeg_p=0.24031 dusuk_isik_gama_p=0.08437 gurultu_p=0.03741 gurultu_std_max=0.04123 alt_ornek_buyut_p=0.02759 dikey_olcek_p=0.07983 dikey_olcek_oran_max=1.27961",
+      "uretim": "2026-10-09T18:19:51",
+      "calisma": "c4",
+      "c1_varyant": "B2_tune_m04",
+      "uretim_c4": "2026-10-14T06:26:56",
+      "kaynak_c4": "Ek F §6.1/§7.2: ortak başlangıç m04 = Ç1 politika dosyası, sha256 değişmez"
+    }
+  }
+}
