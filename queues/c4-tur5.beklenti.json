@@ -1,0 +1,57 @@
+{
+  "_aciklama": "ÖN-KAYIT (c4-tur5; K4 Çalışma 4 = Ç1 proxy 10k×30 + val_olcek değerlendirmesi, hipotezler/K4-protokol-ek-F-calisma4.md). Kuyruk ilk kez başlatılmadan önce yazıldı (2026-10-13T11:49:30); sonra DEĞİŞTİRİLMEZ (M1). Ç4 tur 5 (Ek F §5.1/§7.3; A3’ j + B2’ adımı, s1+s2, kollar dönüşümlü).",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "Ç4 10k×30 (Ek F §6.1) — mekanik: rc, NaN, val_mAP50 ≥ 0.5, B0 çıpası, seed/kol bağlılığı, süre",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_c4",
+          "alt": 0.9,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §1: B0 proxy val_mAP50_95 0.98019/0.98149/0.98250; alt 0.90 = k3-baseline-v4 kaynak alanı (proxy min 0.980 − 0.08 → kurulum hatası sınırı), üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §11.6 mekanik kapı: val_mAP50 ≥ 0.5 (öğrenmiyor/boru hattı kırık sınırı); üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 900,
+          "ust": 9500,
+          "kaynak": "Ek F §12.1: B0 10k proxy toplam_sn 2 445–2 632 s (ort 2 542.9); CPU 2026-10-12'den beri ≈%20 yavaş; Ç1 B1 yoğun ek_aug en uzun 3 975.7 s → alt 900 s (≈0.35×: 30 epoch koşmadı mı), üst 9 500 s (≈3.7×: CPU'ya düşüş/takılma teşhisi) — Ç1 beklenti_proxy aralığı"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "MEKANİK KAPI satırı (k4_mekanik_kapi.py, CPU; Ç4 M9 dahil)",
+      "kurallar": [
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "_mekanik_kapi": "aşama 3 satırı (k4_mekanik_kapi.py): M1 rc · M2 NaN · M3 val_mAP50≥0.5 · M4 politika sha256 = kayıt · M5 ek_aug.json etkin = politika · M6 plasebo yok · M7 test_/onay_ yok · M9 (Ç4) 5 dilim anahtarı var, harici_ anahtarı/yolu yok, args.yaml close_mosaic/flipud/bgr/cutmix/copy_paste = politika, close_mosaic olayı epoch (epochs − close_mosaic)'ta, eğitim listesi sha = proxy_train_s0 (7016b7c1…5bb5)",
+  "_bilimsel_beklenti": "YOK (kuyruk kapısında). Ek F §3/§6 korumaları ve tarama/doğrulama/final kuralları k4_karar.py --calisma c4 ile uygulanır; politika etkisiyle düşük val durdurucu değildir."
+}

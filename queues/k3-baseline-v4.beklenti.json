@@ -1,0 +1,56 @@
+{
+  "_aciklama": "ÖN-KAYIT (K3 baseline, rakip = ultralytics 8.4.174 YOLOv8n varsayılan augmentation). TASLAK yazımı 2026-10-07 (rakip-kurucu, veri gelmeden). Kuyruk satırları veri gelince eklenir; kuyruk İLK KEZ başlatıldıktan sonra bu dosya DEĞİŞTİRİLMEZ (M1). Kaynaklar: WS/notlar/literatur-cipa.md §2.3–2.4, §6. Metrik birimi 0–1 (ultralytics metrics/mAP50(B) = metrics.json val_mAP50).",
+  "_durum": "KESİN (v4) — v3 dosyası değiştirilmedi (M1). Yalnız aşama 3 koşulur; proxy aşaması v3'te tamamlandı (3/3 rc=0).",
+  "_rejimler": {
+    "asama1_duman": "gerçek CCPD, data/yolo/yaml/proxy_s0.yaml; train = proxy_train_s0'dan seed'li rastgele N=2000 (--fraction 2000 --alt-kume-seed 0), val = proxy_val_s0 (2k), E=3, imgsz 640, batch 16, 1 seed (1); dev dilimleri val_blur/val_tilt/val_db/weather_dev",
+    "asama2_on_ucus": "PROXY rejim: data/yolo/yaml/proxy_s0.yaml doğrudan (train proxy_train_s0 = veri ajanının seed'li 10k listesi, val proxy_val_s0 2k), E=30 (close_mosaic=10 → 20+10), 3 seed (1,2,3); K4 kolları AYNI yaml'ı kullanır",
+    "asama3_tam": "TAM rejim (bütçe-kısıtlı, konu.md 'Rejim kararı' A): data/yolo/yaml/full_s0.yaml (train 100k resmî train, eğitim-içi val val5k_s0), E=30, 3 seed (1,2,3)"
+  },
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "3": {
+      "aciklama": "TAM (bütçe-kısıtlı tam rejim, ≥3 seed) — mekanik kurallar + çıpa; asıl karar replikasyon_kapisi.py (orkestratör)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline",
+          "alt": 0.9,
+          "ust": 1.0,
+          "kaynak": "DÜZELTME 2026-10-07 19:3x (şef, aşama-2 ihlali teşhisi sonrası; sonuclar/beklenti-ihlali-k3.md, sonuclar/teshis/k3-asama2-ihlal-teshis.json). Eski üst sınır 0.95 literatür çıpasından (0.541–0.680) türetilmişti; o değerler CCPD dosya-adı bbox ALANI etiketiyle hesaplanır. Bizim etiketimiz 4-köşe zarfı. Aynı proxy tahminleri bbox-alanı GT'sine karşı 0.632–0.638 (çıpa içinde); zarf GT'sine karşı 0.980–0.983 (bağımsız hesap 0.982–0.985). Plaka-kimliği sızıntısı dışlandı (95 ortak-plaka görüntü çıkarılınca Δ<0.001). Yeni aralık: alt 0.90 (proxy 3 seed min 0.980 − 0.08; 10× veride düşüş = kurulum hatası), üst 1.0 (metrik tanımı). Sızıntı kontrolü ayrı kuralla değil, teşhis betiği tam rejimde tekrar koşularak yapılır."
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.97,
+          "ust": 1.0,
+          "kaynak": "Literatür 0.980–0.993 (Xiong 2026 YOLOv8 98.0 doi:10.1371/journal.pone.0339649; Wang 2025 YOLOv5s 99.1 doi:10.1038/s41598-025-18311-4; Satya 2025 YOLOv8n 99.3 doi:10.48084/etasr.9983), tolerans 0.010 (literatur-cipa.md §2.4 Kapı 1); üst sınır metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 7200,
+          "ust": 80000,
+          "kaynak": "rakip/KURULUM.md: tam rejim ≈ 7.3 sa ≈ 26000 s; alt ≈ 0.3×, üst ≈ 3×"
+        }
+      ]
+    }
+  },
+  "_metrik_notu": "Kapı metriği val_mAP50_95 (konu.md ana metrik). val_mAP50 KAPI METRİĞİ YAPILMADI: CCPD-Base'de doygun ve ultralytics 101-nokta enterpolasyonunda kusursuz dedektör tam 0.995 verir → farklı seed'ler bit-bit aynı 0.995 üretip 'farkli_seedler_farkli' kuralını YANLIŞ tetikler (sentetik duman kuru-çalıştırmasında gözlendi). mAP50 literatür çıpası koşum başına ikincil_aralik olarak ve replikasyon_kapisi.py --metrik val_mAP50 ile sınanır.",
+  "_varyant_adlari": "aşama 1 = 'baseline_duman', aşama 2 = 'baseline_proxy' (K4 proxy referansı), aşama 3 = 'baseline'. Ayrı adlar ZORUNLU: replikasyon_kapisi.py ve leaderboard.py varyant adına göre toplar, kuyruk/aşama ayırmaz; aynı ad kullanılırsa proxy ve tam koşumlar replikasyon ortalamasında karışır.",
+  "_son_duzeltme_gerekce": "2026-10-07 15:35 (koşum öncesi): (1) Veri ajanı proxy_train_s0 (seed'li 10k) ve proxy_val_s0 (2k) listelerini hazırladı; aşama 2 bunları --fraction yerine doğrudan proxy_s0.yaml ile kullanır (K4 kollarıyla AYNI veri; alt küme seçimi tek yerde). (2) Aşama 1 duman eşikleri gevşetildi (aralık 0.10→0.05, mAP50 0.30→0.20): duman ≈94 AdamW adımı, 375 iterasyonun 250'si warmup. (3) Süre kaynakları gerçek-CCPD kod-yolu denemesiyle güncellendi. Aşama 2/3 çıpa aralıkları DEĞİŞMEDİ.",
+  "_optimizer_notu": "ultralytics 8.4.174 optimizer=auto (rakip varsayılanı, DEĞİŞTİRİLMEDİ): iterasyon = ceil(N/64)·E ≤ 10000 → AdamW(lr 0.002), > 10000 → MuSGD(lr 0.01, Muon+SGD). Duman (96) ve proxy (157·30=4710) AdamW; tam (1563·30=46890) MuSGD. Tüm kollar aynı rejimde aynı optimizer'ı alır (adil); proxy→tam aktarımında optimizer farkı rakip/KURULUM.md 'Protokol farkları'nda beyan edildi. MuSGD kod yolu YOLOv8n'de doğrulandı (200 görüntü × 2 ep doğrudan API, rc=0)."
+}

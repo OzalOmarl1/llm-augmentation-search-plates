@@ -1,0 +1,47 @@
+{
+  "_aciklama": "ÖN-KAYIT (K2 veri denetimi; veri-hazirlayici, 2026-10-07, kuyruk başlamadan ÖNCE). Bu kuyruk model eğitmez: (a) dogrula = resmî listelerdeki her görüntü diskte mi + başlık boyutu (tam: 341 978 başlık), (b) sizinti = train/val/test/weather arası ad / bayt-özdeş (sha1) / aynı-plaka / dHash yakın-kopya denetimi. Kurallar YALNIZ MEKANİKTİR (çökme yok, sonlu, sayımlar resmî liste boyutlarıyla birebir). Sızıntı SONUÇLARI (bayt-özdeş, dHash sayıları) bulgudur, kural DEĞİLDİR — onlar için aralık konmadı. Kuyruk başladıktan sonra bu dosya DEĞİŞTİRİLMEZ (M1).",
+  "_kaynaklar": {
+    "liste_boyutlari": "data/splits/ccpd_official/*.txt `wc -l` — train 100000, val 99996, test 141982 (şef doğruladı, orkestrasyon_durumu.md K2; ayrıca bu oturumda sha256'ları raw/CCPD2019/splits ile birebir eşit); test = blur 20611 + challenge 50003 + db 10132 + fn 20967 + rotate 10053 + tilt 30216",
+    "weather": "data/raw/.indirme_tamam alt_kumeler.ccpd_weather.jpg = 9999",
+    "duman_degerleri": "bu oturumda foreground duman koşumları: dogrula --boyut-adim 200 → train/val 500'er başlık, toplam_eksik 0, 720x1160 dışı 0 (52.5 sn); sizinti --dhash --limit 3000 → 4×3000, hash_okunamayan 0 (4.7–10 sn)",
+    "ayni_plaka_tam": "ad-düzeyi (görüntü okumadan, deterministik) hesap, bu oturum: train∩test 25748/141982 (%18.13; K2 hazırlıktaki %18.1 ile aynı), train∩val 30029/99996, train∩weather_dev 2463/9999"
+  },
+  "metrik": "veri_hata_sayisi",
+  "yon": "min",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — dogrula (her 200. başlık) ve sizinti (grup başı 3000) kod yolu gerçek veride çalışıyor, metrics.json yazılıyor",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 2},
+        {"tur": "aralik", "alt": 0, "ust": 0, "kaynak": "dogrula 2026-10-07 14:2x (ccpd_dogrulama.json): toplam eksik 0, ayrıştırılamayan 0; duman sizinti hash_okunamayan 0 — okunamayan/eksik dosya beklenmez"},
+        {"tur": "ikincil_aralik", "metrik": "toplam_eksik", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "train_liste", "alt": 100000, "ust": 100000},
+        {"tur": "ikincil_aralik", "metrik": "val_liste", "alt": 99996, "ust": 99996},
+        {"tur": "ikincil_aralik", "metrik": "train_boyut_okunan", "alt": 500, "ust": 500},
+        {"tur": "ikincil_aralik", "metrik": "n_train", "alt": 3000, "ust": 3000},
+        {"tur": "ikincil_aralik", "metrik": "n_test", "alt": 3000, "ust": 3000},
+        {"tur": "ikincil_aralik", "metrik": "n_weather_dev", "alt": 3000, "ust": 3000}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — tüm başlıklar ve tüm görüntülerin sha1/dHash denetimi. (Son aşama olduğu için kuyruk kapıyı kendiliğinden çağırmaz; şef bitince `beklenti_kontrol.py --kuyruk k2-veri --asama 3` koşar.)",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 2},
+        {"tur": "aralik", "alt": 0, "ust": 0, "kaynak": "aynı (aşama 1); tam başlık okumada 720x1160 dışı boyut da hata sayılır — 1/100 ve 1/200 örneklemlerinde 0"},
+        {"tur": "ikincil_aralik", "metrik": "toplam_boyut_okunan", "alt": 341978, "ust": 341978},
+        {"tur": "ikincil_aralik", "metrik": "train_liste", "alt": 100000, "ust": 100000},
+        {"tur": "ikincil_aralik", "metrik": "val_liste", "alt": 99996, "ust": 99996},
+        {"tur": "ikincil_aralik", "metrik": "n_train", "alt": 100000, "ust": 100000},
+        {"tur": "ikincil_aralik", "metrik": "n_val", "alt": 99996, "ust": 99996},
+        {"tur": "ikincil_aralik", "metrik": "n_test", "alt": 141982, "ust": 141982},
+        {"tur": "ikincil_aralik", "metrik": "n_weather_dev", "alt": 9999, "ust": 9999},
+        {"tur": "ikincil_aralik", "metrik": "ad_cakisma_train_x_test", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "ad_cakisma_train_x_val", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "ayni_plaka_train_x_test_test_goruntu_plakasi_train_te_var", "alt": 25748, "ust": 25748},
+        {"tur": "ikincil_aralik", "metrik": "dhash_train_to_test_plakasi_trainde", "alt": 25748, "ust": 25748}
+      ]
+    }
+  }
+}

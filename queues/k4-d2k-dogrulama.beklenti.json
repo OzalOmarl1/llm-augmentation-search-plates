@@ -1,0 +1,57 @@
+{
+  "_aciklama": "ÖN-KAYIT (k4-d2k-dogrulama; K4 Çalışma 2 D2k = proxy_s0'dan --fraction 2000 --alt-kume-seed 0 × 30 epoch, hipotezler/K4-protokol-ek-C-calisma2.md sha256 d0baa2ecf418…). Kuyruk ilk kez başlatılmadan önce yazıldı (2026-10-10T22:29:14); sonra DEĞİŞTİRİLMEZ (M1). Ç2 doğrulama (§4.2, Mod B; Ek C §3) + B2 sürücü adımı.",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "D2K 2k×30 (Ek C §1) — mekanik: rc, NaN, val_mAP50 ≥ 0.5, B0 d2k val_mAP50_95 ≥ 0.5, seed/kol bağlılığı (plasebo yok), süre makul",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3
+        },
+        {
+          "tur": "farkli_seedler_farkli"
+        },
+        {
+          "tur": "kollar_farkli"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "baseline_d2k",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "Ek C (Ç2) — B0 D2k için literatür/ölçüm çıpası YOK (rejim yeni); alt sınır YALNIZ MEKANİK: val_mAP50_95 ≥ 0.5 (öğrenmiyor/kurulum kırık sınırı; k4_duman_B0 2k×3 bile 0.862), üst 1.0 metrik tanımı. Bilimsel kural yok."
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §11.6 mekanik kapı: val_mAP50 ≥ 0.5 (öğrenmiyor/boru hattı kırık sınırı); üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 150,
+          "ust": 3600,
+          "kaynak": "k4_duman_B0 (2k×3, workers 4): epoch_sn 14.4 s, egitim_sure_sn 114.8 s → 2k×30 ≈ 430–600 s; alt 150 s (≈0.3×: koşum gerçekten 30 epoch mu), üst 3600 s (≈6×: CPU'ya düşüş/takılma teşhisi)"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "MEKANİK KAPI satırı (k4_mekanik_kapi.py, CPU) — kendi rc'si kuyruk damgasına yazılır",
+      "kurallar": [
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "_mekanik_kapi": "aşama 3 satırı: M1 rc=0 · M2 NaN yok · M3 val_mAP50≥0.5 · M4 politika sha256 = kayıt · M5 ek_aug.json var ve etkin = politika · M6 plasebo yok · M7 test_/onay_ anahtarı/dilimi yok",
+  "_bilimsel_beklenti": "YOK (kuyruk kapısında). Ek C §2 futility ve §3 tarama/doğrulama kuralları k4_karar.py --calisma d2k esikler|tarama|dogrulama ile uygulanır."
+}

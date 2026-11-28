@@ -1,0 +1,49 @@
+{
+  "_aciklama": "ÖN-KAYIT (c4-duman; Ç4 duman D1, Ek F §7.1). Kuyruk başlatılmadan önce yazıldı (2026-10-12T17:10:32); sonra DEĞİŞTİRİLMEZ (M1).",
+  "metrik": "val_mAP50_95",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN D1 — uzay/3 uç politikası kod yolu (close_mosaic 2, 5 yerel anahtar, 8 ek grup)",
+      "kurallar": [
+        {
+          "tur": "sonlu"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "k4-duman.beklenti.json aşama 1 (2k×3 ≈94 optimizer adımı); Ç1 B0 duman 0.884"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_mAP50",
+          "alt": 0.5,
+          "ust": 1.0,
+          "kaynak": "K4-protokol §11.6 mekanik kapı: val_mAP50 ≥ 0.5 (öğrenmiyor/boru hattı kırık sınırı); üst 1.0 metrik tanımı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 30,
+          "ust": 2200,
+          "kaynak": "k4_duman_hepsi8 (8 ek grup, 2k×3) ölçümü + CPU ≈%20 yavaş (Ek F §12.1) + pay"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "MEKANİK KAPI satırı (k4_mekanik_kapi.py --c4-duman; D1 kapısı)",
+      "kurallar": [
+        {
+          "tur": "min_kosum",
+          "n": 1
+        }
+      ]
+    }
+  },
+  "_mekanik_kapi": "D1: aşama 3 satırı (k4_mekanik_kapi.py): M1 rc · M2 NaN · M3 val_mAP50≥0.5 · M4 politika sha256 = kayıt · M5 ek_aug.json etkin = politika · M6 plasebo yok · M7 test_/onay_ yok · M9 (Ç4) 5 dilim anahtarı var, harici_ anahtarı/yolu yok, args.yaml close_mosaic/flipud/bgr/cutmix/copy_paste = politika, close_mosaic olayı epoch (epochs − close_mosaic)'ta, eğitim listesi sha = proxy_train_s0 (7016b7c1…5bb5) — duman: close_mosaic olayı epoch 1 (= 3 − 2), ek_aug etkin = 8 grup"
+}
