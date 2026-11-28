@@ -1,0 +1,43 @@
+{
+  "rc": 0,
+  "sure_sn": 72.6,
+  "bitis": "2026-10-07T12:43:06",
+  "metrics_var": true,
+  "metrics": {
+    "mAP50": 0.995,
+    "mAP50_95": 0.9235539822852086,
+    "precision": 0.9990801009261472,
+    "recall": 1.0,
+    "val_mAP50": 0.995,
+    "val_mAP50_95": 0.9235539822852086,
+    "val_precision": 0.9990801009261472,
+    "val_recall": 1.0,
+    "dev32_mAP50": 0.995,
+    "dev32_mAP50_95": 0.9287126588465299,
+    "dev32_precision": 0.9956550385603764,
+    "dev32_recall": 1.0,
+    "egitim_sn": 68.1,
+    "egitim_sure_sn": 68.1,
+    "dilim_eval_sn": 1.4,
+    "toplam_sn": 71.1,
+    "epoch": 3,
+    "epoch_istenen": 3,
+    "best_epoch": 3,
+    "n_train": 512,
+    "seed": 1,
+    "imgsz": 640,
+    "batch": 16,
+    "train_epoch_sn_ort": 10.69,
+    "val_epoch_sn_ort": 6.69,
+    "train_img_s": 47.9,
+    "train_img_s_kararli": 130.0,
+    "vram_tepe_mb": 2146,
+    "vram_tepe_alloc_mb": 1851,
+    "param_sayisi": 3011043,
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "cihaz": "cuda:0 / NVIDIA GeForce RTX 4050 Laptop GPU",
+    "alt_grup": {
+      "dev32_mAP50_95": 0.9287126588465299
+    }
+  }
+}

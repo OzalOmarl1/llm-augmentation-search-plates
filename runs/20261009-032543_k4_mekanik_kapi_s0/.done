@@ -1,0 +1,11 @@
+{
+  "rc": 0,
+  "sure_sn": 0.2,
+  "bitis": "2026-10-09T03:25:43",
+  "metrics_var": true,
+  "metrics": {
+    "mekanik_kontrol": 14,
+    "mekanik_ihlal": 0,
+    "rapor": "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\sonuclar\\k4-mekanik-k4-tur1.md"
+  }
+}

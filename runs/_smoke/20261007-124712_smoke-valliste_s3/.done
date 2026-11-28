@@ -1,0 +1,43 @@
+{
+  "rc": 0,
+  "sure_sn": 36.8,
+  "bitis": "2026-10-07T12:47:50",
+  "metrics_var": true,
+  "metrics": {
+    "mAP50": 0.030770305725777828,
+    "mAP50_95": 0.013592234378828847,
+    "precision": 0.0030208333333333333,
+    "recall": 0.90625,
+    "val_mAP50": 0.030770305725777828,
+    "val_mAP50_95": 0.013592234378828847,
+    "val_precision": 0.0030208333333333333,
+    "val_recall": 0.90625,
+    "dev32_mAP50": 0.029070946686753914,
+    "dev32_mAP50_95": 0.009052412501395183,
+    "dev32_precision": 0.0030208333333333333,
+    "dev32_recall": 0.90625,
+    "egitim_sn": 31.2,
+    "egitim_sure_sn": 31.2,
+    "dilim_eval_sn": 2.4,
+    "toplam_sn": 35.4,
+    "epoch": 1,
+    "epoch_istenen": 1,
+    "best_epoch": 1,
+    "n_train": 128,
+    "seed": 3,
+    "imgsz": 640,
+    "batch": 16,
+    "train_epoch_sn_ort": 16.95,
+    "val_epoch_sn_ort": 1.65,
+    "train_img_s": 7.6,
+    "train_img_s_kararli": null,
+    "vram_tepe_mb": 2140,
+    "vram_tepe_alloc_mb": 1852,
+    "param_sayisi": 3011043,
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "cihaz": "cuda:0 / NVIDIA GeForce RTX 4050 Laptop GPU",
+    "alt_grup": {
+      "dev32_mAP50_95": 0.009052412501395183
+    }
+  }
+}

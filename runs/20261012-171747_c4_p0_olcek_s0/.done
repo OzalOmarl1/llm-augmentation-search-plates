@@ -1,0 +1,11 @@
+{
+  "rc": 0,
+  "sure_sn": 356.6,
+  "bitis": "2026-10-12T17:23:46",
+  "metrics_var": true,
+  "metrics": {
+    "n_model": 10,
+    "kuru": 0,
+    "toplam_sn": 355.3
+  }
+}
