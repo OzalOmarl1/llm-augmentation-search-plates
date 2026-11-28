@@ -1,0 +1,37 @@
+# Datasets are NOT redistributed (download them from the official repositories)
+data/raw/
+data/yolo/images/
+data/yolo/labels/
+*.zip
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Per-image predictions are published as a GitHub Release asset, not in the repository
+preds_*.json.gz
+gt_*.json.gz
+MANIFEST_predictions.sha256
+
+# Python
+.venv/
+env/.venv/
+__pycache__/
+*.pyc
+
+# Backups and editor/OS files
+*.bak
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Links created by tools/restore_layout.py (original workspace folder names)
+/araclar
+/hipotezler
+/varyantlar
+/kuyruk
+/sonuclar
+/rakip
