@@ -1,0 +1,4043 @@
+{
+  "zaman": "2026-10-12T08:24:14",
+  "kumeler": {
+    "ccpd2019_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_test.yaml",
+      "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\test.txt",
+      "n": 141982,
+      "sha256": "952011422f413306daf66d1335fcb8d4b71ee922f7050dfec04f81df321891fa",
+      "alt_kume_n": {
+        "ccpd_blur": 20611,
+        "ccpd_challenge": 50003,
+        "ccpd_db": 10132,
+        "ccpd_fn": 20967,
+        "ccpd_rotate": 10053,
+        "ccpd_tilt": 30216
+      }
+    },
+    "ccpd2020_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_ccpd2020_test.yaml",
+      "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\ccpd2020_test.txt",
+      "n": 5006,
+      "sha256": "172bc2f62b0df75c9dcea461ba25e9acec83817b35452749d691b158d75fcbd0"
+    }
+  },
+  "on_ucus": {
+    "zaman": "2026-10-12T01:51:39",
+    "run": "20261007-170711_baseline_proxy_s1",
+    "dilim": "val_blur_s0",
+    "yeniden": 0.9582589057209854,
+    "metrics_json": 0.9582589057209854,
+    "protokol_5_ondalik": 0.95826,
+    "fark": 0.0,
+    "tolerans": 1e-06,
+    "gecti": true,
+    "sure_sn": 18.7,
+    "not": "§5 '0.95826'ya |fark| ≤ 1e-6' metrics.json'daki tam değerle (0.9582589…) uygulanır; yuvarlanmış değere uzaklık zaten 1.1e-6'dır (yuvarlama), bu yüzden kaynak değer esas alınır."
+  },
+  "plan": {
+    "zaman": "2026-10-12T01:51:19",
+    "modeller": [
+      {
+        "run": "20261007-191756_baseline_s1",
+        "grup": "T-tam",
+        "calisma": "T",
+        "varyant": "baseline",
+        "seed": 1,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261007-191756_baseline_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "4877ad06a43ff1691cc76f82e694920ce06fadb8b118914c95982c5a89d302a5",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k5_t_tam_sha.json"
+      },
+      {
+        "run": "20261008-012926_baseline_s2",
+        "grup": "T-tam",
+        "calisma": "T",
+        "varyant": "baseline",
+        "seed": 2,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261008-012926_baseline_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "d9d3e2b76615dd1f8086c6b7143360a124dec67cd85ed8ada6c1584cb8bd4280",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k5_t_tam_sha.json"
+      },
+      {
+        "run": "20261008-072544_baseline_s3",
+        "grup": "T-tam",
+        "calisma": "T",
+        "varyant": "baseline",
+        "seed": 3,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261008-072544_baseline_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "25ed55771cf2b37016d5ffa78e75bc98200c1e1b905ac1b763033c381cbcce5d",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k5_t_tam_sha.json"
+      },
+      {
+        "run": "20261010-084543_B2_tune_m04_s1",
+        "grup": "T-tam",
+        "calisma": "T",
+        "varyant": "B2_tune_m04",
+        "seed": 1,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-084543_B2_tune_m04_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "d6c37edda25c5abe127eb1c71987581c1e49417de69ede7dfb8da956cc74820c",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k5_t_tam_sha.json"
+      },
+      {
+        "run": "20261007-170711_baseline_proxy_s1",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "baseline_proxy",
+        "seed": 1,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261007-170711_baseline_proxy_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "be38a3272ba93680b63926e6836f4784faf7b732beec090e5a18a577dd50a36f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261007-175049_baseline_proxy_s2",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "baseline_proxy",
+        "seed": 2,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261007-175049_baseline_proxy_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "ec69c3f2e833a16be372d86e4a6d1303971c6759739d392ecbfcd79f4d7a42c5",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261007-183444_baseline_proxy_s3",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "baseline_proxy",
+        "seed": 3,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261007-183444_baseline_proxy_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "450537c624869b138b134b552f895adf5c8f8dd63631d1a81fb9e7a4efe8294f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261009-020216_baseline_proxy_s4",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "baseline_proxy",
+        "seed": 4,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-020216_baseline_proxy_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261009-024454_baseline_proxy_s5",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "baseline_proxy",
+        "seed": 5,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-024454_baseline_proxy_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261009-195425_B2_tune_m04_s1",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "B2_tune_m04",
+        "seed": 1,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-195425_B2_tune_m04_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "d62a8b46d3ff07ed330cde0a200ce81e688eb9c2ebbee7437cfd17ab21b7fd5f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261009-220925_B2_tune_m04_s2",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "B2_tune_m04",
+        "seed": 2,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-220925_B2_tune_m04_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "6c510a98c09b56f0665505b889c157972733ac9ae2542e58ad86cd1385379a56",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261010-061922_B2_tune_m04_s3",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "B2_tune_m04",
+        "seed": 3,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-061922_B2_tune_m04_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "5d8e54ca3a575543ab430fc9a68fe8e0c81fa57640300fd83913f8cd6b63bdd9",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261010-070018_B2_tune_m04_s4",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "B2_tune_m04",
+        "seed": 4,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-070018_B2_tune_m04_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261010-074001_B2_tune_m04_s5",
+        "grup": "T-Ç1",
+        "calisma": "C1",
+        "varyant": "B2_tune_m04",
+        "seed": 5,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-074001_B2_tune_m04_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json"
+      },
+      {
+        "run": "20261010-143949_baseline_d2k_s1",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "baseline_d2k",
+        "seed": 1,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-143949_baseline_d2k_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "bb7e022c802e5dd19b267a7a9a5077a9051f1f55b232eb2ff439783bef83e832",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-145155_baseline_d2k_s2",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "baseline_d2k",
+        "seed": 2,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-145155_baseline_d2k_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "9718d1bd562bedc30185fa70c83c160d4a0d6c8f8b9a5842f4159b48e66d9c22",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-150345_baseline_d2k_s3",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "baseline_d2k",
+        "seed": 3,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-150345_baseline_d2k_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "a49c031cc9b12ab4b2c5b0977fd5d89b4c32fee64103fef7abdd4a3c7661532c",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-151535_baseline_d2k_s4",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "baseline_d2k",
+        "seed": 4,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-151535_baseline_d2k_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "678b0d64e9f49c9414cf0aa418e4468edb697c0c4a9d5be0f62483a721f122b0",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-152726_baseline_d2k_s5",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "baseline_d2k",
+        "seed": 5,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-152726_baseline_d2k_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "984bae84e5e202f9462a7bf123c8216688afd7e86667d44f649a93d2a6e0a78c",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-181738_B2_tune_d2k_m02_s1",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "B2_tune_d2k_m02",
+        "seed": 1,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-181738_B2_tune_d2k_m02_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "8304363d07e51289b838fd4f47fe1e78046264e2c4033fb4d4bd204b78c04054",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-185543_B2_tune_d2k_m02_s2",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "B2_tune_d2k_m02",
+        "seed": 2,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-185543_B2_tune_d2k_m02_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "5173d3b3d66c18b7b9441b4550297cf660823dc50e07b12ac704b55940ce0a79",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-233137_B2_tune_d2k_m02_s3",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "B2_tune_d2k_m02",
+        "seed": 3,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-233137_B2_tune_d2k_m02_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "086959ddbe718f6852f99cce94c96643a6850b348b84d937d5d6e23b89ac0433",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261010-235712_B2_tune_d2k_m02_s4",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "B2_tune_d2k_m02",
+        "seed": 4,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-235712_B2_tune_d2k_m02_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "15e1215edd5ce70e4424f87682a27c8101ccee971f708825556d4e9146f0639d",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261011-000900_B2_tune_d2k_m02_s5",
+        "grup": "T-Ç2",
+        "calisma": "C2",
+        "varyant": "B2_tune_d2k_m02",
+        "seed": 5,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-000900_B2_tune_d2k_m02_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "c112e64b6c33b03ccbb70fc43ba69d576b0c1f97c700ba126b9eb83b49b4ab95",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json"
+      },
+      {
+        "run": "20261011-054223_baseline_d2kb_s1",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "baseline_d2kb",
+        "seed": 1,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-054223_baseline_d2kb_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "f82fcb3e8445b0bbdafb6a0ad101f6c03a43708da5e4cfbd700715b14ffe8a51",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-055411_baseline_d2kb_s2",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "baseline_d2kb",
+        "seed": 2,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-055411_baseline_d2kb_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "f89f3215d5e86925c41130568ddbbf1615ddeac5039feb49e6b539cb95ee7f07",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-060556_baseline_d2kb_s3",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "baseline_d2kb",
+        "seed": 3,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-060556_baseline_d2kb_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "0f83bbeb21f276da6f0b0dbfc0899f6179dd16862b73bb6fbf8cec76ac8ecfbf",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-061743_baseline_d2kb_s4",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "baseline_d2kb",
+        "seed": 4,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-061743_baseline_d2kb_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "7f95f1e22b90c6c33f850cddb2a8e0353eb5f212b67d04d4e6557f02ce62469a",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-062947_baseline_d2kb_s5",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "baseline_d2kb",
+        "seed": 5,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-062947_baseline_d2kb_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "7a986625d342d062349465516c8b6679df6d6698a5bfb1c4263f43f023d46b7f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-221647_A3_llm_j06_d2kb_s1",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "A3_llm_j06_d2kb",
+        "seed": 1,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-221647_A3_llm_j06_d2kb_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "138de67186ec889e8d3751e48b94b389544f026c1d07f4e2672caea6d5b2dd0f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-225508_A3_llm_j06_d2kb_s2",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "A3_llm_j06_d2kb",
+        "seed": 2,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-225508_A3_llm_j06_d2kb_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "274d19abbaaeffe60aceb0dcece78dd0c7c4d415be3e1fc8bf4e96a787e4649b",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-235748_A3_llm_j06_d2kb_s3",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "A3_llm_j06_d2kb",
+        "seed": 3,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-235748_A3_llm_j06_d2kb_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "aa1001b30c69c7efdda3df1899d56210b4974ddeacbb0413313bb57af910a5e9",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261012-002234_A3_llm_j06_d2kb_s4",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "A3_llm_j06_d2kb",
+        "seed": 4,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261012-002234_A3_llm_j06_d2kb_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "1293dbfdbce5784c888ed86287b2b97032d9f0af94f473b52283610f90eb1f0f",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261012-004644_A3_llm_j06_d2kb_s5",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "A3_llm_j06_d2kb",
+        "seed": 5,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261012-004644_A3_llm_j06_d2kb_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "5e727efe89ef0661393dcf1ef59fef2ce2705cab0dec4ffb53635901286e6745",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-200305_B2_tune_d2kb_m04_s1",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "B2_tune_d2kb_m04",
+        "seed": 1,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-200305_B2_tune_d2kb_m04_s1/ul/train/weights/best.pt",
+        "beklenen_sha": "6fa3a810831a159cfce5ff3f538810133bacd1c7b7b91f3cf10d9327c4d030ff",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261011-204046_B2_tune_d2kb_m04_s2",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "B2_tune_d2kb_m04",
+        "seed": 2,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261011-204046_B2_tune_d2kb_m04_s2/ul/train/weights/best.pt",
+        "beklenen_sha": "1d00533f335eb801a87d361ce7fdfcdf50c63b5cf4a864a9197f85f471ffacf7",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261012-000958_B2_tune_d2kb_m04_s3",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "B2_tune_d2kb_m04",
+        "seed": 3,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261012-000958_B2_tune_d2kb_m04_s3/ul/train/weights/best.pt",
+        "beklenen_sha": "b20ee30397e877f4b5a2faea18fea460a2a912f8e9028efb5e787ba582c4a329",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261012-003435_B2_tune_d2kb_m04_s4",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "B2_tune_d2kb_m04",
+        "seed": 4,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261012-003435_B2_tune_d2kb_m04_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "b26a25e81a37e945838a14a8004ad30a8a8bd0cb528d85b4b8cc947167636ef2",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      },
+      {
+        "run": "20261012-005845_B2_tune_d2kb_m04_s5",
+        "grup": "T-Ç3",
+        "calisma": "C3",
+        "varyant": "B2_tune_d2kb_m04",
+        "seed": 5,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261012-005845_B2_tune_d2kb_m04_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "f3e1ea9b93813be22a480e1de209d844649452d4998e1a7aaf071194cb68aa4d",
+        "sha_kaynak": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json"
+      }
+    ],
+    "eksik": [],
+    "calismalar": {
+      "C1": {
+        "calisma": "C1",
+        "grup": "T-Ç1",
+        "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json",
+        "dondurma_sha256": "caf7d8b7422026da76f4127d5dd503019dfd53b4181508179e7717b3cfffe27f",
+        "dondurma_zaman": "2026-10-10T08:20:29",
+        "finalistler": {
+          "ajan": "B0",
+          "B1": "B0",
+          "B2": "B2_tune_m04"
+        },
+        "rol_varyant": {
+          "B0": "baseline_proxy",
+          "B2": "B2_tune_m04"
+        },
+        "eksik": []
+      },
+      "C2": {
+        "calisma": "C2",
+        "grup": "T-Ç2",
+        "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json",
+        "dondurma_sha256": "d5f7481c42ede08b22418146e91224acfc8a43ded3b2208ce76d8cb997309795",
+        "dondurma_zaman": "2026-10-11T00:22:33",
+        "finalistler": {
+          "ajan": "B0",
+          "B1": "B0",
+          "B2": "B2_tune_d2k_m02"
+        },
+        "rol_varyant": {
+          "B0": "baseline_d2k",
+          "B2": "B2_tune_d2k_m02"
+        },
+        "eksik": []
+      },
+      "C3": {
+        "calisma": "C3",
+        "grup": "T-Ç3",
+        "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json",
+        "dondurma_sha256": "ef25b456b053db4a5c201a7a131af1317ef0a1ed49c8b8fec63439aaa91d1701",
+        "dondurma_zaman": "2026-10-12T01:12:17",
+        "finalistler": {
+          "ajan": "A3_llm_j06_d2kb",
+          "B1": "B0",
+          "B2": "B2_tune_d2kb_m04",
+          "A3": "A3_llm_j06_d2kb"
+        },
+        "rol_varyant": {
+          "B0": "baseline_d2kb",
+          "A3": "A3_llm_j06_d2kb",
+          "B2": "B2_tune_d2kb_m04"
+        },
+        "eksik": []
+      }
+    },
+    "atlanan_calismalar": {}
+  },
+  "arizada_yeniden_kullanilan": [],
+  "sayim_uyarilari": [],
+  "modeller": {
+    "20261007-191756_baseline_s1": {
+      "run": "20261007-191756_baseline_s1",
+      "grup": "T-tam",
+      "calisma": "T",
+      "varyant": "baseline",
+      "seed": 1,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "4877ad06a43ff1691cc76f82e694920ce06fadb8b118914c95982c5a89d302a5",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9918420166452979,
+          "mAP50_95": 0.8601876304936603,
+          "precision": 0.9949733731276754,
+          "recall": 0.9954571706272626,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9933189663124434,
+              "mAP50_95": 0.8467936827708931,
+              "precision": 0.9969426835723548,
+              "recall": 0.9967156719503931,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907414496157055,
+              "mAP50_95": 0.8690795822513872,
+              "precision": 0.9940515156813771,
+              "recall": 0.9947203167809932,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9915347445459625,
+              "mAP50_95": 0.7781904843244561,
+              "precision": 0.9917320528848964,
+              "recall": 0.9916107382550335,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.988670130019366,
+              "mAP50_95": 0.8447632016189932,
+              "precision": 0.9915249293497064,
+              "recall": 0.9926551247197978,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9931104394275475,
+              "mAP50_95": 0.909460697472982,
+              "precision": 0.9967191979611596,
+              "recall": 0.997266098242764,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944367474262983,
+              "mAP50_95": 0.8765317541726129,
+              "precision": 0.9981802329352583,
+              "recall": 0.9984328979167449,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.974492403219693,
+          "mAP50_95": 0.7330096726465967,
+          "precision": 0.9813776531838205,
+          "recall": 0.9790251697962445,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:04:16"
+    },
+    "20261008-012926_baseline_s2": {
+      "run": "20261008-012926_baseline_s2",
+      "grup": "T-tam",
+      "calisma": "T",
+      "varyant": "baseline",
+      "seed": 2,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "d9d3e2b76615dd1f8086c6b7143360a124dec67cd85ed8ada6c1584cb8bd4280",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916978114939046,
+          "mAP50_95": 0.8596950363659606,
+          "precision": 0.9948968384472383,
+          "recall": 0.9955050115748686,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9933654202705149,
+              "mAP50_95": 0.8468847842570038,
+              "precision": 0.9968943565761845,
+              "recall": 0.99673212948765,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906842460271712,
+              "mAP50_95": 0.8694556609255489,
+              "precision": 0.9939447117983946,
+              "recall": 0.9948203107813531,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9913354979400975,
+              "mAP50_95": 0.7800437251725383,
+              "precision": 0.991172966814056,
+              "recall": 0.9915120410580339,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886608173947826,
+              "mAP50_95": 0.8425243516135001,
+              "precision": 0.9918992074097622,
+              "recall": 0.9927791709734763,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930600613263408,
+              "mAP50_95": 0.9059874681334122,
+              "precision": 0.9964230124250362,
+              "recall": 0.9975464711020425,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943636158537897,
+              "mAP50_95": 0.8739377174845444,
+              "precision": 0.9980327657368616,
+              "recall": 0.9983783425999471,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9841524893877169,
+          "mAP50_95": 0.7404172620132601,
+          "precision": 0.992965944542487,
+          "recall": 0.9587748690603043,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:14:08"
+    },
+    "20261008-072544_baseline_s3": {
+      "run": "20261008-072544_baseline_s3",
+      "grup": "T-tam",
+      "calisma": "T",
+      "varyant": "baseline",
+      "seed": 3,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "25ed55771cf2b37016d5ffa78e75bc98200c1e1b905ac1b763033c381cbcce5d",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9917282639880475,
+          "mAP50_95": 0.8578203199979946,
+          "precision": 0.9950012306497588,
+          "recall": 0.9953723645102556,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932796313721695,
+              "mAP50_95": 0.8466679984475707,
+              "precision": 0.996869011001244,
+              "recall": 0.9967978264033769,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906666018077467,
+              "mAP50_95": 0.8685500027549515,
+              "precision": 0.994103477881771,
+              "recall": 0.9946301414595994,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9915858986154318,
+              "mAP50_95": 0.7770267731604732,
+              "precision": 0.9921038235284653,
+              "recall": 0.9920534791290505,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886317201317848,
+              "mAP50_95": 0.8398748443456656,
+              "precision": 0.9918025142922491,
+              "recall": 0.9925141075639478,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9931742755636745,
+              "mAP50_95": 0.9083128736422481,
+              "precision": 0.9964220012944262,
+              "recall": 0.9972635560519775,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943941215348098,
+              "mAP50_95": 0.8702944605402662,
+              "precision": 0.9980271779851302,
+              "recall": 0.998179772306063,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9740109537622799,
+          "mAP50_95": 0.7379041319313833,
+          "precision": 0.9920666442788397,
+          "recall": 0.9492414038523924,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:24:13"
+    },
+    "20261010-084543_B2_tune_m04_s1": {
+      "run": "20261010-084543_B2_tune_m04_s1",
+      "grup": "T-tam",
+      "calisma": "T",
+      "varyant": "B2_tune_m04",
+      "seed": 1,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d6c37edda25c5abe127eb1c71987581c1e49417de69ede7dfb8da956cc74820c",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9918010117289984,
+          "mAP50_95": 0.8641307329634793,
+          "precision": 0.9952539467954084,
+          "recall": 0.995469396373032,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9934482612162219,
+              "mAP50_95": 0.8548331963575052,
+              "precision": 0.9970586077220842,
+              "recall": 0.997331522002814,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906691615667359,
+              "mAP50_95": 0.8735507855410299,
+              "precision": 0.9942020686624697,
+              "recall": 0.9944971234254747,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9916856540080009,
+              "mAP50_95": 0.7885176115716888,
+              "precision": 0.9926949865104159,
+              "recall": 0.9925018958585144,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.988745873360537,
+              "mAP50_95": 0.8459359509625646,
+              "precision": 0.9923235998084152,
+              "recall": 0.992625193061858,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9928990468306681,
+              "mAP50_95": 0.907162945425454,
+              "precision": 0.9968183523780809,
+              "recall": 0.9972826038118141,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994341346706985,
+              "mAP50_95": 0.8751123148991476,
+              "precision": 0.9981803623703593,
+              "recall": 0.998504048198941,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9745516875848418,
+          "mAP50_95": 0.7344227443438271,
+          "precision": 0.9859183262924964,
+          "recall": 0.9790251697962445,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:34:05"
+    },
+    "20261007-170711_baseline_proxy_s1": {
+      "run": "20261007-170711_baseline_proxy_s1",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "baseline_proxy",
+      "seed": 1,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "be38a3272ba93680b63926e6836f4784faf7b732beec090e5a18a577dd50a36f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913804229775655,
+          "mAP50_95": 0.8407178056260614,
+          "precision": 0.9921510575312934,
+          "recall": 0.9926776221926311,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931288934716018,
+              "mAP50_95": 0.8241590814448134,
+              "precision": 0.9950913875763812,
+              "recall": 0.9934054443232391,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907584125450242,
+              "mAP50_95": 0.8548591296983498,
+              "precision": 0.9928814946431418,
+              "recall": 0.9930303841429173,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9805040336523181,
+              "mAP50_95": 0.7520305452877389,
+              "precision": 0.9875913901950425,
+              "recall": 0.9859849980260561,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9878475069663903,
+              "mAP50_95": 0.8267315353525992,
+              "precision": 0.9863005350548915,
+              "recall": 0.9884103591357848,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924868546182299,
+              "mAP50_95": 0.8869140914271612,
+              "precision": 0.9947012904456635,
+              "recall": 0.9945289963195066,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9940976573115068,
+              "mAP50_95": 0.855250142376334,
+              "precision": 0.9938581076755625,
+              "recall": 0.9960890341152454,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9641979040853798,
+          "mAP50_95": 0.693611455442781,
+          "precision": 0.9678391959798995,
+          "recall": 0.9618457850579305,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:44:01"
+    },
+    "20261007-175049_baseline_proxy_s2": {
+      "run": "20261007-175049_baseline_proxy_s2",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "baseline_proxy",
+      "seed": 2,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "ec69c3f2e833a16be372d86e4a6d1303971c6759739d392ecbfcd79f4d7a42c5",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916047351561578,
+          "mAP50_95": 0.8424464684782305,
+          "precision": 0.9924742706701298,
+          "recall": 0.9929218734306703,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931023080592457,
+              "mAP50_95": 0.8228595097966304,
+              "precision": 0.9949468159716205,
+              "recall": 0.9935026453361323,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.990677736696606,
+              "mAP50_95": 0.8552046726338874,
+              "precision": 0.9922617397180196,
+              "recall": 0.99242527485944,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.990656063243591,
+              "mAP50_95": 0.7486279982642225,
+              "precision": 0.9878556312209051,
+              "recall": 0.9874803540508824,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886235807506955,
+              "mAP50_95": 0.8276300689085068,
+              "precision": 0.9885517530206842,
+              "recall": 0.9899842609815425,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930055029570348,
+              "mAP50_95": 0.8838850870197321,
+              "precision": 0.9953199042650532,
+              "recall": 0.9942832622795487,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943784754967812,
+              "mAP50_95": 0.8605883306940685,
+              "precision": 0.9959834257147275,
+              "recall": 0.9959293089753772,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.974458685893055,
+          "mAP50_95": 0.7007789674263473,
+          "precision": 0.9906516305550833,
+          "recall": 0.9598481821813823,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T02:53:52"
+    },
+    "20261007-183444_baseline_proxy_s3": {
+      "run": "20261007-183444_baseline_proxy_s3",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "baseline_proxy",
+      "seed": 3,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "450537c624869b138b134b552f895adf5c8f8dd63631d1a81fb9e7a4efe8294f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913567071423893,
+          "mAP50_95": 0.8419074928902843,
+          "precision": 0.9924433244396491,
+          "recall": 0.9930765871730219,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9928949538063052,
+              "mAP50_95": 0.8189304820957654,
+              "precision": 0.993125096082922,
+              "recall": 0.9936926883702877,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905101283158315,
+              "mAP50_95": 0.8571245165578583,
+              "precision": 0.9923671350263473,
+              "recall": 0.9932351829302164,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9896956577036142,
+              "mAP50_95": 0.7458922741469681,
+              "precision": 0.9852004186927102,
+              "recall": 0.9864784840110541,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9884063075715244,
+              "mAP50_95": 0.8339286908790922,
+              "precision": 0.9888273168881331,
+              "recall": 0.9904135069394763,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927069765575111,
+              "mAP50_95": 0.8872166467442941,
+              "precision": 0.9955829564914954,
+              "recall": 0.9956231970556053,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942631444201773,
+              "mAP50_95": 0.8624160325608461,
+              "precision": 0.9958332391115435,
+              "recall": 0.99660167456154,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9631650384771281,
+          "mAP50_95": 0.6779463532614,
+          "precision": 0.9511954159257063,
+          "recall": 0.9616460247702757,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:03:47"
+    },
+    "20261009-020216_baseline_proxy_s4": {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "baseline_proxy",
+      "seed": 4,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914325633658928,
+          "mAP50_95": 0.8390945112587845,
+          "precision": 0.9932343417930307,
+          "recall": 0.992612218426054,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930024580947591,
+              "mAP50_95": 0.8195658779840299,
+              "precision": 0.9948114061354121,
+              "recall": 0.9923827082625782,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906222094509548,
+              "mAP50_95": 0.8555728684025491,
+              "precision": 0.9926376540613981,
+              "recall": 0.9922618242219066,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9804584784879684,
+              "mAP50_95": 0.7410085237055843,
+              "precision": 0.9877366270192196,
+              "recall": 0.9857294374911825,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885131571171436,
+              "mAP50_95": 0.8306363770815051,
+              "precision": 0.9901551565874513,
+              "recall": 0.9911289168693661,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924555462613921,
+              "mAP50_95": 0.885621012139646,
+              "precision": 0.9956103966766392,
+              "recall": 0.9927071318396864,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942984250463637,
+              "mAP50_95": 0.8551831369299279,
+              "precision": 0.9967887511219727,
+              "recall": 0.9964693048886853,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9745706466325279,
+          "mAP50_95": 0.7208476835618182,
+          "precision": 0.9692704203013481,
+          "recall": 0.9766280463443867,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:13:41"
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "baseline_proxy",
+      "seed": 5,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913292845138664,
+          "mAP50_95": 0.8392077583487978,
+          "precision": 0.9914068779249907,
+          "recall": 0.9913510872426957,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9927226191874728,
+              "mAP50_95": 0.8165451226835077,
+              "precision": 0.9931575527809077,
+              "recall": 0.9929485437466613,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906393177533457,
+              "mAP50_95": 0.8538445414242279,
+              "precision": 0.9912189603105602,
+              "recall": 0.9910605363678179,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9806449779090362,
+              "mAP50_95": 0.7485080949410474,
+              "precision": 0.985507935476074,
+              "recall": 0.9872680615870509,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9876650730702069,
+              "mAP50_95": 0.8272750417979834,
+              "precision": 0.986017158098919,
+              "recall": 0.9887808813104119,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.992776316789294,
+              "mAP50_95": 0.8896836945051673,
+              "precision": 0.994402400990015,
+              "recall": 0.9895841382434215,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994304810933917,
+              "mAP50_95": 0.8558066577894682,
+              "precision": 0.9955540180702188,
+              "recall": 0.9945724119671697,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9836754742706868,
+          "mAP50_95": 0.6855483082821331,
+          "precision": 0.9918525685738783,
+          "recall": 0.9534558529764283,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:23:34"
+    },
+    "20261009-195425_B2_tune_m04_s1": {
+      "run": "20261009-195425_B2_tune_m04_s1",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "B2_tune_m04",
+      "seed": 1,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d62a8b46d3ff07ed330cde0a200ce81e688eb9c2ebbee7437cfd17ab21b7fd5f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916155869082455,
+          "mAP50_95": 0.851380067339135,
+          "precision": 0.9934127944966732,
+          "recall": 0.9941939040081058,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932774616233389,
+              "mAP50_95": 0.8335766197524486,
+              "precision": 0.9951412290804331,
+              "recall": 0.9950997040415313,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906940915457976,
+              "mAP50_95": 0.8627080464424971,
+              "precision": 0.9928689342156102,
+              "recall": 0.9940532152905661,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9910863906279779,
+              "mAP50_95": 0.7702420255756508,
+              "precision": 0.9890414090097125,
+              "recall": 0.9894393999210422,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9887539887026331,
+              "mAP50_95": 0.8431791143942322,
+              "precision": 0.989759162458387,
+              "recall": 0.9910514907469619,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925082350446589,
+              "mAP50_95": 0.8889956969946201,
+              "precision": 0.9952293464640138,
+              "recall": 0.996072275150964,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994212028852763,
+              "mAP50_95": 0.8709731703084248,
+              "precision": 0.9972188658016963,
+              "recall": 0.9968064856193857,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9636764372869259,
+          "mAP50_95": 0.6881378511008327,
+          "precision": 0.9638794651766115,
+          "recall": 0.9648421893727527,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:33:29"
+    },
+    "20261009-220925_B2_tune_m04_s2": {
+      "run": "20261009-220925_B2_tune_m04_s2",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "B2_tune_m04",
+      "seed": 2,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "6c510a98c09b56f0665505b889c157972733ac9ae2542e58ad86cd1385379a56",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916559128220283,
+          "mAP50_95": 0.8457561079065373,
+          "precision": 0.9935936176363637,
+          "recall": 0.9944500007043147,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9933041248445305,
+              "mAP50_95": 0.8279869504851576,
+              "precision": 0.9958278655084872,
+              "recall": 0.9959220844285881,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9908253941155356,
+              "mAP50_95": 0.8583919022490628,
+              "precision": 0.9929476221709118,
+              "recall": 0.9939611568092807,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9909893912695481,
+              "mAP50_95": 0.7614666808064878,
+              "precision": 0.990042641602014,
+              "recall": 0.9906237662850375,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9884152646023396,
+              "mAP50_95": 0.8323456946980903,
+              "precision": 0.9899948049876828,
+              "recall": 0.9913673868459961,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927256780388846,
+              "mAP50_95": 0.8848732059420404,
+              "precision": 0.9956422718973736,
+              "recall": 0.9956231970556053,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941986121185931,
+              "mAP50_95": 0.8621881927015146,
+              "precision": 0.996231232182168,
+              "recall": 0.9973065004589963,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738179315180072,
+          "mAP50_95": 0.6958914962953195,
+          "precision": 0.989380063057735,
+          "recall": 0.9491187463043458,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:43:22"
+    },
+    "20261010-061922_B2_tune_m04_s3": {
+      "run": "20261010-061922_B2_tune_m04_s3",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "B2_tune_m04",
+      "seed": 3,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "5d8e54ca3a575543ab430fc9a68fe8e0c81fa57640300fd83913f8cd6b63bdd9",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916022307641084,
+          "mAP50_95": 0.8485713009572263,
+          "precision": 0.9938625268341752,
+          "recall": 0.9945346189253867,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931518910434572,
+              "mAP50_95": 0.8350154704154293,
+              "precision": 0.9964998980802565,
+              "recall": 0.9961670952404056,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907252786424267,
+              "mAP50_95": 0.8614942891943592,
+              "precision": 0.9929276385172378,
+              "recall": 0.9939404154451251,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9911058351160962,
+              "mAP50_95": 0.7692081008171212,
+              "precision": 0.99160116361792,
+              "recall": 0.9904707449976945,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9888090162329232,
+              "mAP50_95": 0.8317562254540416,
+              "precision": 0.9899946898716245,
+              "recall": 0.9910265967784927,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927967645187965,
+              "mAP50_95": 0.8901935148801211,
+              "precision": 0.9956251586089198,
+              "recall": 0.9960715708259713,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942253613816414,
+              "mAP50_95": 0.8605311282065541,
+              "precision": 0.9968260980093553,
+              "recall": 0.997838253927743,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9741188383821625,
+          "mAP50_95": 0.696814271363979,
+          "precision": 0.9784664922519621,
+          "recall": 0.9712345185777067,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T03:53:18"
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "B2_tune_m04",
+      "seed": 4,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915148640866794,
+          "mAP50_95": 0.8480283142750256,
+          "precision": 0.9927011054128703,
+          "recall": 0.9943184042821477,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931432966225657,
+              "mAP50_95": 0.832892013359025,
+              "precision": 0.9959242463261743,
+              "recall": 0.9958607136327771,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906638586173656,
+              "mAP50_95": 0.8602358106651214,
+              "precision": 0.992508728343243,
+              "recall": 0.9936055188040069,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9907434412854141,
+              "mAP50_95": 0.7705874942096986,
+              "precision": 0.9898028721282897,
+              "recall": 0.9909198578760363,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882799628129226,
+              "mAP50_95": 0.832877042235397,
+              "precision": 0.986936675356132,
+              "recall": 0.9909048794274231,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9928413860253865,
+              "mAP50_95": 0.8855720430553362,
+              "precision": 0.9955254685962753,
+              "recall": 0.9959135613185279,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994320371978364,
+              "mAP50_95": 0.8632597264483435,
+              "precision": 0.9956718204425656,
+              "recall": 0.9973446683161612,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738595286313916,
+          "mAP50_95": 0.7058840572538598,
+          "precision": 0.9669914495923643,
+          "recall": 0.9714342788653616,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:03:14"
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "grup": "T-Ç1",
+      "calisma": "C1",
+      "varyant": "B2_tune_m04",
+      "seed": 5,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914754965134682,
+          "mAP50_95": 0.8507106547146395,
+          "precision": 0.993887239133969,
+          "recall": 0.9939994496710607,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930809682746052,
+              "mAP50_95": 0.8337763932708443,
+              "precision": 0.9959648253431772,
+              "recall": 0.9957789529862695,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905233576739736,
+              "mAP50_95": 0.8595925802896967,
+              "precision": 0.9931743763735881,
+              "recall": 0.9933803971761694,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906128453139192,
+              "mAP50_95": 0.7665430032035737,
+              "precision": 0.9899724320005547,
+              "recall": 0.9895380971180419,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9889258140133235,
+              "mAP50_95": 0.8393151252178507,
+              "precision": 0.9907594565913889,
+              "recall": 0.9911289168693661,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924469102110351,
+              "mAP50_95": 0.8892656798991156,
+              "precision": 0.9956376761974169,
+              "recall": 0.9953247786730329,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942009142332375,
+              "mAP50_95": 0.870454783026221,
+              "precision": 0.9966593846904468,
+              "recall": 0.9972514935000724,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9539364098256551,
+          "mAP50_95": 0.6911604113190459,
+          "precision": 0.976725193956717,
+          "recall": 0.9556532161406313,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:13:07"
+    },
+    "20261010-143949_baseline_d2k_s1": {
+      "run": "20261010-143949_baseline_d2k_s1",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "baseline_d2k",
+      "seed": 1,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "bb7e022c802e5dd19b267a7a9a5077a9051f1f55b232eb2ff439783bef83e832",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9911030083824441,
+          "mAP50_95": 0.824569694511603,
+          "precision": 0.9881139690888008,
+          "recall": 0.9863222098575876,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929088981106541,
+              "mAP50_95": 0.8023057802506788,
+              "precision": 0.9930195694991799,
+              "recall": 0.9800875696180388,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9902767724048189,
+              "mAP50_95": 0.8398453790521299,
+              "precision": 0.989702883529209,
+              "recall": 0.9880807151570906,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9800887466822701,
+              "mAP50_95": 0.7347109189918385,
+              "precision": 0.9831745265807778,
+              "recall": 0.974663829344544,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9875281132388359,
+              "mAP50_95": 0.8075701659498746,
+              "precision": 0.9810655199799514,
+              "recall": 0.9835385944986746,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9919671558961584,
+              "mAP50_95": 0.860387833493698,
+              "precision": 0.9912873855471597,
+              "recall": 0.9846336065499499,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941390866117474,
+              "mAP50_95": 0.8425503362338993,
+              "precision": 0.9919528079074822,
+              "recall": 0.9945724119671697,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9632983997517246,
+          "mAP50_95": 0.6780460459381373,
+          "precision": 0.983884784652039,
+          "recall": 0.9390731122652817,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:23:00"
+    },
+    "20261010-145155_baseline_d2k_s2": {
+      "run": "20261010-145155_baseline_d2k_s2",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "baseline_d2k",
+      "seed": 2,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "9718d1bd562bedc30185fa70c83c160d4a0d6c8f8b9a5842f4159b48e66d9c22",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913226063022407,
+          "mAP50_95": 0.8267001060598226,
+          "precision": 0.987067955498338,
+          "recall": 0.9886175194224807,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9926727028245885,
+              "mAP50_95": 0.8120255946844555,
+              "precision": 0.9887729292360342,
+              "recall": 0.9870587994747853,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9903786086418562,
+              "mAP50_95": 0.8433732278934072,
+              "precision": 0.9893915312974522,
+              "recall": 0.9892006479611223,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9805947104899128,
+              "mAP50_95": 0.7370655568404895,
+              "precision": 0.9780587190923498,
+              "recall": 0.976699004571093,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9874158649467561,
+              "mAP50_95": 0.8051615491727029,
+              "precision": 0.9798544460161118,
+              "recall": 0.9803977679210187,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929588345426935,
+              "mAP50_95": 0.8661533556278072,
+              "precision": 0.9936390840939362,
+              "recall": 0.9944737047479608,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942812371770468,
+              "mAP50_95": 0.839514554434448,
+              "precision": 0.9932750119024677,
+              "recall": 0.9956976436325126,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9731382713329605,
+          "mAP50_95": 0.670507285391907,
+          "precision": 0.9850726431803526,
+          "recall": 0.949132838582166,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:32:53"
+    },
+    "20261010-150345_baseline_d2k_s3": {
+      "run": "20261010-150345_baseline_d2k_s3",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "baseline_d2k",
+      "seed": 3,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "a49c031cc9b12ab4b2c5b0977fd5d89b4c32fee64103fef7abdd4a3c7661532c",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9911293944803379,
+          "mAP50_95": 0.821755151215228,
+          "precision": 0.9876653152107667,
+          "recall": 0.9883928948739981,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929391959013745,
+              "mAP50_95": 0.8009562842652859,
+              "precision": 0.9904334356709421,
+              "recall": 0.9883072145941487,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906923560393636,
+              "mAP50_95": 0.8363735446273248,
+              "precision": 0.9886241819501393,
+              "recall": 0.9904805711657301,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9799982203716131,
+              "mAP50_95": 0.7255816097501995,
+              "precision": 0.980418560298232,
+              "recall": 0.9784461187227032,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9875448804743563,
+              "mAP50_95": 0.8095718066328403,
+              "precision": 0.9807731009960179,
+              "recall": 0.9832594076405781,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926851093438042,
+              "mAP50_95": 0.856765700362885,
+              "precision": 0.989360641926776,
+              "recall": 0.9897540765009845,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9939808390673128,
+              "mAP50_95": 0.8394100863068978,
+              "precision": 0.9914823706772397,
+              "recall": 0.9924543288324067,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738176071590918,
+          "mAP50_95": 0.6436119018895576,
+          "precision": 0.9884475493697054,
+          "recall": 0.9542548941270476,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:42:51"
+    },
+    "20261010-151535_baseline_d2k_s4": {
+      "run": "20261010-151535_baseline_d2k_s4",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "baseline_d2k",
+      "seed": 4,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "678b0d64e9f49c9414cf0aa418e4468edb697c0c4a9d5be0f62483a721f122b0",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9910792696561115,
+          "mAP50_95": 0.8256291279010408,
+          "precision": 0.9878061592270044,
+          "recall": 0.987096955952163,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9926217611499175,
+              "mAP50_95": 0.8046078152639613,
+              "precision": 0.9927406412425357,
+              "recall": 0.9819744639112937,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9902812820699999,
+              "mAP50_95": 0.8393249009701537,
+              "precision": 0.988494527961169,
+              "recall": 0.9870607763534188,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9798008760648185,
+              "mAP50_95": 0.7406859349979211,
+              "precision": 0.9828926798952792,
+              "recall": 0.9810136310807451,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882146823188449,
+              "mAP50_95": 0.8066437594250833,
+              "precision": 0.984136050997463,
+              "recall": 0.9852620939408113,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924188607639479,
+              "mAP50_95": 0.8667038141905156,
+              "precision": 0.9915292325587164,
+              "recall": 0.9897055559931207,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941528447791507,
+              "mAP50_95": 0.8435713347573701,
+              "precision": 0.9934506175254805,
+              "recall": 0.9939719968843612,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9629314893359417,
+          "mAP50_95": 0.6758977054675873,
+          "precision": 0.989139882900916,
+          "recall": 0.9279029118484929,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T04:52:45"
+    },
+    "20261010-152726_baseline_d2k_s5": {
+      "run": "20261010-152726_baseline_d2k_s5",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "baseline_d2k",
+      "seed": 5,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "984bae84e5e202f9462a7bf123c8216688afd7e86667d44f649a93d2a6e0a78c",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914693714307956,
+          "mAP50_95": 0.8302952568049291,
+          "precision": 0.988400448878142,
+          "recall": 0.9848430903799426,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9927834739855497,
+              "mAP50_95": 0.8170822498538616,
+              "precision": 0.9910588746549954,
+              "recall": 0.9787676270622271,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904472324290313,
+              "mAP50_95": 0.8441226985841563,
+              "precision": 0.9884660038005534,
+              "recall": 0.9872072940888812,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9813720576137154,
+              "mAP50_95": 0.7505122731006393,
+              "precision": 0.9821353694362861,
+              "recall": 0.9712592379193248,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9889988858952669,
+              "mAP50_95": 0.8143959880982304,
+              "precision": 0.982962817574048,
+              "recall": 0.983450183621882,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927066816363843,
+              "mAP50_95": 0.8691741086877176,
+              "precision": 0.9922958846579405,
+              "recall": 0.9897543021983487,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942888399208921,
+              "mAP50_95": 0.8455971467201611,
+              "precision": 0.9930395459872798,
+              "recall": 0.9915424189649766,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9707590456545399,
+          "mAP50_95": 0.6743569903366973,
+          "precision": 0.983238871711559,
+          "recall": 0.9350779065121854,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:02:42"
+    },
+    "20261010-181738_B2_tune_d2k_m02_s1": {
+      "run": "20261010-181738_B2_tune_d2k_m02_s1",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "B2_tune_d2k_m02",
+      "seed": 1,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "8304363d07e51289b838fd4f47fe1e78046264e2c4033fb4d4bd204b78c04054",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915243880070399,
+          "mAP50_95": 0.8265845670061847,
+          "precision": 0.9900733266842634,
+          "recall": 0.9925959600014527,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930844017446876,
+              "mAP50_95": 0.8128332222106576,
+              "precision": 0.9931068408371563,
+              "recall": 0.9931589927708505,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907143426649474,
+              "mAP50_95": 0.8415042603030104,
+              "precision": 0.9908401388825405,
+              "recall": 0.9928204307741536,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9903973393308594,
+              "mAP50_95": 0.7490577362973619,
+              "precision": 0.9857752312177445,
+              "recall": 0.9877615475720489,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9881028788373333,
+              "mAP50_95": 0.8067963094365409,
+              "precision": 0.9819256312161538,
+              "recall": 0.987790337196547,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930355256188899,
+              "mAP50_95": 0.8603907889292367,
+              "precision": 0.9924563626850147,
+              "recall": 0.9946001739662007,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943579883379762,
+              "mAP50_95": 0.8463104048777875,
+              "precision": 0.9956136239405162,
+              "recall": 0.996160974318242,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9940372693622269,
+          "mAP50_95": 0.7004478132276767,
+          "precision": 0.9888299239483955,
+          "recall": 0.9726068339966956,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:12:36"
+    },
+    "20261010-185543_B2_tune_d2k_m02_s2": {
+      "run": "20261010-185543_B2_tune_d2k_m02_s2",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "B2_tune_d2k_m02",
+      "seed": 2,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "5173d3b3d66c18b7b9441b4550297cf660823dc50e07b12ac704b55940ce0a79",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914791927853179,
+          "mAP50_95": 0.831484081414674,
+          "precision": 0.9907632397525299,
+          "recall": 0.9924990491752476,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932465232190429,
+              "mAP50_95": 0.8209480700453119,
+              "precision": 0.9929746697619105,
+              "recall": 0.9943524894539686,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907531901379834,
+              "mAP50_95": 0.8437151528568048,
+              "precision": 0.9895512488213795,
+              "recall": 0.9927404355738656,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9913397596476166,
+              "mAP50_95": 0.758285826799986,
+              "precision": 0.9876904433612843,
+              "recall": 0.9899044429513076,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9872841104024562,
+              "mAP50_95": 0.8113961050179894,
+              "precision": 0.9855959215897712,
+              "recall": 0.9875518672199171,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926755433890384,
+              "mAP50_95": 0.8647481184020356,
+              "precision": 0.9923661165239986,
+              "recall": 0.9956838073408486,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942435610731288,
+              "mAP50_95": 0.8539114337529007,
+              "precision": 0.9953377724433561,
+              "recall": 0.9962289533377698,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842862074176596,
+          "mAP50_95": 0.7092280418051795,
+          "precision": 0.9913533000045737,
+          "recall": 0.9619145963782401,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:22:31"
+    },
+    "20261010-233137_B2_tune_d2k_m02_s3": {
+      "run": "20261010-233137_B2_tune_d2k_m02_s3",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "B2_tune_d2k_m02",
+      "seed": 3,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "086959ddbe718f6852f99cce94c96643a6850b348b84d937d5d6e23b89ac0433",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9911854351813375,
+          "mAP50_95": 0.8356627949269827,
+          "precision": 0.9903292709391658,
+          "recall": 0.9924429338411392,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929907024877239,
+              "mAP50_95": 0.8227547059172371,
+              "precision": 0.992908653257128,
+              "recall": 0.9933045461161516,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905709886477171,
+              "mAP50_95": 0.8461221128511142,
+              "precision": 0.9902214728228284,
+              "recall": 0.992336375733372,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9912081073543795,
+              "mAP50_95": 0.7630324126578684,
+              "precision": 0.9863213820927235,
+              "recall": 0.9892267448951424,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9875304212371693,
+              "mAP50_95": 0.8205263041695467,
+              "precision": 0.9845766634990938,
+              "recall": 0.9869318452806791,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927362139396719,
+              "mAP50_95": 0.8642648053977945,
+              "precision": 0.9924561517871182,
+              "recall": 0.9955237242614146,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9940347207672158,
+              "mAP50_95": 0.856246342061181,
+              "precision": 0.9949307922358465,
+              "recall": 0.9960616891713,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.993878453053259,
+          "mAP50_95": 0.6637688797929909,
+          "precision": 0.9916644380983449,
+          "recall": 0.974367688560657,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:32:26"
+    },
+    "20261010-235712_B2_tune_d2k_m02_s4": {
+      "run": "20261010-235712_B2_tune_d2k_m02_s4",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "B2_tune_d2k_m02",
+      "seed": 4,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "15e1215edd5ce70e4424f87682a27c8101ccee971f708825556d4e9146f0639d",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913700428177467,
+          "mAP50_95": 0.8340105455189484,
+          "precision": 0.9902902336853046,
+          "recall": 0.992661041540477,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932304682391143,
+              "mAP50_95": 0.8227881564924043,
+              "precision": 0.9933996938737456,
+              "recall": 0.9930619572073165,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904550473741739,
+              "mAP50_95": 0.8470424651324953,
+              "precision": 0.9904054894980971,
+              "recall": 0.9927204367737936,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9907048417861987,
+              "mAP50_95": 0.7540884788782856,
+              "precision": 0.9858135446282602,
+              "recall": 0.9877615475720489,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9881632207585089,
+              "mAP50_95": 0.8196124483373184,
+              "precision": 0.9836837002627219,
+              "recall": 0.9884580531311108,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9928116076941662,
+              "mAP50_95": 0.859241746758712,
+              "precision": 0.9932107572408947,
+              "recall": 0.9957226698497961,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994135359238954,
+              "mAP50_95": 0.8537558099120934,
+              "precision": 0.994851693229773,
+              "recall": 0.9960616891713,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9846287499759895,
+          "mAP50_95": 0.6813137891330885,
+          "precision": 0.9922549582091501,
+          "recall": 0.9725059515311213,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:42:42"
+    },
+    "20261011-000900_B2_tune_d2k_m02_s5": {
+      "run": "20261011-000900_B2_tune_d2k_m02_s5",
+      "grup": "T-Ç2",
+      "calisma": "C2",
+      "varyant": "B2_tune_d2k_m02",
+      "seed": 5,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "c112e64b6c33b03ccbb70fc43ba69d576b0c1f97c700ba126b9eb83b49b4ab95",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9912746531030027,
+          "mAP50_95": 0.8274791481686957,
+          "precision": 0.9896065522322761,
+          "recall": 0.9918312982729599,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929462085839644,
+              "mAP50_95": 0.8126362495119974,
+              "precision": 0.9923850888355186,
+              "recall": 0.9926953287661432,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906697431071668,
+              "mAP50_95": 0.8427277418893802,
+              "precision": 0.9894839664508025,
+              "recall": 0.9916795382667429,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9901031373962212,
+              "mAP50_95": 0.7512865837322175,
+              "precision": 0.986012625342987,
+              "recall": 0.9863797868140545,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9876459576725205,
+              "mAP50_95": 0.8077401774846577,
+              "precision": 0.9827703192226749,
+              "recall": 0.9872180092526351,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926589540412029,
+              "mAP50_95": 0.8577717944700375,
+              "precision": 0.9922086950470403,
+              "recall": 0.9952253058788422,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9940518114077505,
+              "mAP50_95": 0.8466751079663849,
+              "precision": 0.9923294716668416,
+              "recall": 0.9959954990733386,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.993611781386536,
+          "mAP50_95": 0.7069359752817004,
+          "precision": 0.986631877750467,
+          "recall": 0.9748302037554935,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T05:52:41"
+    },
+    "20261011-054223_baseline_d2kb_s1": {
+      "run": "20261011-054223_baseline_d2kb_s1",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "baseline_d2kb",
+      "seed": 1,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "f82fcb3e8445b0bbdafb6a0ad101f6c03a43708da5e4cfbd700715b14ffe8a51",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914399856206901,
+          "mAP50_95": 0.820837919767126,
+          "precision": 0.9879370857827084,
+          "recall": 0.9852163851248242,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9831501167414692,
+              "mAP50_95": 0.7965472052379782,
+              "precision": 0.9906932678513481,
+              "recall": 0.9749648246082189,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905038408546153,
+              "mAP50_95": 0.8319183822857574,
+              "precision": 0.9894547660594449,
+              "recall": 0.9894606323620583,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9706648581811591,
+              "mAP50_95": 0.722965344231561,
+              "precision": 0.9823805256815639,
+              "recall": 0.9575045930257142,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9878529470000849,
+              "mAP50_95": 0.8044386003778042,
+              "precision": 0.9824388733953423,
+              "recall": 0.9792259947265431,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9932139310710176,
+              "mAP50_95": 0.8744324523661676,
+              "precision": 0.9945571377576906,
+              "recall": 0.994330050731125,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942125998198366,
+              "mAP50_95": 0.8400852071417623,
+              "precision": 0.9942662368321623,
+              "recall": 0.9944731268202277,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9632889979155915,
+          "mAP50_95": 0.643216765009849,
+          "precision": 0.9904122653666186,
+          "recall": 0.9285850306292442,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:02:38"
+    },
+    "20261011-055411_baseline_d2kb_s2": {
+      "run": "20261011-055411_baseline_d2kb_s2",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "baseline_d2kb",
+      "seed": 2,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "f89f3215d5e86925c41130568ddbbf1615ddeac5039feb49e6b539cb95ee7f07",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9912225950858286,
+          "mAP50_95": 0.8294427177334871,
+          "precision": 0.9857889301871376,
+          "recall": 0.9846529841810934,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9928870550730217,
+              "mAP50_95": 0.815711544565465,
+              "precision": 0.9929792630857452,
+              "recall": 0.9790403182766484,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905554780387354,
+              "mAP50_95": 0.8415466811500109,
+              "precision": 0.9890658267664761,
+              "recall": 0.9870407775533468,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9814187226741564,
+              "mAP50_95": 0.7461919464371393,
+              "precision": 0.9862734116992284,
+              "recall": 0.9715386988515032,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.988004475693197,
+              "mAP50_95": 0.81191594717343,
+              "precision": 0.9786640570664352,
+              "recall": 0.979396194019173,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925971555395133,
+              "mAP50_95": 0.873311671071955,
+              "precision": 0.9890735949066846,
+              "recall": 0.99048593643767,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941187141532162,
+              "mAP50_95": 0.8435186005675692,
+              "precision": 0.9878342517742111,
+              "recall": 0.9911967169711411,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738399876535547,
+          "mAP50_95": 0.6485776036920999,
+          "precision": 0.992059796725549,
+          "recall": 0.9458649620455454,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:12:39"
+    },
+    "20261011-060556_baseline_d2kb_s3": {
+      "run": "20261011-060556_baseline_d2kb_s3",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "baseline_d2kb",
+      "seed": 3,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "0f83bbeb21f276da6f0b0dbfc0899f6179dd16862b73bb6fbf8cec76ac8ecfbf",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916089190320567,
+          "mAP50_95": 0.8229332799917207,
+          "precision": 0.9900401948116827,
+          "recall": 0.9850602425426465,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929075838955348,
+              "mAP50_95": 0.8037509815975982,
+              "precision": 0.9935838926512685,
+              "recall": 0.9767360339277169,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904989566131666,
+              "mAP50_95": 0.8323705289149942,
+              "precision": 0.9898694550880527,
+              "recall": 0.98682566033025,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9813653424108996,
+              "mAP50_95": 0.736903334172893,
+              "precision": 0.9876940638074811,
+              "recall": 0.9664345211621169,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886840745781281,
+              "mAP50_95": 0.8111493450597568,
+              "precision": 0.9845844903926313,
+              "recall": 0.983923495203125,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929165095788394,
+              "mAP50_95": 0.8607076864248191,
+              "precision": 0.9925613510401451,
+              "recall": 0.9847806624888094,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944350702875776,
+              "mAP50_95": 0.844767155726684,
+              "precision": 0.9937431662802729,
+              "recall": 0.9943738416732857,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9631052324943123,
+          "mAP50_95": 0.6694051362068615,
+          "precision": 0.99098314719978,
+          "recall": 0.9220824054024214,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:22:36"
+    },
+    "20261011-061743_baseline_d2kb_s4": {
+      "run": "20261011-061743_baseline_d2kb_s4",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "baseline_d2kb",
+      "seed": 4,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "7f95f1e22b90c6c33f850cddb2a8e0353eb5f212b67d04d4e6557f02ce62469a",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915045776512872,
+          "mAP50_95": 0.8272874146395784,
+          "precision": 0.9902245637719056,
+          "recall": 0.9887239227507713,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929862393716796,
+              "mAP50_95": 0.8127678669521992,
+              "precision": 0.9931400911622995,
+              "recall": 0.9847654165251565,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905131115685549,
+              "mAP50_95": 0.8381898682175667,
+              "precision": 0.9908447885081113,
+              "recall": 0.9913035581562137,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9803529157323259,
+              "mAP50_95": 0.7424412643694178,
+              "precision": 0.9850630708784387,
+              "recall": 0.973253059613107,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9880669888447299,
+              "mAP50_95": 0.808666040492203,
+              "precision": 0.9828882631485191,
+              "recall": 0.9837840415891639,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930003884808145,
+              "mAP50_95": 0.868958760904372,
+              "precision": 0.9946719090658349,
+              "recall": 0.9944295235253158,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944132893795283,
+              "mAP50_95": 0.8478927736522861,
+              "precision": 0.9942793623673818,
+              "recall": 0.9951146451367086,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.971897275501857,
+          "mAP50_95": 0.6811641520772926,
+          "precision": 0.984572506996229,
+          "recall": 0.9296843787455054,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:32:31"
+    },
+    "20261011-062947_baseline_d2kb_s5": {
+      "run": "20261011-062947_baseline_d2kb_s5",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "baseline_d2kb",
+      "seed": 5,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "7a986625d342d062349465516c8b6679df6d6698a5bfb1c4263f43f023d46b7f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914669109063524,
+          "mAP50_95": 0.8285073427527418,
+          "precision": 0.9902493538696223,
+          "recall": 0.9856599274905821,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929628077738031,
+              "mAP50_95": 0.8090190225862364,
+              "precision": 0.9943145043173225,
+              "recall": 0.9757851796083808,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904986427763055,
+              "mAP50_95": 0.8414974703644085,
+              "precision": 0.9907150500981252,
+              "recall": 0.9858596912613672,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9803124025342689,
+              "mAP50_95": 0.7399495284223477,
+              "precision": 0.9863555078598993,
+              "recall": 0.9703308223343754,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9883172285045755,
+              "mAP50_95": 0.8118163626147412,
+              "precision": 0.9827491292879023,
+              "recall": 0.9833071016359041,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930309651101441,
+              "mAP50_95": 0.8696585437107428,
+              "precision": 0.9935304968635948,
+              "recall": 0.9929513014573956,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944627686073454,
+              "mAP50_95": 0.8503168544484451,
+              "precision": 0.9952681579222622,
+              "recall": 0.9958300238284352,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9741497273046288,
+          "mAP50_95": 0.6412917059026539,
+          "precision": 0.9933798635252423,
+          "recall": 0.9442668797443068,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:42:27"
+    },
+    "20261011-221647_A3_llm_j06_d2kb_s1": {
+      "run": "20261011-221647_A3_llm_j06_d2kb_s1",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "A3_llm_j06_d2kb",
+      "seed": 1,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "138de67186ec889e8d3751e48b94b389544f026c1d07f4e2672caea6d5b2dd0f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.991513874758487,
+          "mAP50_95": 0.8228164381094072,
+          "precision": 0.9851713574973133,
+          "recall": 0.9835802597684385,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929256792374057,
+              "mAP50_95": 0.8118968743758638,
+              "precision": 0.9893237912901487,
+              "recall": 0.9801190454325416,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906209346924045,
+              "mAP50_95": 0.8299261597870535,
+              "precision": 0.9893489070568577,
+              "recall": 0.9880607163570185,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9807383551001565,
+              "mAP50_95": 0.7452237924188301,
+              "precision": 0.9786798926882493,
+              "recall": 0.9664429530201343,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9846583031031637,
+              "mAP50_95": 0.7853202568164351,
+              "precision": 0.971008401949598,
+              "recall": 0.9712211185764865,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9931826518650135,
+              "mAP50_95": 0.874314344490462,
+              "precision": 0.9948198239967334,
+              "recall": 0.9933620793065735,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943214229384597,
+              "mAP50_95": 0.8474030555865951,
+              "precision": 0.992135189191368,
+              "recall": 0.9921895684405613,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.969403919753776,
+          "mAP50_95": 0.638054440829091,
+          "precision": 0.976383738045623,
+          "recall": 0.9194966040751099,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T06:52:29"
+    },
+    "20261011-225508_A3_llm_j06_d2kb_s2": {
+      "run": "20261011-225508_A3_llm_j06_d2kb_s2",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "A3_llm_j06_d2kb",
+      "seed": 2,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "274d19abbaaeffe60aceb0dcece78dd0c7c4d415be3e1fc8bf4e96a787e4649b",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9911890381912118,
+          "mAP50_95": 0.8176964519720993,
+          "precision": 0.9871627904612383,
+          "recall": 0.9862676836377728,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9927624749711687,
+              "mAP50_95": 0.8059989826942836,
+              "precision": 0.9908651252417247,
+              "recall": 0.9841345728927475,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904769864572324,
+              "mAP50_95": 0.8305093855883857,
+              "precision": 0.9903136684703907,
+              "recall": 0.9910205387676739,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9802937313666985,
+              "mAP50_95": 0.7366031721409219,
+              "precision": 0.9807986138200346,
+              "recall": 0.970489538097118,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9757559692090056,
+              "mAP50_95": 0.7773571744777747,
+              "precision": 0.9781128297057936,
+              "recall": 0.9733867506080984,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929135197177035,
+              "mAP50_95": 0.8680190429492576,
+              "precision": 0.9909771224514085,
+              "recall": 0.9912463941112106,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942550142738276,
+              "mAP50_95": 0.839943312113481,
+              "precision": 0.9923088550129145,
+              "recall": 0.99261980407731,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9720541662070189,
+          "mAP50_95": 0.6747797651925843,
+          "precision": 0.9776734369719151,
+          "recall": 0.9359763612327203,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:02:29"
+    },
+    "20261011-235748_A3_llm_j06_d2kb_s3": {
+      "run": "20261011-235748_A3_llm_j06_d2kb_s3",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "A3_llm_j06_d2kb",
+      "seed": 3,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "aa1001b30c69c7efdda3df1899d56210b4974ddeacbb0413313bb57af910a5e9",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9911872070134425,
+          "mAP50_95": 0.817049607938001,
+          "precision": 0.9867237023643122,
+          "recall": 0.9883295065571692,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9927010707946364,
+              "mAP50_95": 0.8041850796319985,
+              "precision": 0.9899383958543768,
+              "recall": 0.9881257676821938,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905126515119669,
+              "mAP50_95": 0.8312657116968072,
+              "precision": 0.9895923236260092,
+              "recall": 0.990540567565946,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9799004747940824,
+              "mAP50_95": 0.7308957059565834,
+              "precision": 0.9797288213164324,
+              "recall": 0.9798657718120806,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9869783607289978,
+              "mAP50_95": 0.7856512483530265,
+              "precision": 0.9802838397086169,
+              "recall": 0.9781561501406972,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929737871088764,
+              "mAP50_95": 0.8643812792643475,
+              "precision": 0.9927193412411972,
+              "recall": 0.992937431612454,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9940681117633221,
+              "mAP50_95": 0.8397258085229715,
+              "precision": 0.9907528803367597,
+              "recall": 0.9892956454822133,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.969834471320505,
+          "mAP50_95": 0.6434377730110749,
+          "precision": 0.9787914246228059,
+          "recall": 0.9286855773072313,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:12:24"
+    },
+    "20261012-002234_A3_llm_j06_d2kb_s4": {
+      "run": "20261012-002234_A3_llm_j06_d2kb_s4",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "A3_llm_j06_d2kb",
+      "seed": 4,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "1293dbfdbce5784c888ed86287b2b97032d9f0af94f473b52283610f90eb1f0f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913889556246029,
+          "mAP50_95": 0.822838328986269,
+          "precision": 0.9878496251081963,
+          "recall": 0.9888929582623149,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931843486245769,
+              "mAP50_95": 0.8155582920341461,
+              "precision": 0.9898295650439106,
+              "recall": 0.9868885672825317,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906316409946956,
+              "mAP50_95": 0.8338564193151969,
+              "precision": 0.9898609902458729,
+              "recall": 0.9918507352021341,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9805262740260712,
+              "mAP50_95": 0.7477381019439355,
+              "precision": 0.979565684663593,
+              "recall": 0.9746348203711015,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9862494093546498,
+              "mAP50_95": 0.781611720919279,
+              "precision": 0.9814691465719085,
+              "recall": 0.9775880871252964,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930819696817151,
+              "mAP50_95": 0.8765315219148153,
+              "precision": 0.9927628382353301,
+              "recall": 0.9961033716314636,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942488284259254,
+              "mAP50_95": 0.8426724516559579,
+              "precision": 0.9941862581516748,
+              "recall": 0.9944731268202277,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.982517449577718,
+          "mAP50_95": 0.6696911630447413,
+          "precision": 0.9833073105352257,
+          "recall": 0.9531409572443664,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:22:22"
+    },
+    "20261012-004644_A3_llm_j06_d2kb_s5": {
+      "run": "20261012-004644_A3_llm_j06_d2kb_s5",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "A3_llm_j06_d2kb",
+      "seed": 5,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "5e727efe89ef0661393dcf1ef59fef2ce2705cab0dec4ffb53635901286e6745",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9912523004410803,
+          "mAP50_95": 0.8152748619707877,
+          "precision": 0.9869532631166116,
+          "recall": 0.9888703736628122,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929362049262254,
+              "mAP50_95": 0.8029810222704474,
+              "precision": 0.9896076202190998,
+              "recall": 0.9908301392460337,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906227065793155,
+              "mAP50_95": 0.8248096124426695,
+              "precision": 0.9903618497821053,
+              "recall": 0.9904924934845362,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906961308092425,
+              "mAP50_95": 0.74148921809628,
+              "precision": 0.9813851368453482,
+              "recall": 0.9848006316620608,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.986549119741173,
+              "mAP50_95": 0.7820817990624194,
+              "precision": 0.9789998469396584,
+              "recall": 0.9805335501953998,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926761682543875,
+              "mAP50_95": 0.8693853476644204,
+              "precision": 0.991437845415197,
+              "recall": 0.9911469213170198,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9939641425522536,
+              "mAP50_95": 0.8387931087049842,
+              "precision": 0.9885023833804396,
+              "recall": 0.9892441090812815,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9736468037950449,
+          "mAP50_95": 0.623856743549114,
+          "precision": 0.9807744809792718,
+          "recall": 0.9542548941270476,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:32:19"
+    },
+    "20261011-200305_B2_tune_d2kb_m04_s1": {
+      "run": "20261011-200305_B2_tune_d2kb_m04_s1",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "B2_tune_d2kb_m04",
+      "seed": 1,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "6fa3a810831a159cfce5ff3f538810133bacd1c7b7b91f3cf10d9327c4d030ff",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913738436355828,
+          "mAP50_95": 0.8293957112704187,
+          "precision": 0.9870631378964309,
+          "recall": 0.9860950155124769,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930501806289674,
+              "mAP50_95": 0.8140914766873296,
+              "precision": 0.9909083103766453,
+              "recall": 0.9835642857451601,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904815984522517,
+              "mAP50_95": 0.8410389870052484,
+              "precision": 0.9872552735782991,
+              "recall": 0.9883791206761829,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9808418290913663,
+              "mAP50_95": 0.7486129233093183,
+              "precision": 0.981911797329432,
+              "recall": 0.9697514940310045,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9875718549079233,
+              "mAP50_95": 0.8173853318553725,
+              "precision": 0.9786213636574672,
+              "recall": 0.9827824676873181,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927815150331338,
+              "mAP50_95": 0.8671044162224781,
+              "precision": 0.9914497375414204,
+              "recall": 0.9919596927763987,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994217679989067,
+              "mAP50_95": 0.8445762698152816,
+              "precision": 0.9922127754786415,
+              "recall": 0.9930169446650781,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9742336839857986,
+          "mAP50_95": 0.6679459878612847,
+          "precision": 0.9876448213782719,
+          "recall": 0.9581029362791248,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:42:19"
+    },
+    "20261011-204046_B2_tune_d2kb_m04_s2": {
+      "run": "20261011-204046_B2_tune_d2kb_m04_s2",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "B2_tune_d2kb_m04",
+      "seed": 2,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "1d00533f335eb801a87d361ce7fdfcdf50c63b5cf4a864a9197f85f471ffacf7",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9912888434871251,
+          "mAP50_95": 0.8331816212523517,
+          "precision": 0.9867028859882853,
+          "recall": 0.9855333774703836,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931545031489312,
+              "mAP50_95": 0.8253598256166729,
+              "precision": 0.9933549541504729,
+              "recall": 0.9791318672712674,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9901963488445753,
+              "mAP50_95": 0.8471925717276372,
+              "precision": 0.9877081981968773,
+              "recall": 0.9867006618241544,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9805200093923686,
+              "mAP50_95": 0.7558832626683192,
+              "precision": 0.9847816429475857,
+              "recall": 0.9643927617288627,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.988107824575503,
+              "mAP50_95": 0.8133030985535241,
+              "precision": 0.9807618231265034,
+              "recall": 0.9832117136452521,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9921782622437697,
+              "mAP50_95": 0.865896816532913,
+              "precision": 0.9858206881961926,
+              "recall": 0.9884611558738685,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944049712637857,
+              "mAP50_95": 0.846210241606158,
+              "precision": 0.9947690119302849,
+              "recall": 0.9943738416732857,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9740966985071801,
+          "mAP50_95": 0.6582444071093217,
+          "precision": 0.9893789209400454,
+          "recall": 0.9490155878750435,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T07:52:26"
+    },
+    "20261012-000958_B2_tune_d2kb_m04_s3": {
+      "run": "20261012-000958_B2_tune_d2kb_m04_s3",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "B2_tune_d2kb_m04",
+      "seed": 3,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "b20ee30397e877f4b5a2faea18fea460a2a912f8e9028efb5e787ba582c4a329",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914179867780208,
+          "mAP50_95": 0.8319728965940996,
+          "precision": 0.988773253096937,
+          "recall": 0.9856741924553337,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9933711648519943,
+              "mAP50_95": 0.822923715064362,
+              "precision": 0.9928095840052036,
+              "recall": 0.9847595828496947,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906532697625029,
+              "mAP50_95": 0.8440368334630728,
+              "precision": 0.9891014713296649,
+              "recall": 0.9872007679539228,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9812422143250379,
+              "mAP50_95": 0.7510561504317229,
+              "precision": 0.9864890287556392,
+              "recall": 0.9728464036828914,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885869727933561,
+              "mAP50_95": 0.8149761106096646,
+              "precision": 0.9840517492384757,
+              "recall": 0.982912942870853,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924401470996093,
+              "mAP50_95": 0.8651937235643594,
+              "precision": 0.9887546834009588,
+              "recall": 0.982094897045658,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9939012189293255,
+              "mAP50_95": 0.8471098101318185,
+              "precision": 0.9934279516195348,
+              "recall": 0.9905213527003307,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9735022952804553,
+          "mAP50_95": 0.6676926305087882,
+          "precision": 0.9926150397758016,
+          "recall": 0.9397447199261493,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T08:03:21"
+    },
+    "20261012-003435_B2_tune_d2kb_m04_s4": {
+      "run": "20261012-003435_B2_tune_d2kb_m04_s4",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "B2_tune_d2kb_m04",
+      "seed": 4,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "b26a25e81a37e945838a14a8004ad30a8a8bd0cb528d85b4b8cc947167636ef2",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913424896860366,
+          "mAP50_95": 0.8301833374368861,
+          "precision": 0.9886119811869352,
+          "recall": 0.9859982251271288,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929480184409776,
+              "mAP50_95": 0.8146679945770264,
+              "precision": 0.9921002288573848,
+              "recall": 0.9809973921834833,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9903741030135877,
+              "mAP50_95": 0.8424795353934771,
+              "precision": 0.9889368156774153,
+              "recall": 0.9885806851588904,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9805632527780944,
+              "mAP50_95": 0.7463211895526435,
+              "precision": 0.9824763072540997,
+              "recall": 0.9670351362021319,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9878084214382539,
+              "mAP50_95": 0.8159111816420689,
+              "precision": 0.9804008333113288,
+              "recall": 0.9781683958962539,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925259561838308,
+              "mAP50_95": 0.8706337611196618,
+              "precision": 0.9919846814148732,
+              "recall": 0.9915448124937829,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943537688233434,
+              "mAP50_95": 0.8505734282934713,
+              "precision": 0.994052217800001,
+              "recall": 0.9949033624569764,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.963166195732241,
+          "mAP50_95": 0.675762552723994,
+          "precision": 0.9850693632069203,
+          "recall": 0.9352776667998401,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T08:13:52"
+    },
+    "20261012-005845_B2_tune_d2kb_m04_s5": {
+      "run": "20261012-005845_B2_tune_d2kb_m04_s5",
+      "grup": "T-Ç3",
+      "calisma": "C3",
+      "varyant": "B2_tune_d2kb_m04",
+      "seed": 5,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "f3e1ea9b93813be22a480e1de209d844649452d4998e1a7aaf071194cb68aa4d",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913532795693589,
+          "mAP50_95": 0.8291534943057771,
+          "precision": 0.9903267461498025,
+          "recall": 0.9871339352400332,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.993119677565903,
+              "mAP50_95": 0.8163325391681816,
+              "precision": 0.9937320270681753,
+              "recall": 0.9845846965184536,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904736965633387,
+              "mAP50_95": 0.8423572152019826,
+              "precision": 0.9902748974978909,
+              "recall": 0.9876595335067827,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.990238589261865,
+              "mAP50_95": 0.7466972277999793,
+              "precision": 0.9870621677628136,
+              "recall": 0.9788838479986296,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882275506989396,
+              "mAP50_95": 0.8084752546472831,
+              "precision": 0.9842177716317685,
+              "recall": 0.9860733533648114,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926870152081388,
+              "mAP50_95": 0.8655768082068848,
+              "precision": 0.9935859879847857,
+              "recall": 0.9829901521933752,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942530261659447,
+              "mAP50_95": 0.848679942311185,
+              "precision": 0.9938414144747589,
+              "recall": 0.9919579030976966,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842864439210869,
+          "mAP50_95": 0.6840970481684496,
+          "precision": 0.9902062931682881,
+          "recall": 0.9626448262085497,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-12T08:24:14"
+    }
+  }
+}

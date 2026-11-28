@@ -1,0 +1,80 @@
+{
+  "tur": "K5 test",
+  "ek_d_sha256": "3626a98b7ea0b91fb57110a9e1efac2000e6f5ff386a58630ea1103f2ae27edf",
+  "ek_e_sha256": "10b44acd90494a6f2cdf4be68ed438db207510cf2d115ed4af1005869085537a",
+  "test_izni_zaman": "2026-10-12T01:51:19",
+  "kod_sha256": {
+    "k5_test_degerlendir.py": "1169bc88808fd66af93b9c4f3ce756573e45942ffc89f13c873d27c72bfcaeee",
+    "k5_ortak.py": "785cafeb0b2e30a8dabc9a6ae1992cd8ce509edf8522b0f4e2f5651554c1e1ba"
+  },
+  "dondurmalar": {
+    "C1": {
+      "yol": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-dondurma-proxy.json",
+      "sha256": "caf7d8b7422026da76f4127d5dd503019dfd53b4181508179e7717b3cfffe27f"
+    },
+    "C2": {
+      "yol": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json",
+      "sha256": "d5f7481c42ede08b22418146e91224acfc8a43ded3b2208ce76d8cb997309795"
+    },
+    "C3": {
+      "yol": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json",
+      "sha256": "ef25b456b053db4a5c201a7a131af1317ef0a1ed49c8b8fec63439aaa91d1701"
+    }
+  },
+  "eksik_calisma_gerekce": null,
+  "atlanan_calismalar": {},
+  "ek_d_sapma": "Ek D §2 alt küme listesinde 'base-test' ve 'weather' geçer; ancak resmî CCPD2019 test.txt (141 982) = ccpd_blur ∪ challenge ∪ db ∪ fn ∪ rotate ∪ tilt (6 alt küme, hepsi test.txt içinde). ccpd_base resmî bölmede yalnız train/val'dedir; ccpd_weather bu projede geliştirme/onay dilimi (weather_dev, onay_weather_s1) olarak SEÇİMDE kullanıldı → test sayılamaz. Uygulanan: test.txt + 6 alt küme (ccpd_to_yolo.py kur --test yolunun kurduğu küme).",
+  "alt_kume_yontemi": "tek geçiş + görüntü başına istatistikten DetMetrics.process (k5_ortak)",
+  "plan_sha256": "5a664e68529372d83a8b19ff13c49ed7d096638b82604767d3b9f1fb6c9cd134",
+  "kumeler_sha256": "16439dfe3fddbaf1860fa41bdda15a3634f4e6fa90e8eb420be618288d57ad7c",
+  "modeller": [
+    "20261007-191756_baseline_s1",
+    "20261008-012926_baseline_s2",
+    "20261008-072544_baseline_s3",
+    "20261010-084543_B2_tune_m04_s1",
+    "20261007-170711_baseline_proxy_s1",
+    "20261007-175049_baseline_proxy_s2",
+    "20261007-183444_baseline_proxy_s3",
+    "20261009-020216_baseline_proxy_s4",
+    "20261009-024454_baseline_proxy_s5",
+    "20261009-195425_B2_tune_m04_s1",
+    "20261009-220925_B2_tune_m04_s2",
+    "20261010-061922_B2_tune_m04_s3",
+    "20261010-070018_B2_tune_m04_s4",
+    "20261010-074001_B2_tune_m04_s5",
+    "20261010-143949_baseline_d2k_s1",
+    "20261010-145155_baseline_d2k_s2",
+    "20261010-150345_baseline_d2k_s3",
+    "20261010-151535_baseline_d2k_s4",
+    "20261010-152726_baseline_d2k_s5",
+    "20261010-181738_B2_tune_d2k_m02_s1",
+    "20261010-185543_B2_tune_d2k_m02_s2",
+    "20261010-233137_B2_tune_d2k_m02_s3",
+    "20261010-235712_B2_tune_d2k_m02_s4",
+    "20261011-000900_B2_tune_d2k_m02_s5",
+    "20261011-054223_baseline_d2kb_s1",
+    "20261011-055411_baseline_d2kb_s2",
+    "20261011-060556_baseline_d2kb_s3",
+    "20261011-061743_baseline_d2kb_s4",
+    "20261011-062947_baseline_d2kb_s5",
+    "20261011-221647_A3_llm_j06_d2kb_s1",
+    "20261011-225508_A3_llm_j06_d2kb_s2",
+    "20261011-235748_A3_llm_j06_d2kb_s3",
+    "20261012-002234_A3_llm_j06_d2kb_s4",
+    "20261012-004644_A3_llm_j06_d2kb_s5",
+    "20261011-200305_B2_tune_d2kb_m04_s1",
+    "20261011-204046_B2_tune_d2kb_m04_s2",
+    "20261012-000958_B2_tune_d2kb_m04_s3",
+    "20261012-003435_B2_tune_d2kb_m04_s4",
+    "20261012-005845_B2_tune_d2kb_m04_s5"
+  ],
+  "durum": "BITTI",
+  "denemeler": [
+    {
+      "zaman": "2026-10-12T01:51:39",
+      "pid": 25640
+    }
+  ],
+  "bitis": "2026-10-12T08:24:16",
+  "muhur_sha256": "23f66c8c3052e24e368e4f029b27ba0404a1bd242b966647b36387acac81df02"
+}

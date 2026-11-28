@@ -1,0 +1,88 @@
+{
+  "run": "20261010-070018_B2_tune_m04_s4",
+  "grup": "T-Ç1",
+  "calisma": "C1",
+  "varyant": "B2_tune_m04",
+  "seed": 4,
+  "roller": [
+    "B2"
+  ],
+  "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+  "ayarlar": {
+    "imgsz": 640,
+    "batch": 32,
+    "workers": 4,
+    "rect": true,
+    "quantize": 16,
+    "device": "0",
+    "save_json": true,
+    "plots": false,
+    "verbose": false
+  },
+  "kumeler": {
+    "ccpd2019_test": {
+      "mAP50": 0.9915148640866794,
+      "mAP50_95": 0.8480283142750256,
+      "precision": 0.9927011054128703,
+      "recall": 0.9943184042821477,
+      "n_liste": 141982,
+      "n_degerlendirilen": 141982,
+      "alt_kumeler": {
+        "ccpd_blur": {
+          "mAP50": 0.9931432966225657,
+          "mAP50_95": 0.832892013359025,
+          "precision": 0.9959242463261743,
+          "recall": 0.9958607136327771,
+          "n_goruntu": 20611
+        },
+        "ccpd_challenge": {
+          "mAP50": 0.9906638586173656,
+          "mAP50_95": 0.8602358106651214,
+          "precision": 0.992508728343243,
+          "recall": 0.9936055188040069,
+          "n_goruntu": 50003
+        },
+        "ccpd_db": {
+          "mAP50": 0.9907434412854141,
+          "mAP50_95": 0.7705874942096986,
+          "precision": 0.9898028721282897,
+          "recall": 0.9909198578760363,
+          "n_goruntu": 10132
+        },
+        "ccpd_fn": {
+          "mAP50": 0.9882799628129226,
+          "mAP50_95": 0.832877042235397,
+          "precision": 0.986936675356132,
+          "recall": 0.9909048794274231,
+          "n_goruntu": 20967
+        },
+        "ccpd_rotate": {
+          "mAP50": 0.9928413860253865,
+          "mAP50_95": 0.8855720430553362,
+          "precision": 0.9955254685962753,
+          "recall": 0.9959135613185279,
+          "n_goruntu": 10053
+        },
+        "ccpd_tilt": {
+          "mAP50": 0.994320371978364,
+          "mAP50_95": 0.8632597264483435,
+          "precision": 0.9956718204425656,
+          "recall": 0.9973446683161612,
+          "n_goruntu": 30216
+        }
+      },
+      "turetme_fark": 0.0
+    },
+    "ccpd2020_test": {
+      "mAP50": 0.9738595286313916,
+      "mAP50_95": 0.7058840572538598,
+      "precision": 0.9669914495923643,
+      "recall": 0.9714342788653616,
+      "n_liste": 5006,
+      "n_degerlendirilen": 5006,
+      "alt_kumeler": {},
+      "turetme_fark": 0.0
+    }
+  },
+  "zaman": "2026-10-12T04:03:14"
+}

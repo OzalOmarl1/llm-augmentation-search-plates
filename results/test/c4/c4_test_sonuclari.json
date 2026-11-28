@@ -1,0 +1,2985 @@
+{
+  "zaman": "2026-10-18T18:10:01",
+  "betimsel": true,
+  "not": "Ek F §0.2 / §11.3-6: CCPD2019/2020 test sonuçları Ç4 için YALNIZ betimseldir; hiçbir seçimi, finalisti, kartı ya da §13 çıkışını değiştirmez.",
+  "kumeler": {
+    "ccpd2019_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_test.yaml",
+      "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\test.txt",
+      "n": 141982,
+      "sha256": "952011422f413306daf66d1335fcb8d4b71ee922f7050dfec04f81df321891fa",
+      "alt_kume_n": {
+        "ccpd_blur": 20611,
+        "ccpd_challenge": 50003,
+        "ccpd_db": 10132,
+        "ccpd_fn": 20967,
+        "ccpd_rotate": 10053,
+        "ccpd_tilt": 30216
+      }
+    },
+    "ccpd2020_test": {
+      "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_ccpd2020_test.yaml",
+      "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\ccpd2020_test.txt",
+      "n": 5006,
+      "sha256": "172bc2f62b0df75c9dcea461ba25e9acec83817b35452749d691b158d75fcbd0"
+    }
+  },
+  "on_ucus": {
+    "zaman": "2026-10-18T11:15:44",
+    "run": "20261007-170711_baseline_proxy_s1",
+    "dilim": "val_blur_s0",
+    "yeniden": 0.9582589057209854,
+    "metrics_json": 0.9582589057209854,
+    "protokol_5_ondalik": 0.95826,
+    "fark": 0.0,
+    "tolerans": 1e-06,
+    "gecti": true,
+    "sure_sn": 47.9,
+    "not": "§5 '0.95826'ya |fark| ≤ 1e-6' metrics.json'daki tam değerle (0.9582589…) uygulanır; yuvarlanmış değere uzaklık zaten 1.1e-6'dır (yuvarlama), bu yüzden kaynak değer esas alınır."
+  },
+  "harici_on_kosul": {
+    "muhur": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/harici/MUHUR.json",
+    "var": true,
+    "sorun": [],
+    "dogrulandi": true,
+    "harici_dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6"
+  },
+  "plan": {
+    "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/c4-dondurma.json",
+    "dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6",
+    "finalistler": {
+      "A3": "A3_llm_c4_j06",
+      "B2": "m04"
+    },
+    "modeller": [
+      {
+        "run": "20261009-020216_baseline_proxy_s4",
+        "anahtar": "B0",
+        "seed": 4,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-020216_baseline_proxy_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790"
+      },
+      {
+        "run": "20261009-024454_baseline_proxy_s5",
+        "anahtar": "B0",
+        "seed": 5,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261009-024454_baseline_proxy_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48"
+      },
+      {
+        "run": "20261010-070018_B2_tune_m04_s4",
+        "anahtar": "m04",
+        "seed": 4,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-070018_B2_tune_m04_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3"
+      },
+      {
+        "run": "20261010-074001_B2_tune_m04_s5",
+        "anahtar": "m04",
+        "seed": 5,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261010-074001_B2_tune_m04_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a"
+      },
+      {
+        "run": "20261014-062707_A3_llm_c4_j06_s4",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 4,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-062707_A3_llm_c4_j06_s4/ul/train/weights/best.pt",
+        "beklenen_sha": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54"
+      },
+      {
+        "run": "20261014-071435_B2_tune_m04_c4_s6",
+        "anahtar": "m04",
+        "seed": 6,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-071435_B2_tune_m04_c4_s6/ul/train/weights/best.pt",
+        "beklenen_sha": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165"
+      },
+      {
+        "run": "20261014-080247_baseline_c4_s6",
+        "anahtar": "B0",
+        "seed": 6,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-080247_baseline_c4_s6/ul/train/weights/best.pt",
+        "beklenen_sha": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e"
+      },
+      {
+        "run": "20261014-085006_A3_llm_c4_j06_s5",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 5,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-085006_A3_llm_c4_j06_s5/ul/train/weights/best.pt",
+        "beklenen_sha": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12"
+      },
+      {
+        "run": "20261014-093900_B2_tune_m04_c4_s7",
+        "anahtar": "m04",
+        "seed": 7,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-093900_B2_tune_m04_c4_s7/ul/train/weights/best.pt",
+        "beklenen_sha": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4"
+      },
+      {
+        "run": "20261014-103231_baseline_c4_s7",
+        "anahtar": "B0",
+        "seed": 7,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-103231_baseline_c4_s7/ul/train/weights/best.pt",
+        "beklenen_sha": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb"
+      },
+      {
+        "run": "20261014-112441_A3_llm_c4_j06_s6",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 6,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-112441_A3_llm_c4_j06_s6/ul/train/weights/best.pt",
+        "beklenen_sha": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501"
+      },
+      {
+        "run": "20261014-121718_B2_tune_m04_c4_s8",
+        "anahtar": "m04",
+        "seed": 8,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-121718_B2_tune_m04_c4_s8/ul/train/weights/best.pt",
+        "beklenen_sha": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940"
+      },
+      {
+        "run": "20261014-130642_baseline_c4_s8",
+        "anahtar": "B0",
+        "seed": 8,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-130642_baseline_c4_s8/ul/train/weights/best.pt",
+        "beklenen_sha": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a"
+      },
+      {
+        "run": "20261014-135426_A3_llm_c4_j06_s7",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 7,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-135426_A3_llm_c4_j06_s7/ul/train/weights/best.pt",
+        "beklenen_sha": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b"
+      },
+      {
+        "run": "20261014-144221_B2_tune_m04_c4_s9",
+        "anahtar": "m04",
+        "seed": 9,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-144221_B2_tune_m04_c4_s9/ul/train/weights/best.pt",
+        "beklenen_sha": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403"
+      },
+      {
+        "run": "20261014-153521_baseline_c4_s9",
+        "anahtar": "B0",
+        "seed": 9,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-153521_baseline_c4_s9/ul/train/weights/best.pt",
+        "beklenen_sha": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5"
+      },
+      {
+        "run": "20261014-162408_A3_llm_c4_j06_s8",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 8,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-162408_A3_llm_c4_j06_s8/ul/train/weights/best.pt",
+        "beklenen_sha": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04"
+      },
+      {
+        "run": "20261014-171452_B2_tune_m04_c4_s10",
+        "anahtar": "m04",
+        "seed": 10,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-171452_B2_tune_m04_c4_s10/ul/train/weights/best.pt",
+        "beklenen_sha": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3"
+      },
+      {
+        "run": "20261014-180334_baseline_c4_s10",
+        "anahtar": "B0",
+        "seed": 10,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-180334_baseline_c4_s10/ul/train/weights/best.pt",
+        "beklenen_sha": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b"
+      },
+      {
+        "run": "20261014-185120_A3_llm_c4_j06_s9",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 9,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-185120_A3_llm_c4_j06_s9/ul/train/weights/best.pt",
+        "beklenen_sha": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152"
+      },
+      {
+        "run": "20261014-193752_B2_tune_m04_c4_s11",
+        "anahtar": "m04",
+        "seed": 11,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-193752_B2_tune_m04_c4_s11/ul/train/weights/best.pt",
+        "beklenen_sha": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d"
+      },
+      {
+        "run": "20261014-202412_baseline_c4_s11",
+        "anahtar": "B0",
+        "seed": 11,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-202412_baseline_c4_s11/ul/train/weights/best.pt",
+        "beklenen_sha": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9"
+      },
+      {
+        "run": "20261014-211024_A3_llm_c4_j06_s10",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 10,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261014-211024_A3_llm_c4_j06_s10/ul/train/weights/best.pt",
+        "beklenen_sha": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493"
+      },
+      {
+        "run": "20261018-030509_B2_tune_m04_c4_s12",
+        "anahtar": "m04",
+        "seed": 12,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-030509_B2_tune_m04_c4_s12/ul/train/weights/best.pt",
+        "beklenen_sha": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213"
+      },
+      {
+        "run": "20261018-034916_baseline_c4_s12",
+        "anahtar": "B0",
+        "seed": 12,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-034916_baseline_c4_s12/ul/train/weights/best.pt",
+        "beklenen_sha": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2"
+      },
+      {
+        "run": "20261018-043224_A3_llm_c4_j06_s11",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 11,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-043224_A3_llm_c4_j06_s11/ul/train/weights/best.pt",
+        "beklenen_sha": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc"
+      },
+      {
+        "run": "20261018-051610_B2_tune_m04_c4_s13",
+        "anahtar": "m04",
+        "seed": 13,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-051610_B2_tune_m04_c4_s13/ul/train/weights/best.pt",
+        "beklenen_sha": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7"
+      },
+      {
+        "run": "20261018-060047_baseline_c4_s13",
+        "anahtar": "B0",
+        "seed": 13,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-060047_baseline_c4_s13/ul/train/weights/best.pt",
+        "beklenen_sha": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d"
+      },
+      {
+        "run": "20261018-064455_A3_llm_c4_j06_s12",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 12,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-064455_A3_llm_c4_j06_s12/ul/train/weights/best.pt",
+        "beklenen_sha": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6"
+      },
+      {
+        "run": "20261018-073139_A3_llm_c4_j06_s13",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 13,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/runs/20261018-073139_A3_llm_c4_j06_s13/ul/train/weights/best.pt",
+        "beklenen_sha": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0"
+      }
+    ]
+  },
+  "k5_ten_alinan": [
+    "20261009-020216_baseline_proxy_s4",
+    "20261009-024454_baseline_proxy_s5",
+    "20261010-070018_B2_tune_m04_s4",
+    "20261010-074001_B2_tune_m04_s5"
+  ],
+  "devamda_yeniden_kullanilan": [],
+  "sayim_uyarilari": [],
+  "modeller": {
+    "20261009-020216_baseline_proxy_s4": {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "kaynak": "K5",
+      "k5_sonuc": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/test/k5_sonuclari.json",
+      "k5_muhur_sha256": "23f66c8c3052e24e368e4f029b27ba0404a1bd242b966647b36387acac81df02",
+      "anahtar": "B0",
+      "seed": 4,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914325633658928,
+          "mAP50_95": 0.8390945112587845,
+          "precision": 0.9932343417930307,
+          "recall": 0.992612218426054,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930024580947591,
+              "mAP50_95": 0.8195658779840299,
+              "precision": 0.9948114061354121,
+              "recall": 0.9923827082625782,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906222094509548,
+              "mAP50_95": 0.8555728684025491,
+              "precision": 0.9926376540613981,
+              "recall": 0.9922618242219066,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9804584784879684,
+              "mAP50_95": 0.7410085237055843,
+              "precision": 0.9877366270192196,
+              "recall": 0.9857294374911825,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885131571171436,
+              "mAP50_95": 0.8306363770815051,
+              "precision": 0.9901551565874513,
+              "recall": 0.9911289168693661,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924555462613921,
+              "mAP50_95": 0.885621012139646,
+              "precision": 0.9956103966766392,
+              "recall": 0.9927071318396864,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942984250463637,
+              "mAP50_95": 0.8551831369299279,
+              "precision": 0.9967887511219727,
+              "recall": 0.9964693048886853,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9745706466325279,
+          "mAP50_95": 0.7208476835618182,
+          "precision": 0.9692704203013481,
+          "recall": 0.9766280463443867,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "k5_zaman": "2026-10-12T03:13:41"
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "kaynak": "K5",
+      "k5_sonuc": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/test/k5_sonuclari.json",
+      "k5_muhur_sha256": "23f66c8c3052e24e368e4f029b27ba0404a1bd242b966647b36387acac81df02",
+      "anahtar": "B0",
+      "seed": 5,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913292845138664,
+          "mAP50_95": 0.8392077583487978,
+          "precision": 0.9914068779249907,
+          "recall": 0.9913510872426957,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9927226191874728,
+              "mAP50_95": 0.8165451226835077,
+              "precision": 0.9931575527809077,
+              "recall": 0.9929485437466613,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906393177533457,
+              "mAP50_95": 0.8538445414242279,
+              "precision": 0.9912189603105602,
+              "recall": 0.9910605363678179,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9806449779090362,
+              "mAP50_95": 0.7485080949410474,
+              "precision": 0.985507935476074,
+              "recall": 0.9872680615870509,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9876650730702069,
+              "mAP50_95": 0.8272750417979834,
+              "precision": 0.986017158098919,
+              "recall": 0.9887808813104119,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.992776316789294,
+              "mAP50_95": 0.8896836945051673,
+              "precision": 0.994402400990015,
+              "recall": 0.9895841382434215,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994304810933917,
+              "mAP50_95": 0.8558066577894682,
+              "precision": 0.9955540180702188,
+              "recall": 0.9945724119671697,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9836754742706868,
+          "mAP50_95": 0.6855483082821331,
+          "precision": 0.9918525685738783,
+          "recall": 0.9534558529764283,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "k5_zaman": "2026-10-12T03:23:34"
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "kaynak": "K5",
+      "k5_sonuc": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/test/k5_sonuclari.json",
+      "k5_muhur_sha256": "23f66c8c3052e24e368e4f029b27ba0404a1bd242b966647b36387acac81df02",
+      "anahtar": "m04",
+      "seed": 4,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915148640866794,
+          "mAP50_95": 0.8480283142750256,
+          "precision": 0.9927011054128703,
+          "recall": 0.9943184042821477,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931432966225657,
+              "mAP50_95": 0.832892013359025,
+              "precision": 0.9959242463261743,
+              "recall": 0.9958607136327771,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906638586173656,
+              "mAP50_95": 0.8602358106651214,
+              "precision": 0.992508728343243,
+              "recall": 0.9936055188040069,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9907434412854141,
+              "mAP50_95": 0.7705874942096986,
+              "precision": 0.9898028721282897,
+              "recall": 0.9909198578760363,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882799628129226,
+              "mAP50_95": 0.832877042235397,
+              "precision": 0.986936675356132,
+              "recall": 0.9909048794274231,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9928413860253865,
+              "mAP50_95": 0.8855720430553362,
+              "precision": 0.9955254685962753,
+              "recall": 0.9959135613185279,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994320371978364,
+              "mAP50_95": 0.8632597264483435,
+              "precision": 0.9956718204425656,
+              "recall": 0.9973446683161612,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738595286313916,
+          "mAP50_95": 0.7058840572538598,
+          "precision": 0.9669914495923643,
+          "recall": 0.9714342788653616,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "k5_zaman": "2026-10-12T04:03:14"
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "kaynak": "K5",
+      "k5_sonuc": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/test/k5_sonuclari.json",
+      "k5_muhur_sha256": "23f66c8c3052e24e368e4f029b27ba0404a1bd242b966647b36387acac81df02",
+      "anahtar": "m04",
+      "seed": 5,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914754965134682,
+          "mAP50_95": 0.8507106547146395,
+          "precision": 0.993887239133969,
+          "recall": 0.9939994496710607,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930809682746052,
+              "mAP50_95": 0.8337763932708443,
+              "precision": 0.9959648253431772,
+              "recall": 0.9957789529862695,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905233576739736,
+              "mAP50_95": 0.8595925802896967,
+              "precision": 0.9931743763735881,
+              "recall": 0.9933803971761694,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906128453139192,
+              "mAP50_95": 0.7665430032035737,
+              "precision": 0.9899724320005547,
+              "recall": 0.9895380971180419,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9889258140133235,
+              "mAP50_95": 0.8393151252178507,
+              "precision": 0.9907594565913889,
+              "recall": 0.9911289168693661,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9924469102110351,
+              "mAP50_95": 0.8892656798991156,
+              "precision": 0.9956376761974169,
+              "recall": 0.9953247786730329,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942009142332375,
+              "mAP50_95": 0.870454783026221,
+              "precision": 0.9966593846904468,
+              "recall": 0.9972514935000724,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9539364098256551,
+          "mAP50_95": 0.6911604113190459,
+          "precision": 0.976725193956717,
+          "recall": 0.9556532161406313,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "k5_zaman": "2026-10-12T04:13:07"
+    },
+    "20261014-062707_A3_llm_c4_j06_s4": {
+      "run": "20261014-062707_A3_llm_c4_j06_s4",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 4,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9912277643398916,
+          "mAP50_95": 0.8496362153148652,
+          "precision": 0.9927423052006088,
+          "recall": 0.9942239850639331,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929970193968043,
+              "mAP50_95": 0.8354027080971804,
+              "precision": 0.9948134483652824,
+              "recall": 0.9957439041098253,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9904109292880682,
+              "mAP50_95": 0.8594815021842385,
+              "precision": 0.9921700878735571,
+              "recall": 0.9933887731145702,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9903450387864172,
+              "mAP50_95": 0.769364820289846,
+              "precision": 0.9894485803003138,
+              "recall": 0.9903094624326989,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9884444885783998,
+              "mAP50_95": 0.8315466979718966,
+              "precision": 0.9882091933502509,
+              "recall": 0.9913357267294407,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925924697718447,
+              "mAP50_95": 0.8891278447271864,
+              "precision": 0.994826808067011,
+              "recall": 0.9960210882323685,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941596729543188,
+              "mAP50_95": 0.8667358896054826,
+              "precision": 0.9972867749049763,
+              "recall": 0.9974958907809054,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9627554701519403,
+          "mAP50_95": 0.7099198742717131,
+          "precision": 0.9517526585269791,
+          "recall": 0.9654414702357171,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T11:38:13"
+    },
+    "20261014-071435_B2_tune_m04_c4_s6": {
+      "run": "20261014-071435_B2_tune_m04_c4_s6",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 6,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916229300983969,
+          "mAP50_95": 0.8469598543046006,
+          "precision": 0.9928119121174855,
+          "recall": 0.9936893409023679,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930830939308081,
+              "mAP50_95": 0.8268757264055016,
+              "precision": 0.9942173085273069,
+              "recall": 0.9926569695593896,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907935371911287,
+              "mAP50_95": 0.8592943967842441,
+              "precision": 0.992369596877616,
+              "recall": 0.993558102229582,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9810927390992761,
+              "mAP50_95": 0.7615079064038806,
+              "precision": 0.9866750035340779,
+              "recall": 0.9866102241987471,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885097162128442,
+              "mAP50_95": 0.8343486335228054,
+              "precision": 0.9889538170503942,
+              "recall": 0.9906391085287287,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927844037465546,
+              "mAP50_95": 0.8833156759403685,
+              "precision": 0.9952319798349175,
+              "recall": 0.9966250397249123,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943125190064269,
+              "mAP50_95": 0.8652777449073374,
+              "precision": 0.9973201537773753,
+              "recall": 0.9976375079122654,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9538172523138855,
+          "mAP50_95": 0.6851279656773837,
+          "precision": 0.9611435474129253,
+          "recall": 0.9536556132640831,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T11:54:46"
+    },
+    "20261014-080247_baseline_c4_s6": {
+      "run": "20261014-080247_baseline_c4_s6",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 6,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916523578373324,
+          "mAP50_95": 0.8405968765772982,
+          "precision": 0.9923933380241995,
+          "recall": 0.9937386429265681,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932871743976621,
+              "mAP50_95": 0.8246212565305979,
+              "precision": 0.9941305382661083,
+              "recall": 0.9943320691998583,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.990647215785764,
+              "mAP50_95": 0.8551511746706755,
+              "precision": 0.9925068212371478,
+              "recall": 0.9933507252828094,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9908919329499541,
+              "mAP50_95": 0.759067616987721,
+              "precision": 0.9874017502477416,
+              "recall": 0.9890446111330439,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.988791864458476,
+              "mAP50_95": 0.8284875942794138,
+              "precision": 0.9878152776355723,
+              "recall": 0.991701244813278,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930294965328453,
+              "mAP50_95": 0.8820228075173564,
+              "precision": 0.9951323495869026,
+              "recall": 0.9964645722379732,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941713461446606,
+              "mAP50_95": 0.8533372605174421,
+              "precision": 0.9956012059823244,
+              "recall": 0.9962456945346805,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9738501833066262,
+          "mAP50_95": 0.7131336588039703,
+          "precision": 0.9905659302158588,
+          "recall": 0.9438565016259842,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T12:09:00"
+    },
+    "20261014-085006_A3_llm_c4_j06_s5": {
+      "run": "20261014-085006_A3_llm_c4_j06_s5",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 5,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916064325440539,
+          "mAP50_95": 0.8516264173972997,
+          "precision": 0.9944746357558691,
+          "recall": 0.9948162443126594,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931982508439984,
+              "mAP50_95": 0.8405342521917213,
+              "precision": 0.9959536165878576,
+              "recall": 0.9965552374945418,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906944430929142,
+              "mAP50_95": 0.8618809054454328,
+              "precision": 0.993307576622054,
+              "recall": 0.9943724571053598,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9911240810936431,
+              "mAP50_95": 0.7776514682910471,
+              "precision": 0.9902105277172266,
+              "recall": 0.9918081326490328,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885272742748807,
+              "mAP50_95": 0.836694941172236,
+              "precision": 0.9908518439884417,
+              "recall": 0.991836515341706,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929719200595388,
+              "mAP50_95": 0.886542566846361,
+              "precision": 0.9963383596643699,
+              "recall": 0.9973142345568488,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943252398469555,
+              "mAP50_95": 0.8680242741315677,
+              "precision": 0.9979156785189887,
+              "recall": 0.9982348307553033,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9833848495897943,
+          "mAP50_95": 0.7184249710016017,
+          "precision": 0.9864363622615714,
+          "recall": 0.9588396442171911,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T12:23:24"
+    },
+    "20261014-093900_B2_tune_m04_c4_s7": {
+      "run": "20261014-093900_B2_tune_m04_c4_s7",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 7,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915439776287656,
+          "mAP50_95": 0.8490248920188478,
+          "precision": 0.9933735095602605,
+          "recall": 0.9936118662929103,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930392947274026,
+              "mAP50_95": 0.832503592032646,
+              "precision": 0.9949143241631286,
+              "recall": 0.9957789529862695,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907605357015363,
+              "mAP50_95": 0.8591624613395494,
+              "precision": 0.9923483236830046,
+              "recall": 0.9933682227685329,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906219624412593,
+              "mAP50_95": 0.7697706181802351,
+              "precision": 0.9891562842852402,
+              "recall": 0.9906237662850375,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9887428259963841,
+              "mAP50_95": 0.8338809863490384,
+              "precision": 0.9890544088599159,
+              "recall": 0.9911289168693661,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929612687388747,
+              "mAP50_95": 0.8871678539717633,
+              "precision": 0.9949367410761207,
+              "recall": 0.9951258330846513,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994288340608914,
+              "mAP50_95": 0.866476733773256,
+              "precision": 0.9965478566628214,
+              "recall": 0.9965912099549907,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.962585361914091,
+          "mAP50_95": 0.6811774640172434,
+          "precision": 0.9294748945956305,
+          "recall": 0.968837395125849,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T12:38:44"
+    },
+    "20261014-103231_baseline_c4_s7": {
+      "run": "20261014-103231_baseline_c4_s7",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 7,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913482730937234,
+          "mAP50_95": 0.8405705810585843,
+          "precision": 0.9932303001102715,
+          "recall": 0.9943302672169712,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930631466138644,
+              "mAP50_95": 0.8202447257867149,
+              "precision": 0.9955969254871391,
+              "recall": 0.9947115617873951,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907145426420453,
+              "mAP50_95": 0.8527260408347501,
+              "precision": 0.9927674027764135,
+              "recall": 0.9937239060951638,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9903001134340457,
+              "mAP50_95": 0.7519689040531794,
+              "precision": 0.9889573890139768,
+              "recall": 0.9899850798291382,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9881251350853202,
+              "mAP50_95": 0.827822842587455,
+              "precision": 0.9893849104111028,
+              "recall": 0.9913115963417231,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926161666188562,
+              "mAP50_95": 0.8866670172416656,
+              "precision": 0.9945519954807631,
+              "recall": 0.9961205610265592,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943284817938447,
+              "mAP50_95": 0.8607949577098569,
+              "precision": 0.997221812507189,
+              "recall": 0.9978667045362005,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9743312536179606,
+          "mAP50_95": 0.7049320925076077,
+          "precision": 0.9708680142687277,
+          "recall": 0.9786256492209349,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T12:53:39"
+    },
+    "20261014-112441_A3_llm_c4_j06_s6": {
+      "run": "20261014-112441_A3_llm_c4_j06_s6",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 6,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915756532312116,
+          "mAP50_95": 0.849467971946989,
+          "precision": 0.9934705177479505,
+          "recall": 0.9944682554256303,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.993069864512587,
+              "mAP50_95": 0.8365443465083283,
+              "precision": 0.9960713110642604,
+              "recall": 0.996388585699505,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906787180610748,
+              "mAP50_95": 0.8599354800881123,
+              "precision": 0.9927685865359336,
+              "recall": 0.9938877606856873,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9907665795073171,
+              "mAP50_95": 0.7759227848211873,
+              "precision": 0.9911098261931167,
+              "recall": 0.9907224634820371,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9887551110553826,
+              "mAP50_95": 0.834845403881315,
+              "precision": 0.9904145421741736,
+              "recall": 0.9905215079298162,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.992815021645131,
+              "mAP50_95": 0.8869672736789456,
+              "precision": 0.9957097405458863,
+              "recall": 0.9959216154381777,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943130942712424,
+              "mAP50_95": 0.8635524581096373,
+              "precision": 0.9960031291490996,
+              "recall": 0.9975178713264495,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9839656372531933,
+          "mAP50_95": 0.7260992524424916,
+          "precision": 0.9915470724385934,
+          "recall": 0.9607252503734173,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T13:08:30"
+    },
+    "20261014-121718_B2_tune_m04_c4_s8": {
+      "run": "20261014-121718_B2_tune_m04_c4_s8",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 8,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915536636174186,
+          "mAP50_95": 0.8484024486366012,
+          "precision": 0.9937893350857051,
+          "recall": 0.9940117752505503,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930508908071608,
+              "mAP50_95": 0.8334082802468818,
+              "precision": 0.9958212810155351,
+              "recall": 0.9961185774586386,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907447514969093,
+              "mAP50_95": 0.8582979456095814,
+              "precision": 0.9927734480059163,
+              "recall": 0.9932604043757375,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906701063916922,
+              "mAP50_95": 0.7674054990581131,
+              "precision": 0.9912505968851293,
+              "recall": 0.9909198578760363,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9887375877061213,
+              "mAP50_95": 0.8307803414486352,
+              "precision": 0.9903285307222511,
+              "recall": 0.9913946646636604,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930146016691055,
+              "mAP50_95": 0.8902102889217895,
+              "precision": 0.9952127910691408,
+              "recall": 0.9947279419078882,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942443906475356,
+              "mAP50_95": 0.8669127016260763,
+              "precision": 0.9971758280861519,
+              "recall": 0.9966904951019327,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9841278925501722,
+          "mAP50_95": 0.7105574221275559,
+          "precision": 0.9646295932403223,
+          "recall": 0.980623252097483,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T13:22:11"
+    },
+    "20261014-130642_baseline_c4_s8": {
+      "run": "20261014-130642_baseline_c4_s8",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 8,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914727810986794,
+          "mAP50_95": 0.8423335244771465,
+          "precision": 0.9921329838837338,
+          "recall": 0.9936541251707963,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930725223096486,
+              "mAP50_95": 0.8249626965909929,
+              "precision": 0.9945262927244223,
+              "recall": 0.994614526223861,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906555549432353,
+              "mAP50_95": 0.8566686444305184,
+              "precision": 0.9921862286974774,
+              "recall": 0.9939203647781133,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.990332349805866,
+              "mAP50_95": 0.7533712713882439,
+              "precision": 0.9866963998654154,
+              "recall": 0.988218430071191,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882547497675094,
+              "mAP50_95": 0.8317322034423853,
+              "precision": 0.9873838141308303,
+              "recall": 0.9899365669862165,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927543177738651,
+              "mAP50_95": 0.8859042135556745,
+              "precision": 0.9952184373294702,
+              "recall": 0.9937888429134824,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942634423066542,
+              "mAP50_95": 0.8582467154273912,
+              "precision": 0.9956803822190057,
+              "recall": 0.9964588297590681,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842645666319351,
+          "mAP50_95": 0.7104062056571766,
+          "precision": 0.991801541930356,
+          "recall": 0.9666332859343352,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T13:37:06"
+    },
+    "20261014-135426_A3_llm_c4_j06_s7": {
+      "run": "20261014-135426_A3_llm_c4_j06_s7",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 7,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915863753179998,
+          "mAP50_95": 0.8518602274837985,
+          "precision": 0.9931906767929919,
+          "recall": 0.9941260159738559,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932500676185935,
+              "mAP50_95": 0.8405462043739542,
+              "precision": 0.9959737887543664,
+              "recall": 0.9961629400725873,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907931197556625,
+              "mAP50_95": 0.8638119149410428,
+              "precision": 0.9924710464279469,
+              "recall": 0.9938675610341626,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9909542685403991,
+              "mAP50_95": 0.7799628571280838,
+              "precision": 0.9905238048458674,
+              "recall": 0.9903916588849888,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9889654308211989,
+              "mAP50_95": 0.8371993553564087,
+              "precision": 0.989494638998202,
+              "recall": 0.991653550817952,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925371477170085,
+              "mAP50_95": 0.8833611896214089,
+              "precision": 0.9940394293197129,
+              "recall": 0.9944295235253158,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941842870169776,
+              "mAP50_95": 0.8634038399385482,
+              "precision": 0.9958829603726114,
+              "recall": 0.9958962139263966,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.963699562392359,
+          "mAP50_95": 0.7028480321440626,
+          "precision": 0.9624825384154859,
+          "recall": 0.963443867359169,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T13:52:11"
+    },
+    "20261014-144221_B2_tune_m04_c4_s9": {
+      "run": "20261014-144221_B2_tune_m04_c4_s9",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 9,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9917279612897419,
+          "mAP50_95": 0.8510808305862619,
+          "precision": 0.993749228017341,
+          "recall": 0.9943123272085942,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.993227743059961,
+              "mAP50_95": 0.8377542458420397,
+              "precision": 0.9952606690149891,
+              "recall": 0.9951967396050653,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906415638388636,
+              "mAP50_95": 0.8625350993953738,
+              "precision": 0.9928263323385964,
+              "recall": 0.9936431012766432,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9908937307143344,
+              "mAP50_95": 0.7758673610433812,
+              "precision": 0.989634730981761,
+              "recall": 0.9894377322743936,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9889467262945809,
+              "mAP50_95": 0.8362061553541947,
+              "precision": 0.9905956590392513,
+              "recall": 0.991939714789908,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929272330382942,
+              "mAP50_95": 0.8879112743943839,
+              "precision": 0.9962199725465076,
+              "recall": 0.9962038251711678,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944056833842695,
+              "mAP50_95": 0.8654465291091548,
+              "precision": 0.9970108893957099,
+              "recall": 0.9975509663754303,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9632130335259445,
+          "mAP50_95": 0.6896840388795129,
+          "precision": 0.9511330049261084,
+          "recall": 0.9642429085097882,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T14:07:48"
+    },
+    "20261014-153521_baseline_c4_s9": {
+      "run": "20261014-153521_baseline_c4_s9",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 9,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914187241048052,
+          "mAP50_95": 0.8410055194837124,
+          "precision": 0.991962755299771,
+          "recall": 0.9909682430283633,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929163310166633,
+              "mAP50_95": 0.828219683708625,
+              "precision": 0.9946563191255032,
+              "recall": 0.9934045707631727,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907898414009546,
+              "mAP50_95": 0.8560639313048674,
+              "precision": 0.9924189438906966,
+              "recall": 0.9916605003699778,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9806320159698405,
+              "mAP50_95": 0.750926392744711,
+              "precision": 0.9875110105412532,
+              "recall": 0.9861823924200552,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886463437972793,
+              "mAP50_95": 0.8317036484567538,
+              "precision": 0.987472458478073,
+              "recall": 0.9891257690656746,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9927223023477688,
+              "mAP50_95": 0.8772188083001536,
+              "precision": 0.9942031310972056,
+              "recall": 0.9894958105406693,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942230436275249,
+              "mAP50_95": 0.8522767473083535,
+              "precision": 0.9943562518341499,
+              "recall": 0.9912571472837557,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9741106321987945,
+          "mAP50_95": 0.6843656998535992,
+          "precision": 0.9716227018385292,
+          "recall": 0.9712345185777067,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T14:21:45"
+    },
+    "20261014-162408_A3_llm_c4_j06_s8": {
+      "run": "20261014-162408_A3_llm_c4_j06_s8",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 8,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.991462387066752,
+          "mAP50_95": 0.8460242782953443,
+          "precision": 0.9936640053217689,
+          "recall": 0.993407615049795,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931112088253297,
+              "mAP50_95": 0.8339004643279282,
+              "precision": 0.9961387801612008,
+              "recall": 0.9958759885498035,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9908203662134051,
+              "mAP50_95": 0.8579549491705156,
+              "precision": 0.9930359334796558,
+              "recall": 0.9923965272794343,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9906238405448278,
+              "mAP50_95": 0.7666061859135525,
+              "precision": 0.990917411836401,
+              "recall": 0.9906505489418792,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882691340768667,
+              "mAP50_95": 0.8290837394865246,
+              "precision": 0.9897610904926667,
+              "recall": 0.9907473649067582,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926472926862001,
+              "mAP50_95": 0.8863025379328461,
+              "precision": 0.9953143247497602,
+              "recall": 0.9930937423049231,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942326409145796,
+              "mAP50_95": 0.8592033507499813,
+              "precision": 0.9963588785786707,
+              "recall": 0.9961766250156507,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842935931851541,
+          "mAP50_95": 0.6933490465998023,
+          "precision": 0.9734600911071499,
+          "recall": 0.9818218138234119,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T14:36:55"
+    },
+    "20261014-171452_B2_tune_m04_c4_s10": {
+      "run": "20261014-171452_B2_tune_m04_c4_s10",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 10,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915348828666296,
+          "mAP50_95": 0.8498043066305081,
+          "precision": 0.9926553257697464,
+          "recall": 0.9937315997802538,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932346118484161,
+              "mAP50_95": 0.8341255667761283,
+              "precision": 0.9951970853413117,
+              "recall": 0.9952687248669976,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907513061522536,
+              "mAP50_95": 0.8618308784301572,
+              "precision": 0.9918557043820047,
+              "recall": 0.9933403995760255,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9914460814496855,
+              "mAP50_95": 0.7697098499475377,
+              "precision": 0.9888722602067949,
+              "recall": 0.9910977622547222,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9883861861304478,
+              "mAP50_95": 0.83442083075447,
+              "precision": 0.9886721713425003,
+              "recall": 0.9907094388708354,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9929299085695436,
+              "mAP50_95": 0.8859636334306353,
+              "precision": 0.995022185081687,
+              "recall": 0.9941875993591376,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.994199819552818,
+              "mAP50_95": 0.8672414810938671,
+              "precision": 0.9959292704487329,
+              "recall": 0.9959198448895326,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9736322103291928,
+          "mAP50_95": 0.7071617206406954,
+          "precision": 0.9919505039263151,
+          "recall": 0.935435966579844,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T14:51:00"
+    },
+    "20261014-180334_baseline_c4_s10": {
+      "run": "20261014-180334_baseline_c4_s10",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 10,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914331737908523,
+          "mAP50_95": 0.8420521237930029,
+          "precision": 0.9926757201850253,
+          "recall": 0.9916397853249004,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930444861599387,
+              "mAP50_95": 0.8170037427865025,
+              "precision": 0.994440722085725,
+              "recall": 0.9893872355130084,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905014827754197,
+              "mAP50_95": 0.8572343185517642,
+              "precision": 0.9923579505847635,
+              "recall": 0.9920323020287023,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9804278010096068,
+              "mAP50_95": 0.7483758706953397,
+              "precision": 0.9879785020674607,
+              "recall": 0.9814746766062569,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885996550357952,
+              "mAP50_95": 0.8340747151523296,
+              "precision": 0.98922066773963,
+              "recall": 0.9891757631896898,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925462446383656,
+              "mAP50_95": 0.8852838256295342,
+              "precision": 0.9952165622274484,
+              "recall": 0.993397407056814,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942876150628784,
+              "mAP50_95": 0.8597126601028974,
+              "precision": 0.9965852310844548,
+              "recall": 0.9965250198570293,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9735569147980433,
+          "mAP50_95": 0.7027824498591222,
+          "precision": 0.9842949630650368,
+          "recall": 0.9472632840591291,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T15:06:26"
+    },
+    "20261014-185120_A3_llm_c4_j06_s9": {
+      "run": "20261014-185120_A3_llm_c4_j06_s9",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 9,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9916094539423351,
+          "mAP50_95": 0.8508647569356652,
+          "precision": 0.9938364187230296,
+          "recall": 0.9948385290438039,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931832588861247,
+              "mAP50_95": 0.8354022038470525,
+              "precision": 0.9959844810708377,
+              "recall": 0.9963611663674736,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907926623651424,
+              "mAP50_95": 0.8602497781615199,
+              "precision": 0.9930308014048203,
+              "recall": 0.9945102070913653,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9908418576970961,
+              "mAP50_95": 0.7727778684435155,
+              "precision": 0.991084758670907,
+              "recall": 0.9910185550730359,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9888190040651806,
+              "mAP50_95": 0.8390571247902674,
+              "precision": 0.9898555764044613,
+              "recall": 0.9912604230754976,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9925999472692633,
+              "mAP50_95": 0.8897251032011908,
+              "precision": 0.9957266765460959,
+              "recall": 0.9966602788726833,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942281805899711,
+              "mAP50_95": 0.867600761462012,
+              "precision": 0.9965024470036312,
+              "recall": 0.9979150119142176,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9844561213218659,
+          "mAP50_95": 0.7169013489375653,
+          "precision": 0.9922303622425502,
+          "recall": 0.9694033026234384,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T15:20:47"
+    },
+    "20261014-193752_B2_tune_m04_c4_s11": {
+      "run": "20261014-193752_B2_tune_m04_c4_s11",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 11,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915332079393362,
+          "mAP50_95": 0.8464255447954132,
+          "precision": 0.9937287245691975,
+          "recall": 0.9943891639176957,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931918683224629,
+              "mAP50_95": 0.8313851955068532,
+              "precision": 0.9959231356228605,
+              "recall": 0.9955882900741014,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907062761180508,
+              "mAP50_95": 0.8590035326166314,
+              "precision": 0.9929372879450242,
+              "recall": 0.9939003659780413,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9910822207725872,
+              "mAP50_95": 0.7662234865037971,
+              "precision": 0.9894452011403632,
+              "recall": 0.9899890309088888,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885946348735203,
+              "mAP50_95": 0.8295094880954135,
+              "precision": 0.989950397576145,
+              "recall": 0.9908904468927362,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9928232036653553,
+              "mAP50_95": 0.8861218256152963,
+              "precision": 0.9956056131537484,
+              "recall": 0.9971152889684671,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942119058096359,
+              "mAP50_95": 0.8621568588299795,
+              "precision": 0.9973499325011337,
+              "recall": 0.9973854911305269,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9641284739642668,
+          "mAP50_95": 0.7026750216032119,
+          "precision": 0.9727400280617359,
+          "recall": 0.9694366759888134,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T15:36:13"
+    },
+    "20261014-202412_baseline_c4_s11": {
+      "run": "20261014-202412_baseline_c4_s11",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 11,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914004849739052,
+          "mAP50_95": 0.8425539330158311,
+          "precision": 0.9919587737866986,
+          "recall": 0.9928652927835923,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931334634658023,
+              "mAP50_95": 0.8219150949001515,
+              "precision": 0.9938408440154476,
+              "recall": 0.9942607513677978,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905747929474071,
+              "mAP50_95": 0.856114848080676,
+              "precision": 0.9920304128599094,
+              "recall": 0.9925604463732176,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9899824616481316,
+              "mAP50_95": 0.7482601587786037,
+              "precision": 0.9860997654614962,
+              "recall": 0.9872398099655446,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882329867943119,
+              "mAP50_95": 0.8343689656228438,
+              "precision": 0.9880710217380879,
+              "recall": 0.9915676324008464,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926368003430732,
+              "mAP50_95": 0.8871880831715938,
+              "precision": 0.9951084050694706,
+              "recall": 0.991562985347728,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941211602692033,
+              "mAP50_95": 0.859957882170411,
+              "precision": 0.9950699525744546,
+              "recall": 0.995294976160522,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9744985217666637,
+          "mAP50_95": 0.6845812856580676,
+          "precision": 0.9924423284038344,
+          "recall": 0.9594486616060727,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T15:50:50"
+    },
+    "20261014-211024_A3_llm_c4_j06_s10": {
+      "run": "20261014-211024_A3_llm_c4_j06_s10",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 10,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914277931325869,
+          "mAP50_95": 0.8466855697039941,
+          "precision": 0.993622868911432,
+          "recall": 0.9942397955702459,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930001857381442,
+              "mAP50_95": 0.8321052507817874,
+              "precision": 0.9953434862284525,
+              "recall": 0.9955985533980998,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907768544033781,
+              "mAP50_95": 0.8603875234145096,
+              "precision": 0.9925090305681059,
+              "recall": 0.9936459086190103,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9909135065236244,
+              "mAP50_95": 0.7640225066395233,
+              "precision": 0.9910132608234344,
+              "recall": 0.9904294373895638,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9885741772162795,
+              "mAP50_95": 0.8313523519399244,
+              "precision": 0.9900677454715376,
+              "recall": 0.991510468831974,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9922682384224515,
+              "mAP50_95": 0.8808723415082438,
+              "precision": 0.9949318555587994,
+              "recall": 0.9959071414761543,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942162210858678,
+              "mAP50_95": 0.8607934116997289,
+              "precision": 0.9968913127331357,
+              "recall": 0.9976119871870467,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9739255082526802,
+          "mAP50_95": 0.7146520336700233,
+          "precision": 0.9689490445859873,
+          "recall": 0.9724330803036356,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T16:04:42"
+    },
+    "20261018-030509_B2_tune_m04_c4_s12": {
+      "run": "20261018-030509_B2_tune_m04_c4_s12",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 12,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914784396029794,
+          "mAP50_95": 0.848976199358345,
+          "precision": 0.9931295907829633,
+          "recall": 0.9946827604745511,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932724093692643,
+              "mAP50_95": 0.8365517706647785,
+              "precision": 0.995443442301838,
+              "recall": 0.9963421570884016,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906091243437988,
+              "mAP50_95": 0.8613658482566624,
+              "precision": 0.992452776397075,
+              "recall": 0.9940732162454415,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9914588052022769,
+              "mAP50_95": 0.768634316795536,
+              "precision": 0.9897432755463614,
+              "recall": 0.9904944136936905,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9884513997225947,
+              "mAP50_95": 0.8338508419536869,
+              "precision": 0.9893137297185861,
+              "recall": 0.991510468831974,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926275673316306,
+              "mAP50_95": 0.8855925524154749,
+              "precision": 0.994934128708593,
+              "recall": 0.9963563008336158,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942055257488932,
+              "mAP50_95": 0.864826083647918,
+              "precision": 0.9963629067357891,
+              "recall": 0.9972839432107701,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842905562951876,
+          "mAP50_95": 0.6939484926156084,
+          "precision": 0.9924102897821245,
+          "recall": 0.9664445544589372,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T16:20:13"
+    },
+    "20261018-034916_baseline_c4_s12": {
+      "run": "20261018-034916_baseline_c4_s12",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 12,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.991514634326424,
+          "mAP50_95": 0.8381894006667789,
+          "precision": 0.9928237042147685,
+          "recall": 0.9919420371195948,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9931160013661686,
+              "mAP50_95": 0.8239363101438624,
+              "precision": 0.9953313973076735,
+              "recall": 0.9930084808014069,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905698211302325,
+              "mAP50_95": 0.8551351981775671,
+              "precision": 0.9929964256704751,
+              "recall": 0.9925204487730737,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9905680423392714,
+              "mAP50_95": 0.7517710559246396,
+              "precision": 0.9879274755389327,
+              "recall": 0.9853524946793798,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9886828709302083,
+              "mAP50_95": 0.825845264363247,
+              "precision": 0.9886378394006091,
+              "recall": 0.987694949205895,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926873703243999,
+              "mAP50_95": 0.8872502731096372,
+              "precision": 0.9948792962511206,
+              "recall": 0.9906495573460659,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9943506900777384,
+              "mAP50_95": 0.84928960646611,
+              "precision": 0.9954667572725284,
+              "recall": 0.9956378163531107,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9843201111523958,
+          "mAP50_95": 0.70692780139866,
+          "precision": 0.9930050142856086,
+          "recall": 0.9641679384138433,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T16:34:39"
+    },
+    "20261018-043224_A3_llm_c4_j06_s11": {
+      "run": "20261018-043224_A3_llm_c4_j06_s11",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 11,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.991455993002259,
+          "mAP50_95": 0.8494565232223295,
+          "precision": 0.9923895843270238,
+          "recall": 0.9938654195602259,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9929231442886101,
+              "mAP50_95": 0.8325123812550197,
+              "precision": 0.9954407434603517,
+              "recall": 0.9957496749501019,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905781765415307,
+              "mAP50_95": 0.8599970318952691,
+              "precision": 0.9917571577361045,
+              "recall": 0.9941203527788333,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.990458264851771,
+              "mAP50_95": 0.7678945610524426,
+              "precision": 0.9897409333914414,
+              "recall": 0.9902659396516947,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882941752567657,
+              "mAP50_95": 0.833775972543874,
+              "precision": 0.9874878434819456,
+              "recall": 0.9899631821814957,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930934566033113,
+              "mAP50_95": 0.8899357040745846,
+              "precision": 0.9943343268154943,
+              "recall": 0.9950847885720029,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9944208972476267,
+              "mAP50_95": 0.8671913329290627,
+              "precision": 0.9952713373275748,
+              "recall": 0.9955321683876092,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9840932810364934,
+          "mAP50_95": 0.7210002289375386,
+          "precision": 0.9744605028707186,
+          "recall": 0.9832201358369956,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T16:50:20"
+    },
+    "20261018-051610_B2_tune_m04_c4_s13": {
+      "run": "20261018-051610_B2_tune_m04_c4_s13",
+      "kaynak": "c4_test",
+      "anahtar": "m04",
+      "seed": 13,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915355348539113,
+          "mAP50_95": 0.8477506224634619,
+          "precision": 0.9924410222147704,
+          "recall": 0.9940696468326732,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.993117443509223,
+              "mAP50_95": 0.8343699235684511,
+              "precision": 0.9953431549955377,
+              "recall": 0.9955274068677171,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9905988180469595,
+              "mAP50_95": 0.8601947139253733,
+              "precision": 0.9925876822144241,
+              "recall": 0.9935567985596095,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9908886384091742,
+              "mAP50_95": 0.7682200092740408,
+              "precision": 0.9883773892456933,
+              "recall": 0.9903892904616685,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9881290066765311,
+              "mAP50_95": 0.8310569722614833,
+              "precision": 0.9879821809484832,
+              "recall": 0.9904135069394763,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9930548514500194,
+              "mAP50_95": 0.884738399097331,
+              "precision": 0.9946241267519098,
+              "recall": 0.9947279419078882,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942635154947541,
+              "mAP50_95": 0.8621039855103969,
+              "precision": 0.9960000087775176,
+              "recall": 0.9971229276599035,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9842172593552987,
+          "mAP50_95": 0.7035226700788488,
+          "precision": 0.9717279557137208,
+          "recall": 0.9818218138234119,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T17:05:38"
+    },
+    "20261018-060047_baseline_c4_s13": {
+      "run": "20261018-060047_baseline_c4_s13",
+      "kaynak": "c4_test",
+      "anahtar": "B0",
+      "seed": 13,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9914576284554456,
+          "mAP50_95": 0.8381028587531996,
+          "precision": 0.9915608349930514,
+          "recall": 0.9917524756659295,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930519646979892,
+              "mAP50_95": 0.8181292451966626,
+              "precision": 0.9936097941176084,
+              "recall": 0.9933045461161516,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9906544058364501,
+              "mAP50_95": 0.8543539531783788,
+              "precision": 0.9915664616786022,
+              "recall": 0.9922666524114881,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.980210330381209,
+              "mAP50_95": 0.7413849218987367,
+              "precision": 0.9854789323602013,
+              "recall": 0.9859849980260561,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9882140919134677,
+              "mAP50_95": 0.8277755512403179,
+              "precision": 0.9876923803803284,
+              "recall": 0.9889349930843707,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.992926826219243,
+              "mAP50_95": 0.8853978941379438,
+              "precision": 0.9945850119405506,
+              "recall": 0.9895553566099672,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941506861762358,
+              "mAP50_95": 0.8523329763682014,
+              "precision": 0.9948993149634754,
+              "recall": 0.9937781307916336,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9736816491432844,
+          "mAP50_95": 0.7069790846668713,
+          "precision": 0.992409691074055,
+          "recall": 0.9402496965421456,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T17:27:47"
+    },
+    "20261018-064455_A3_llm_c4_j06_s12": {
+      "run": "20261018-064455_A3_llm_c4_j06_s12",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 12,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9913320655921998,
+          "mAP50_95": 0.8464822200713652,
+          "precision": 0.9937556315323773,
+          "recall": 0.9942175181243045,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9930346253944254,
+              "mAP50_95": 0.8301314917795525,
+              "precision": 0.9956594901185193,
+              "recall": 0.9962156130221727,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9907850392091199,
+              "mAP50_95": 0.8575628308869299,
+              "precision": 0.9928886645490311,
+              "recall": 0.9940387714721255,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9909717470266357,
+              "mAP50_95": 0.7668361687595799,
+              "precision": 0.9888743453043358,
+              "recall": 0.9912855979839068,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9881341679213508,
+              "mAP50_95": 0.8326784783870383,
+              "precision": 0.9893190288531148,
+              "recall": 0.9913673868459961,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926658046795739,
+              "mAP50_95": 0.882876032601494,
+              "precision": 0.9960237492274122,
+              "recall": 0.9966903123299224,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9942401049632418,
+              "mAP50_95": 0.8640172021086313,
+              "precision": 0.9966048809748957,
+              "recall": 0.9972862059835849,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9740915497627293,
+          "mAP50_95": 0.7020364900023001,
+          "precision": 0.9891020524345124,
+          "recall": 0.9609071330654554,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T17:52:05"
+    },
+    "20261018-073139_A3_llm_c4_j06_s13": {
+      "run": "20261018-073139_A3_llm_c4_j06_s13",
+      "kaynak": "c4_test",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 13,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "kumeler": {
+        "ccpd2019_test": {
+          "mAP50": 0.9915336723828617,
+          "mAP50_95": 0.8517928073157497,
+          "precision": 0.9931362773059828,
+          "recall": 0.9944218281190573,
+          "n_liste": 141982,
+          "n_degerlendirilen": 141982,
+          "alt_kumeler": {
+            "ccpd_blur": {
+              "mAP50": 0.9932511994415688,
+              "mAP50_95": 0.8378200597122161,
+              "precision": 0.9959731462481014,
+              "recall": 0.9960033547368636,
+              "n_goruntu": 20611
+            },
+            "ccpd_challenge": {
+              "mAP50": 0.9908250455441378,
+              "mAP50_95": 0.8616337773389292,
+              "precision": 0.9918763028378837,
+              "recall": 0.9938071965750305,
+              "n_goruntu": 50003
+            },
+            "ccpd_db": {
+              "mAP50": 0.9905821648567825,
+              "mAP50_95": 0.7731562285967983,
+              "precision": 0.9909180021860562,
+              "recall": 0.9907155323256537,
+              "n_goruntu": 10132
+            },
+            "ccpd_fn": {
+              "mAP50": 0.9888527113389896,
+              "mAP50_95": 0.8392238926690426,
+              "precision": 0.9892316143191465,
+              "recall": 0.991462774836648,
+              "n_goruntu": 20967
+            },
+            "ccpd_rotate": {
+              "mAP50": 0.9926337980246394,
+              "mAP50_95": 0.8874252446766967,
+              "precision": 0.9947276929437169,
+              "recall": 0.9946807232692043,
+              "n_goruntu": 10053
+            },
+            "ccpd_tilt": {
+              "mAP50": 0.9941478928213731,
+              "mAP50_95": 0.8690699081776232,
+              "precision": 0.9965296346510173,
+              "recall": 0.9978547918219492,
+              "n_goruntu": 30216
+            }
+          },
+          "turetme_fark": 0.0
+        },
+        "ccpd2020_test": {
+          "mAP50": 0.9740987149429371,
+          "mAP50_95": 0.7099351821311799,
+          "precision": 0.9736052789442111,
+          "recall": 0.9726328405912904,
+          "n_liste": 5006,
+          "n_degerlendirilen": 5006,
+          "alt_kumeler": {},
+          "turetme_fark": 0.0
+        }
+      },
+      "zaman": "2026-10-18T18:10:01"
+    }
+  }
+}

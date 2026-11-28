@@ -1,0 +1,176 @@
+{
+  "zaman": "2026-10-12T01:46:14",
+  "once": {
+    "ccpd2019": {
+      "test": {
+        "resmi_liste": 141982,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_blur": {
+        "resmi_liste": 20611,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_challenge": {
+        "resmi_liste": 50003,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_db": {
+        "resmi_liste": 10132,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_fn": {
+        "resmi_liste": 20967,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_rotate": {
+        "resmi_liste": 10053,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      },
+      "test_tilt": {
+        "resmi_liste": 30216,
+        "yolo_liste": null,
+        "yaml": false,
+        "rapor_yazilan": null,
+        "rapor_atlanan": null,
+        "rapor_sha256": null,
+        "kurulu": false
+      }
+    },
+    "ccpd2020": {
+      "ccpd2020_test": {
+        "resmi_liste": 5006,
+        "yolo_liste": 5006,
+        "yaml": true,
+        "rapor_yazilan": 5006,
+        "rapor_atlanan": {},
+        "rapor_sha256": "172bc2f62b0df75c9dcea461ba25e9acec83817b35452749d691b158d75fcbd0",
+        "kurulu": true
+      }
+    }
+  },
+  "yapilan": [
+    {
+      "komut": "ccpd_to_yolo.py kur --test --bolumler test,test_blur,test_challenge,test_db,test_fn,test_rotate,test_tilt",
+      "rc": 0
+    }
+  ],
+  "geri_yuklenen_yaml": [
+    "dev_val_blur_s0.yaml",
+    "dev_val_db_s0.yaml",
+    "dev_val_tilt_s0.yaml",
+    "dev_weather_dev_s0.yaml",
+    "full_s0.yaml",
+    "proxy_s0.yaml"
+  ],
+  "ek_d_sapma": "Ek D §2 alt küme listesinde 'base-test' ve 'weather' geçer; ancak resmî CCPD2019 test.txt (141 982) = ccpd_blur ∪ challenge ∪ db ∪ fn ∪ rotate ∪ tilt (6 alt küme, hepsi test.txt içinde). ccpd_base resmî bölmede yalnız train/val'dedir; ccpd_weather bu projede geliştirme/onay dilimi (weather_dev, onay_weather_s1) olarak SEÇİMDE kullanıldı → test sayılamaz. Uygulanan: test.txt + 6 alt küme (ccpd_to_yolo.py kur --test yolunun kurduğu küme).",
+  "sonra": {
+    "ccpd2019": {
+      "test": {
+        "resmi_liste": 141982,
+        "yolo_liste": 141982,
+        "yaml": true,
+        "rapor_yazilan": 141982,
+        "rapor_atlanan": {},
+        "rapor_sha256": "952011422f413306daf66d1335fcb8d4b71ee922f7050dfec04f81df321891fa",
+        "kurulu": true
+      },
+      "test_blur": {
+        "resmi_liste": 20611,
+        "yolo_liste": 20611,
+        "yaml": true,
+        "rapor_yazilan": 20611,
+        "rapor_atlanan": {},
+        "rapor_sha256": "c124ec65cc1c6414c2c4d44f9274f9c9627e25e2411f7bd021587791dc94da32",
+        "kurulu": true
+      },
+      "test_challenge": {
+        "resmi_liste": 50003,
+        "yolo_liste": 50003,
+        "yaml": true,
+        "rapor_yazilan": 50003,
+        "rapor_atlanan": {},
+        "rapor_sha256": "9794f70b293dd6ce099d970220df993b9ef1ba8f75a8992a3d2c852eac23b02f",
+        "kurulu": true
+      },
+      "test_db": {
+        "resmi_liste": 10132,
+        "yolo_liste": 10132,
+        "yaml": true,
+        "rapor_yazilan": 10132,
+        "rapor_atlanan": {},
+        "rapor_sha256": "49ca99677bd4c33eda0ae3922144cac1d8153de9591b36f89d934bd69adcca08",
+        "kurulu": true
+      },
+      "test_fn": {
+        "resmi_liste": 20967,
+        "yolo_liste": 20967,
+        "yaml": true,
+        "rapor_yazilan": 20967,
+        "rapor_atlanan": {},
+        "rapor_sha256": "516bd0768872b215f645474b5f134b301ffe679cec5305cb02e65390ed4ee8bf",
+        "kurulu": true
+      },
+      "test_rotate": {
+        "resmi_liste": 10053,
+        "yolo_liste": 10053,
+        "yaml": true,
+        "rapor_yazilan": 10053,
+        "rapor_atlanan": {},
+        "rapor_sha256": "5e10fc92d6460e46f1a37b809d11782c24804d65eeb645080187368157069377",
+        "kurulu": true
+      },
+      "test_tilt": {
+        "resmi_liste": 30216,
+        "yolo_liste": 30216,
+        "yaml": true,
+        "rapor_yazilan": 30216,
+        "rapor_atlanan": {},
+        "rapor_sha256": "d69ded308d5a0a23ad7ac9b732a5f5c29a050ca1100300c98bc51ead8e3ac2f5",
+        "kurulu": true
+      }
+    },
+    "ccpd2020": {
+      "ccpd2020_test": {
+        "resmi_liste": 5006,
+        "yolo_liste": 5006,
+        "yaml": true,
+        "rapor_yazilan": 5006,
+        "rapor_atlanan": {},
+        "rapor_sha256": "172bc2f62b0df75c9dcea461ba25e9acec83817b35452749d691b158d75fcbd0",
+        "kurulu": true
+      }
+    }
+  },
+  "hepsi_kurulu": true,
+  "sure_sn": 278.7
+}
