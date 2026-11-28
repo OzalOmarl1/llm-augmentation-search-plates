@@ -1,0 +1,38 @@
+{
+  "etap": "d2kb",
+  "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2kb-dondurma.json",
+  "dondurma_sha256": "ef25b456b053db4a5c201a7a131af1317ef0a1ed49c8b8fec63439aaa91d1701",
+  "modeller": [
+    "20261011-054223_baseline_d2kb_s1",
+    "20261011-055411_baseline_d2kb_s2",
+    "20261011-060556_baseline_d2kb_s3",
+    "20261011-061743_baseline_d2kb_s4",
+    "20261011-062947_baseline_d2kb_s5",
+    "20261011-184247_B2_tune_d2kb_m03_s1",
+    "20261011-192150_B2_tune_d2kb_m03_s2",
+    "20261011-200305_B2_tune_d2kb_m04_s1",
+    "20261011-204046_B2_tune_d2kb_m04_s2",
+    "20261011-205745_A3_llm_j05_d2kb_s1",
+    "20261011-213526_A3_llm_j05_d2kb_s2",
+    "20261011-221647_A3_llm_j06_d2kb_s1",
+    "20261011-225508_A3_llm_j06_d2kb_s2",
+    "20261011-233341_A3_llm_j05_d2kb_s3",
+    "20261011-234527_B2_tune_d2kb_m03_s3",
+    "20261011-235748_A3_llm_j06_d2kb_s3",
+    "20261012-000958_B2_tune_d2kb_m04_s3",
+    "20261012-002234_A3_llm_j06_d2kb_s4",
+    "20261012-003435_B2_tune_d2kb_m04_s4",
+    "20261012-004644_A3_llm_j06_d2kb_s5",
+    "20261012-005845_B2_tune_d2kb_m04_s5"
+  ],
+  "kod_sha256": "cedb67099f2b84dbc20abb7975f4365f0346621c2e3c8b93f541a2dd383bc9b0",
+  "durum": "BITTI",
+  "denemeler": [
+    {
+      "zaman": "2026-10-12T01:12:53",
+      "pid": 26860
+    }
+  ],
+  "bitis": "2026-10-12T01:37:24",
+  "muhur_sha256": "9fdfe5aba94bbe33a4d3727bb4d9833dc85d208498ece5f3f1246928bdc29b02"
+}

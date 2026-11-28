@@ -1,0 +1,33 @@
+{
+  "etap": "d2k",
+  "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/k4-d2k-dondurma.json",
+  "dondurma_sha256": "d5f7481c42ede08b22418146e91224acfc8a43ded3b2208ce76d8cb997309795",
+  "modeller": [
+    "20261010-143949_baseline_d2k_s1",
+    "20261010-145155_baseline_d2k_s2",
+    "20261010-150345_baseline_d2k_s3",
+    "20261010-151535_baseline_d2k_s4",
+    "20261010-152726_baseline_d2k_s5",
+    "20261010-153955_H01_altornek_d2k_s1",
+    "20261010-165745_H01_altornek_d2k_s2",
+    "20261010-181738_B2_tune_d2k_m02_s1",
+    "20261010-185543_B2_tune_d2k_m02_s2",
+    "20261010-214028_B2_tune_d2k_m04_s1",
+    "20261010-221624_B2_tune_d2k_m04_s2",
+    "20261010-222919_H01_altornek_d2k_s3",
+    "20261010-233137_B2_tune_d2k_m02_s3",
+    "20261010-234324_B2_tune_d2k_m04_s3",
+    "20261010-235712_B2_tune_d2k_m02_s4",
+    "20261011-000900_B2_tune_d2k_m02_s5"
+  ],
+  "kod_sha256": "c622ac9963eb476cd48d98a9e8e777f164f2ce987a95626dd59ec425ef71d951",
+  "durum": "BITTI",
+  "denemeler": [
+    {
+      "zaman": "2026-10-11T00:23:10",
+      "pid": 13836
+    }
+  ],
+  "bitis": "2026-10-11T00:41:46",
+  "muhur_sha256": "83929a5e52ba1a9ff6567c2cb6f92baf11732b6479e81c6bbc1926dc32a0b58c"
+}

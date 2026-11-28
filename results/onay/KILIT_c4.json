@@ -1,0 +1,110 @@
+{
+  "etap": "c4",
+  "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/c4-dondurma.json",
+  "dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6",
+  "modeller": [
+    "20261009-020216_baseline_proxy_s4",
+    "20261009-024454_baseline_proxy_s5",
+    "20261009-195425_B2_tune_m04_s1",
+    "20261009-220925_B2_tune_m04_s2",
+    "20261010-061922_B2_tune_m04_s3",
+    "20261010-070018_B2_tune_m04_s4",
+    "20261010-074001_B2_tune_m04_s5",
+    "20261013-013059_B2_tune_c4_m02_s1",
+    "20261013-030315_B2_tune_c4_m02_s2",
+    "20261013-035309_A3_llm_c4_j03_s1",
+    "20261013-052603_A3_llm_c4_j03_s2",
+    "20261013-210023_A3_llm_c4_j06_s1",
+    "20261013-223426_A3_llm_c4_j06_s2",
+    "20261014-000858_A3_llm_c4_j03_s3",
+    "20261014-005451_B2_tune_c4_m02_s3",
+    "20261014-014128_A3_llm_c4_j06_s3",
+    "20261014-062707_A3_llm_c4_j06_s4",
+    "20261014-071435_B2_tune_m04_c4_s6",
+    "20261014-080247_baseline_c4_s6",
+    "20261014-085006_A3_llm_c4_j06_s5",
+    "20261014-093900_B2_tune_m04_c4_s7",
+    "20261014-103231_baseline_c4_s7",
+    "20261014-112441_A3_llm_c4_j06_s6",
+    "20261014-121718_B2_tune_m04_c4_s8",
+    "20261014-130642_baseline_c4_s8",
+    "20261014-135426_A3_llm_c4_j06_s7",
+    "20261014-144221_B2_tune_m04_c4_s9",
+    "20261014-153521_baseline_c4_s9",
+    "20261014-162408_A3_llm_c4_j06_s8",
+    "20261014-171452_B2_tune_m04_c4_s10",
+    "20261014-180334_baseline_c4_s10",
+    "20261014-185120_A3_llm_c4_j06_s9",
+    "20261014-193752_B2_tune_m04_c4_s11",
+    "20261014-202412_baseline_c4_s11",
+    "20261014-211024_A3_llm_c4_j06_s10",
+    "20261018-030509_B2_tune_m04_c4_s12",
+    "20261018-034916_baseline_c4_s12",
+    "20261018-043224_A3_llm_c4_j06_s11",
+    "20261018-051610_B2_tune_m04_c4_s13",
+    "20261018-060047_baseline_c4_s13",
+    "20261018-064455_A3_llm_c4_j06_s12",
+    "20261018-073139_A3_llm_c4_j06_s13"
+  ],
+  "kod_sha256": "16993562429d10729f160b576fea82c403529b36618949b73042dcb39a934eb7",
+  "devralinan": {
+    "20261009-020216_baseline_proxy_s4": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261009-195425_B2_tune_m04_s1": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261009-220925_B2_tune_m04_s2": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261010-061922_B2_tune_m04_s3": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "kaynak_etap": "proxy",
+      "kaynak_muhur_sha256": "fee68d050ddb7cdfd9a8677f5ac4e46d1072ac40da3d6677e1766ed295ac4fec",
+      "yeni_dilimler": [
+        "onay_olcek_s1"
+      ]
+    }
+  },
+  "durum": "BITTI",
+  "denemeler": [
+    {
+      "zaman": "2026-10-18T08:23:06",
+      "pid": 4384
+    }
+  ],
+  "bitis": "2026-10-18T10:10:57",
+  "muhur_sha256": "8bbf0680b09267592e7af98ace5072c0055e07d87f7c4372fc971fa7ceda3c35"
+}

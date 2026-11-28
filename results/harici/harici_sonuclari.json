@@ -1,0 +1,2869 @@
+{
+  "zaman": "2026-10-18T11:14:42",
+  "kume": {
+    "ad": "crpd_test",
+    "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_crpd_test.yaml",
+    "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\crpd_test.txt",
+    "n": 2502,
+    "sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+    "beklenen": {
+      "goruntu": 2502,
+      "plaka": 4356,
+      "liste": "data/yolo/lists/crpd_test.txt",
+      "liste_sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+      "yaml": "data/yolo/yaml/KILITLI_crpd_test.yaml",
+      "yaml_sha256": "31eb9051d0805fcd4c31a46707148c70438fa5ef74f5696c541ce0890673c526"
+    },
+    "tanim": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/splits/harici_crpd.json",
+    "tanim_sha256": "828250cbab69888a37b3af52c1fb911801301cf19529583eb4e0e34f6d3fb6ba"
+  },
+  "on_ucus": {
+    "zaman": "2026-10-18T10:12:36",
+    "run": "20261007-170711_baseline_proxy_s1",
+    "dilim": "val_blur_s0",
+    "yeniden": 0.9582589057209854,
+    "metrics_json": 0.9582589057209854,
+    "protokol_5_ondalik": 0.95826,
+    "fark": 0.0,
+    "tolerans": 1e-06,
+    "gecti": true,
+    "sure_sn": 41.8,
+    "not": "§5 '0.95826'ya |fark| ≤ 1e-6' metrics.json'daki tam değerle (0.9582589…) uygulanır; yuvarlanmış değere uzaklık zaten 1.1e-6'dır (yuvarlama), bu yüzden kaynak değer esas alınır."
+  },
+  "imgsz_birincil": 1920,
+  "imgsz_ikincil": 640,
+  "plan": {
+    "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/c4-dondurma.json",
+    "dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6",
+    "finalistler": {
+      "A3": "A3_llm_c4_j06",
+      "B2": "m04"
+    },
+    "modeller": [
+      {
+        "run": "20261009-020216_baseline_proxy_s4",
+        "anahtar": "B0",
+        "seed": 4,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-020216_baseline_proxy_s4\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790"
+      },
+      {
+        "run": "20261009-024454_baseline_proxy_s5",
+        "anahtar": "B0",
+        "seed": 5,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-024454_baseline_proxy_s5\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48"
+      },
+      {
+        "run": "20261010-070018_B2_tune_m04_s4",
+        "anahtar": "m04",
+        "seed": 4,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261010-070018_B2_tune_m04_s4\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3"
+      },
+      {
+        "run": "20261010-074001_B2_tune_m04_s5",
+        "anahtar": "m04",
+        "seed": 5,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261010-074001_B2_tune_m04_s5\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a"
+      },
+      {
+        "run": "20261014-062707_A3_llm_c4_j06_s4",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 4,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-062707_A3_llm_c4_j06_s4\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54"
+      },
+      {
+        "run": "20261014-071435_B2_tune_m04_c4_s6",
+        "anahtar": "m04",
+        "seed": 6,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-071435_B2_tune_m04_c4_s6\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165"
+      },
+      {
+        "run": "20261014-080247_baseline_c4_s6",
+        "anahtar": "B0",
+        "seed": 6,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-080247_baseline_c4_s6\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e"
+      },
+      {
+        "run": "20261014-085006_A3_llm_c4_j06_s5",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 5,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-085006_A3_llm_c4_j06_s5\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12"
+      },
+      {
+        "run": "20261014-093900_B2_tune_m04_c4_s7",
+        "anahtar": "m04",
+        "seed": 7,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-093900_B2_tune_m04_c4_s7\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4"
+      },
+      {
+        "run": "20261014-103231_baseline_c4_s7",
+        "anahtar": "B0",
+        "seed": 7,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-103231_baseline_c4_s7\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb"
+      },
+      {
+        "run": "20261014-112441_A3_llm_c4_j06_s6",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 6,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-112441_A3_llm_c4_j06_s6\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501"
+      },
+      {
+        "run": "20261014-121718_B2_tune_m04_c4_s8",
+        "anahtar": "m04",
+        "seed": 8,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-121718_B2_tune_m04_c4_s8\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940"
+      },
+      {
+        "run": "20261014-130642_baseline_c4_s8",
+        "anahtar": "B0",
+        "seed": 8,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-130642_baseline_c4_s8\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a"
+      },
+      {
+        "run": "20261014-135426_A3_llm_c4_j06_s7",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 7,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-135426_A3_llm_c4_j06_s7\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b"
+      },
+      {
+        "run": "20261014-144221_B2_tune_m04_c4_s9",
+        "anahtar": "m04",
+        "seed": 9,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-144221_B2_tune_m04_c4_s9\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403"
+      },
+      {
+        "run": "20261014-153521_baseline_c4_s9",
+        "anahtar": "B0",
+        "seed": 9,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-153521_baseline_c4_s9\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5"
+      },
+      {
+        "run": "20261014-162408_A3_llm_c4_j06_s8",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 8,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-162408_A3_llm_c4_j06_s8\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04"
+      },
+      {
+        "run": "20261014-171452_B2_tune_m04_c4_s10",
+        "anahtar": "m04",
+        "seed": 10,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-171452_B2_tune_m04_c4_s10\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3"
+      },
+      {
+        "run": "20261014-180334_baseline_c4_s10",
+        "anahtar": "B0",
+        "seed": 10,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-180334_baseline_c4_s10\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b"
+      },
+      {
+        "run": "20261014-185120_A3_llm_c4_j06_s9",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 9,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-185120_A3_llm_c4_j06_s9\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152"
+      },
+      {
+        "run": "20261014-193752_B2_tune_m04_c4_s11",
+        "anahtar": "m04",
+        "seed": 11,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-193752_B2_tune_m04_c4_s11\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d"
+      },
+      {
+        "run": "20261014-202412_baseline_c4_s11",
+        "anahtar": "B0",
+        "seed": 11,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-202412_baseline_c4_s11\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9"
+      },
+      {
+        "run": "20261014-211024_A3_llm_c4_j06_s10",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 10,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261014-211024_A3_llm_c4_j06_s10\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493"
+      },
+      {
+        "run": "20261018-030509_B2_tune_m04_c4_s12",
+        "anahtar": "m04",
+        "seed": 12,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-030509_B2_tune_m04_c4_s12\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213"
+      },
+      {
+        "run": "20261018-034916_baseline_c4_s12",
+        "anahtar": "B0",
+        "seed": 12,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-034916_baseline_c4_s12\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2"
+      },
+      {
+        "run": "20261018-043224_A3_llm_c4_j06_s11",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 11,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-043224_A3_llm_c4_j06_s11\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc"
+      },
+      {
+        "run": "20261018-051610_B2_tune_m04_c4_s13",
+        "anahtar": "m04",
+        "seed": 13,
+        "roller": [
+          "B2"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-051610_B2_tune_m04_c4_s13\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7"
+      },
+      {
+        "run": "20261018-060047_baseline_c4_s13",
+        "anahtar": "B0",
+        "seed": 13,
+        "roller": [
+          "B0"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-060047_baseline_c4_s13\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d"
+      },
+      {
+        "run": "20261018-064455_A3_llm_c4_j06_s12",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 12,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-064455_A3_llm_c4_j06_s12\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6"
+      },
+      {
+        "run": "20261018-073139_A3_llm_c4_j06_s13",
+        "anahtar": "A3_llm_c4_j06",
+        "seed": 13,
+        "roller": [
+          "A3"
+        ],
+        "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261018-073139_A3_llm_c4_j06_s13\\ul\\train\\weights\\best.pt",
+        "beklenen_sha": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0"
+      }
+    ]
+  },
+  "arizada_yeniden_kullanilan": [],
+  "sayim_uyarilari": [],
+  "modeller": {
+    "20261009-020216_baseline_proxy_s4": {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "anahtar": "B0",
+      "seed": 4,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790",
+      "zaman": "2026-10-18T10:13:52",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9565174825321653,
+          "mAP50_95": 0.7606790640682505,
+          "precision": 0.8957890619587978,
+          "recall": 0.9176087244269062,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9420552742022007,
+              "mAP50_95": 0.7613557214405711,
+              "precision": 0.8854246453923104,
+              "recall": 0.9055404178019982,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9623308421631869,
+              "mAP50_95": 0.7254306901137859,
+              "precision": 0.9040744171149786,
+              "recall": 0.9595216191352346,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9675894151070501,
+              "mAP50_95": 0.7957956544060487,
+              "precision": 0.89340700381102,
+              "recall": 0.9484536082474226,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7442510779874325,
+          "mAP50_95": 0.5162420853665293,
+          "precision": 0.9758119566285451,
+          "recall": 0.6575607553810637,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7428143354724364,
+              "mAP50_95": 0.5008083761820004,
+              "precision": 0.980804332166269,
+              "recall": 0.6497105404079925,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.5937716788423951,
+              "mAP50_95": 0.3832677777733634,
+              "precision": 0.7525773195876289,
+              "recall": 0.6044158233670653,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9148036923593617,
+              "mAP50_95": 0.6813733512903279,
+              "precision": 0.965005932162795,
+              "recall": 0.8462980318650422,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "anahtar": "B0",
+      "seed": 5,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48",
+      "zaman": "2026-10-18T10:16:05",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9612564575278494,
+          "mAP50_95": 0.7655941141336707,
+          "precision": 0.903882344565913,
+          "recall": 0.9304609169929036,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9570388145855776,
+              "mAP50_95": 0.7723544390063328,
+              "precision": 0.8969836100435027,
+              "recall": 0.927338782924614,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9621589122419398,
+              "mAP50_95": 0.7272098252412086,
+              "precision": 0.9210521869468696,
+              "recall": 0.9466421343146274,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9808891242957495,
+              "mAP50_95": 0.7973787091410488,
+              "precision": 0.9241823288719436,
+              "recall": 0.9625117150890347,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7355921149675966,
+          "mAP50_95": 0.49007655076466755,
+          "precision": 0.8614123247818037,
+          "recall": 0.7477043158861341,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7253471297240615,
+              "mAP50_95": 0.47276615507026526,
+              "precision": 0.8563127311146329,
+              "recall": 0.7361489554950046,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.5996594392037979,
+              "mAP50_95": 0.3684023596974499,
+              "precision": 0.8627450980392157,
+              "recall": 0.6071757129714811,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9036298487578154,
+              "mAP50_95": 0.6533466536881055,
+              "precision": 0.8691006233303651,
+              "recall": 0.9147141518275539,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "anahtar": "m04",
+      "seed": 4,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+      "zaman": "2026-10-18T10:18:24",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9467814792240099,
+          "mAP50_95": 0.7539210948842917,
+          "precision": 0.8891181930493597,
+          "recall": 0.9056834612390168,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9319639667736318,
+              "mAP50_95": 0.7561429947571671,
+              "precision": 0.8804827476730985,
+              "recall": 0.8932788374205268,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9600725512472896,
+              "mAP50_95": 0.7218651227392747,
+              "precision": 0.9124936511827089,
+              "recall": 0.9401276979729397,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9590212820934463,
+              "mAP50_95": 0.7843414259758482,
+              "precision": 0.8900283232353277,
+              "recall": 0.9418931583880038,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7745595208881043,
+          "mAP50_95": 0.5281989253005023,
+          "precision": 0.8601153171220858,
+          "recall": 0.7876492194674013,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7730218931016214,
+              "mAP50_95": 0.513636245833281,
+              "precision": 0.8592039800995025,
+              "recall": 0.7842870118074478,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6579504570926835,
+              "mAP50_95": 0.4100425621279946,
+              "precision": 0.8547619047619047,
+              "recall": 0.6605335786568537,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.914101300477284,
+              "mAP50_95": 0.6770653609095036,
+              "precision": 0.9589669063460411,
+              "recall": 0.8542198721152232,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "anahtar": "m04",
+      "seed": 5,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+      "zaman": "2026-10-18T10:20:17",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9487123795626901,
+          "mAP50_95": 0.7572839706246142,
+          "precision": 0.8870487893525746,
+          "recall": 0.9104584382362161,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9351935423723826,
+              "mAP50_95": 0.7606644426748094,
+              "precision": 0.8734920269550959,
+              "recall": 0.8987284287011807,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.958207552934883,
+              "mAP50_95": 0.7272854555327751,
+              "precision": 0.9063370328597402,
+              "recall": 0.9448022079116836,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9593841440878769,
+              "mAP50_95": 0.7896167785873789,
+              "precision": 0.8938753095389569,
+              "recall": 0.943767572633552,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7552915282423911,
+          "mAP50_95": 0.5366148218126161,
+          "precision": 0.8190266568843237,
+          "recall": 0.7688246097337006,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7529554233460468,
+              "mAP50_95": 0.5209982681677386,
+              "precision": 0.8101204819277108,
+              "recall": 0.7633969118982743,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6060508718992634,
+              "mAP50_95": 0.40639377207396804,
+              "precision": 0.8241082410824109,
+              "recall": 0.6163753449862005,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9271960114970703,
+              "mAP50_95": 0.6993821361045662,
+              "precision": 0.9654361597064096,
+              "recall": 0.8638755509277962,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-062707_A3_llm_c4_j06_s4": {
+      "run": "20261014-062707_A3_llm_c4_j06_s4",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 4,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "dc6bc5fd01b3ef4f54a7254dabd567e3bdb8efa9eb12bea1f569adeaa93cbb54",
+      "zaman": "2026-10-18T10:22:02",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9390068632395645,
+          "mAP50_95": 0.7506159130157842,
+          "precision": 0.8697900605154824,
+          "recall": 0.9242424242424242,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9318411417763046,
+              "mAP50_95": 0.7530835540912506,
+              "precision": 0.8570255846704233,
+              "recall": 0.9096276112624887,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9711204761592885,
+              "mAP50_95": 0.7252487163258021,
+              "precision": 0.9113812378233915,
+              "recall": 0.9461172303858596,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.95528676289957,
+              "mAP50_95": 0.7792704704645851,
+              "precision": 0.8721967642382867,
+              "recall": 0.9447047797563262,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8158251716965078,
+          "mAP50_95": 0.5516493868392474,
+          "precision": 0.9430671936394598,
+          "recall": 0.7447199265381084,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8050816419589388,
+              "mAP50_95": 0.5362677421875136,
+              "precision": 0.937932025335603,
+              "recall": 0.7406902815622162,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.7208466780731804,
+              "mAP50_95": 0.44371882748214625,
+              "precision": 0.9592754283675783,
+              "recall": 0.6284277151086923,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9202930444948637,
+              "mAP50_95": 0.6912186253703189,
+              "precision": 0.9385398109206705,
+              "recall": 0.8730202957007082,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-071435_B2_tune_m04_c4_s6": {
+      "run": "20261014-071435_B2_tune_m04_c4_s6",
+      "anahtar": "m04",
+      "seed": 6,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "25db6829d1e746addda9392d337aad2d4f87a0eecdb3b89d68bdd840e4661165",
+      "zaman": "2026-10-18T10:23:44",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9569710637498395,
+          "mAP50_95": 0.766169091285764,
+          "precision": 0.8923092462041432,
+          "recall": 0.9130411403138675,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9498696789804785,
+              "mAP50_95": 0.7690938395486373,
+              "precision": 0.8842096034163219,
+              "recall": 0.8987284287011807,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9689174738749867,
+              "mAP50_95": 0.729707031795163,
+              "precision": 0.9101914305623076,
+              "recall": 0.952161913523459,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.96991994697805,
+              "mAP50_95": 0.8002811466204302,
+              "precision": 0.8972448646388225,
+              "recall": 0.950328022492971,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.766132878400944,
+          "mAP50_95": 0.5450461429362106,
+          "precision": 0.8665985177613085,
+          "recall": 0.7784664830119375,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7654571960838856,
+              "mAP50_95": 0.5342340933875251,
+              "precision": 0.8526473526473527,
+              "recall": 0.7752043596730245,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6287992505380036,
+              "mAP50_95": 0.41994127301522227,
+              "precision": 0.8782051282051282,
+              "recall": 0.6301747930082797,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9250208859977703,
+              "mAP50_95": 0.7021947330494445,
+              "precision": 0.9545361511468784,
+              "recall": 0.9053420805998126,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-080247_baseline_c4_s6": {
+      "run": "20261014-080247_baseline_c4_s6",
+      "anahtar": "B0",
+      "seed": 6,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "181f7efdb20a580faf84373af65e7bdd76392410377f78f69d330fce9ee2467e",
+      "zaman": "2026-10-18T10:25:35",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9571007839849073,
+          "mAP50_95": 0.7652928344123998,
+          "precision": 0.8737640241745463,
+          "recall": 0.9387052341597796,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9514629636905683,
+              "mAP50_95": 0.7708985959160359,
+              "precision": 0.8596865850194579,
+              "recall": 0.9314259763851045,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9692210001379545,
+              "mAP50_95": 0.7315254712287071,
+              "precision": 0.898637896828722,
+              "recall": 0.9696412143514259,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9661476222094076,
+              "mAP50_95": 0.7914747615858575,
+              "precision": 0.863783285574643,
+              "recall": 0.9559512652296157,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.766093759706626,
+          "mAP50_95": 0.5069341311684239,
+          "precision": 0.952308525389805,
+          "recall": 0.6870982552800735,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7545682506064086,
+              "mAP50_95": 0.4912009269349705,
+              "precision": 0.947260003900238,
+              "recall": 0.6784741144414169,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6346404111666524,
+              "mAP50_95": 0.3863145926059048,
+              "precision": 0.9717466402151087,
+              "recall": 0.563017479300828,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.909203492713645,
+              "mAP50_95": 0.6642630958916853,
+              "precision": 0.9432497597741614,
+              "recall": 0.8411790848529368,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-085006_A3_llm_c4_j06_s5": {
+      "run": "20261014-085006_A3_llm_c4_j06_s5",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 5,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "899b8f78a1dcbceb189d943c9003fd2fc44f3a9e28c285aafae0c7c17748cd12",
+      "zaman": "2026-10-18T10:27:45",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9503294583999417,
+          "mAP50_95": 0.7558003164292453,
+          "precision": 0.8742442711166566,
+          "recall": 0.9176667484748293,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9423289500014544,
+              "mAP50_95": 0.7589247495202961,
+              "precision": 0.8624343231805045,
+              "recall": 0.9028156221616712,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9704762386993129,
+              "mAP50_95": 0.7222561321408505,
+              "precision": 0.9044600609753267,
+              "recall": 0.9492955083264805,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9700751813583359,
+              "mAP50_95": 0.7899115073605782,
+              "precision": 0.8726120269372863,
+              "recall": 0.9447047797563262,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7579099972948782,
+          "mAP50_95": 0.5381920321119075,
+          "precision": 0.8983369098712446,
+          "recall": 0.7688246097337006,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7576689672126709,
+              "mAP50_95": 0.5249664473895266,
+              "precision": 0.8951011714589989,
+              "recall": 0.7633969118982743,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6106261619327662,
+              "mAP50_95": 0.4057960234470501,
+              "precision": 0.9140518417462483,
+              "recall": 0.6163753449862005,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9268456292829812,
+              "mAP50_95": 0.7041885062788471,
+              "precision": 0.9662694799990588,
+              "recall": 0.8859819050540699,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-093900_B2_tune_m04_c4_s7": {
+      "run": "20261014-093900_B2_tune_m04_c4_s7",
+      "anahtar": "m04",
+      "seed": 7,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d4b177b5c5b07a0fd9a4d6ba99222ff4264ebaa965babfc84779161a8237b4e4",
+      "zaman": "2026-10-18T10:29:58",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9466997518605159,
+          "mAP50_95": 0.7546311293194422,
+          "precision": 0.879255979299565,
+          "recall": 0.9150596877869606,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9408899214085092,
+              "mAP50_95": 0.759583640990168,
+              "precision": 0.868347861955269,
+              "recall": 0.9016023289411119,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9586011783224047,
+              "mAP50_95": 0.7195423193444814,
+              "precision": 0.9136030269220887,
+              "recall": 0.9291628334866605,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9653111472070492,
+              "mAP50_95": 0.7876377564577078,
+              "precision": 0.8823900223680751,
+              "recall": 0.950328022492971,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8040801083464787,
+          "mAP50_95": 0.5597917229239301,
+          "precision": 0.8449464922711059,
+          "recall": 0.8156565656565656,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8014626950106363,
+              "mAP50_95": 0.5428137747617475,
+              "precision": 0.8384217942696102,
+              "recall": 0.8106267029972752,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6874317288615512,
+              "mAP50_95": 0.44033576670059144,
+              "precision": 0.8556933483652762,
+              "recall": 0.6982520699172033,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9377981944274019,
+              "mAP50_95": 0.7139916506576154,
+              "precision": 0.9587905205995658,
+              "recall": 0.8940176146613159,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-103231_baseline_c4_s7": {
+      "run": "20261014-103231_baseline_c4_s7",
+      "anahtar": "B0",
+      "seed": 7,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "814d991fab710125a89bfcf6ec5a71570eb9fc8a1ed55170d6b1ba79805c09cb",
+      "zaman": "2026-10-18T10:32:11",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9588787173238953,
+          "mAP50_95": 0.7625458664262342,
+          "precision": 0.8931688607071603,
+          "recall": 0.9196510560146923,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9527725532047472,
+              "mAP50_95": 0.7675242181751682,
+              "precision": 0.8779510414991918,
+              "recall": 0.9179631493437124,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9700014837099604,
+              "mAP50_95": 0.7276438885419136,
+              "precision": 0.9058342545209919,
+              "recall": 0.9586016559337627,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9714343886369322,
+              "mAP50_95": 0.793521620482825,
+              "precision": 0.9038171706342222,
+              "recall": 0.9531396438612934,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7628140371845489,
+          "mAP50_95": 0.4994340631809945,
+          "precision": 0.9732465806020804,
+          "recall": 0.6764578604025706,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7614429961855202,
+              "mAP50_95": 0.48722408992115696,
+              "precision": 0.9706199252848068,
+              "recall": 0.6751364395611252,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6140389870556029,
+              "mAP50_95": 0.3762188088004913,
+              "precision": 0.7380952380952381,
+              "recall": 0.6274149034038639,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9236083226438556,
+              "mAP50_95": 0.6535533358537855,
+              "precision": 0.9687887428043185,
+              "recall": 0.8436289345133621,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-112441_A3_llm_c4_j06_s6": {
+      "run": "20261014-112441_A3_llm_c4_j06_s6",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 6,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "90bbad20f7837321e6e397329c9c7421ab0a1d13cf61730929f5e86a7d33d501",
+      "zaman": "2026-10-18T10:34:21",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9486643995860877,
+          "mAP50_95": 0.7585995387824435,
+          "precision": 0.8757883937823697,
+          "recall": 0.9157483930211203,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9399576466975377,
+              "mAP50_95": 0.759545192113624,
+              "precision": 0.8619760654738675,
+              "recall": 0.8990477762049061,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.969435512255365,
+              "mAP50_95": 0.7276960087320897,
+              "precision": 0.9029214267233157,
+              "recall": 0.9583300974489771,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9693746175384925,
+              "mAP50_95": 0.7938651851982584,
+              "precision": 0.8679248746012939,
+              "recall": 0.9493908153701968,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7443349085094346,
+          "mAP50_95": 0.5401861056526419,
+          "precision": 0.8431777147278824,
+          "recall": 0.7504591368227732,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7340360507815722,
+              "mAP50_95": 0.5269646370652652,
+              "precision": 0.8373278939316675,
+              "recall": 0.745685740236149,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.5799314457101701,
+              "mAP50_95": 0.40172900412442925,
+              "precision": 0.8693877551020408,
+              "recall": 0.5878564857405704,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9151890853597311,
+              "mAP50_95": 0.7042885456923601,
+              "precision": 0.9670927151981682,
+              "recall": 0.8538338261276406,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-121718_B2_tune_m04_c4_s8": {
+      "run": "20261014-121718_B2_tune_m04_c4_s8",
+      "anahtar": "m04",
+      "seed": 8,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "42b50a89ac26ae2c1b1eaa6b12d9574398568d2519787746907361c877fa7940",
+      "zaman": "2026-10-18T10:36:34",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9531611685610379,
+          "mAP50_95": 0.7624073316371072,
+          "precision": 0.8741651528281127,
+          "recall": 0.9186015675914666,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9436513834772624,
+              "mAP50_95": 0.7637549419850058,
+              "precision": 0.8595480125002285,
+              "recall": 0.9014532243415078,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9679274085350591,
+              "mAP50_95": 0.7284749939875517,
+              "precision": 0.8836220384736102,
+              "recall": 0.9639297700838397,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.967569267262034,
+              "mAP50_95": 0.7965861292577037,
+              "precision": 0.8829976466697236,
+              "recall": 0.9418931583880038,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.792084234208017,
+          "mAP50_95": 0.5613982442780217,
+          "precision": 0.9561626205687445,
+          "recall": 0.7260513169604078,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7894821962992928,
+              "mAP50_95": 0.546977560452254,
+              "precision": 0.9540973936350267,
+              "recall": 0.7173839857763564,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.653596124040196,
+              "mAP50_95": 0.4305817182543514,
+              "precision": 0.9745003998131115,
+              "recall": 0.5625218162840114,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9536084403105665,
+              "mAP50_95": 0.7279857955412877,
+              "precision": 0.9491086568388678,
+              "recall": 0.9088893605796027,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-130642_baseline_c4_s8": {
+      "run": "20261014-130642_baseline_c4_s8",
+      "anahtar": "B0",
+      "seed": 8,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "11116e9f9d56d0f15ce68d35b05d438824e1d4707deabca3459533435660540a",
+      "zaman": "2026-10-18T10:38:43",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9589536264045053,
+          "mAP50_95": 0.7605402359718808,
+          "precision": 0.8769187931041806,
+          "recall": 0.9295224977043158,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9529512781861121,
+              "mAP50_95": 0.7666061673010764,
+              "precision": 0.865757151268901,
+              "recall": 0.9205267938237965,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9695959588288855,
+              "mAP50_95": 0.7260654726407162,
+              "precision": 0.9011235504663996,
+              "recall": 0.9613615455381784,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9710145777366403,
+              "mAP50_95": 0.7908284691647761,
+              "precision": 0.8737278881022521,
+              "recall": 0.9532827110146699,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8266170545753516,
+          "mAP50_95": 0.5633364181051881,
+          "precision": 0.944876718400309,
+          "recall": 0.7673382256715591,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.834419144115008,
+              "mAP50_95": 0.555783423551832,
+              "precision": 0.9417177833354351,
+              "recall": 0.7704717679701901,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.704237962619311,
+              "mAP50_95": 0.4454148913368375,
+              "precision": 0.9797374974570494,
+              "recall": 0.622752097026322,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9388753421037249,
+              "mAP50_95": 0.6997505851817701,
+              "precision": 0.9388274343324873,
+              "recall": 0.9025304592314901,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-135426_A3_llm_c4_j06_s7": {
+      "run": "20261014-135426_A3_llm_c4_j06_s7",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 7,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "84f00716fbdcb82c5b80342f3806973c5c8f6787adab426f266271932cab076b",
+      "zaman": "2026-10-18T10:40:49",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9559938060690568,
+          "mAP50_95": 0.7614054565151487,
+          "precision": 0.8669164683405463,
+          "recall": 0.9271644233765446,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.949103463727558,
+              "mAP50_95": 0.7666763131997649,
+              "precision": 0.8551158453764488,
+              "recall": 0.9132606721162579,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9704004559305864,
+              "mAP50_95": 0.7299007496657064,
+              "precision": 0.8854596052282137,
+              "recall": 0.9659613615455381,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9663951726433343,
+              "mAP50_95": 0.7917186355572798,
+              "precision": 0.8666913108878478,
+              "recall": 0.9475164011246485,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8130664540008404,
+          "mAP50_95": 0.5563453823432618,
+          "precision": 0.9343933410270936,
+          "recall": 0.7764003673094583,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.810335619691601,
+              "mAP50_95": 0.538760719092051,
+              "precision": 0.9065835330927838,
+              "recall": 0.790644868301544,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6968762864178405,
+              "mAP50_95": 0.4401925024386326,
+              "precision": 0.8587443946188341,
+              "recall": 0.7046918123275069,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9459812020301523,
+              "mAP50_95": 0.7102727597929926,
+              "precision": 0.9513986575623123,
+              "recall": 0.8989716627625833,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-144221_B2_tune_m04_c4_s9": {
+      "run": "20261014-144221_B2_tune_m04_c4_s9",
+      "anahtar": "m04",
+      "seed": 9,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "bc0e8f957e5762b2beec5d81f00dae12cd6120c0751024de5a01b4b4bd023403",
+      "zaman": "2026-10-18T10:42:52",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9473829292919329,
+          "mAP50_95": 0.7569888686352895,
+          "precision": 0.8843221470191512,
+          "recall": 0.9120752984389348,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9394951640562371,
+              "mAP50_95": 0.7593759478139791,
+              "precision": 0.8718900122408895,
+              "recall": 0.8955495004541326,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9689706831169912,
+              "mAP50_95": 0.7244963811333553,
+              "precision": 0.9059818773144992,
+              "recall": 0.9402023919043239,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9593873321684885,
+              "mAP50_95": 0.7876136233366526,
+              "precision": 0.8833510962331924,
+              "recall": 0.9475164011246485,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7477366165236409,
+          "mAP50_95": 0.5051295229500344,
+          "precision": 0.9033315128345166,
+          "recall": 0.7594123048668503,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7472377305553047,
+              "mAP50_95": 0.48603227891615247,
+              "precision": 0.9011406844106464,
+              "recall": 0.7534059945504087,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.5921028682389469,
+              "mAP50_95": 0.3748066230754397,
+              "precision": 0.9194915254237288,
+              "recall": 0.5988960441582337,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9259191436416547,
+              "mAP50_95": 0.673292969829441,
+              "precision": 0.8966756513926325,
+              "recall": 0.9353327085285849,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-153521_baseline_c4_s9": {
+      "run": "20261014-153521_baseline_c4_s9",
+      "anahtar": "B0",
+      "seed": 9,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "e6a38087674f953e8e895ffb8072b3bbae11108bf155fa225bc601198d980cf5",
+      "zaman": "2026-10-18T10:44:51",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9635577863509528,
+          "mAP50_95": 0.7690988437622331,
+          "precision": 0.8858155579827695,
+          "recall": 0.9474583628624033,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9592410823667864,
+              "mAP50_95": 0.7763987935390195,
+              "precision": 0.8752182929720017,
+              "recall": 0.9396587777605035,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9731863549096347,
+              "mAP50_95": 0.7316978608695099,
+              "precision": 0.9239555432755808,
+              "recall": 0.9558417663293468,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.973620270764951,
+              "mAP50_95": 0.7975122532462897,
+              "precision": 0.8914135004100402,
+              "recall": 0.9653233364573571,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.731262210038557,
+          "mAP50_95": 0.4795299193566368,
+          "precision": 0.9713897469661312,
+          "recall": 0.6411845730027548,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7380166507695025,
+              "mAP50_95": 0.46907291557816516,
+              "precision": 0.9677655929111363,
+              "recall": 0.6408126083020563,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.5723263349186151,
+              "mAP50_95": 0.3514872251040725,
+              "precision": 0.7423887587822015,
+              "recall": 0.5832566697332107,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.893240475787272,
+              "mAP50_95": 0.6368080898440229,
+              "precision": 0.9698234374751941,
+              "recall": 0.8132467988138091,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-162408_A3_llm_c4_j06_s8": {
+      "run": "20261014-162408_A3_llm_c4_j06_s8",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 8,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "9d757a1f997f6af9ae1f798c6f2d97e5113c73d94efa652b5d5c45ab98f33f04",
+      "zaman": "2026-10-18T10:46:48",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9492723405166691,
+          "mAP50_95": 0.7595896583216464,
+          "precision": 0.8962889454359734,
+          "recall": 0.910642276803893,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9426876574660812,
+              "mAP50_95": 0.7617234013282854,
+              "precision": 0.8907612670871502,
+              "recall": 0.8998573202327365,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9603651526756136,
+              "mAP50_95": 0.7267710857713117,
+              "precision": 0.9182886855288286,
+              "recall": 0.9304865453286183,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9625640209859644,
+              "mAP50_95": 0.7919920500382518,
+              "precision": 0.8965645042262469,
+              "recall": 0.943767572633552,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8128869975935955,
+          "mAP50_95": 0.5525503947600882,
+          "precision": 0.9501613453779651,
+          "recall": 0.7090195373023656,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8203025938218538,
+              "mAP50_95": 0.5462228974210245,
+              "precision": 0.9463366941366463,
+              "recall": 0.7127561782421001,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.7151667999433723,
+              "mAP50_95": 0.4378605737974047,
+              "precision": 0.7402597402597403,
+              "recall": 0.734130634774609,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9147687673401009,
+              "mAP50_95": 0.6855351798085403,
+              "precision": 0.9426266912825958,
+              "recall": 0.8322399250234301,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-171452_B2_tune_m04_c4_s10": {
+      "run": "20261014-171452_B2_tune_m04_c4_s10",
+      "anahtar": "m04",
+      "seed": 10,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "aa21c341c5cf79083b89538194b4feda200fd22beb8d734a9131f55c93c9fac3",
+      "zaman": "2026-10-18T10:48:45",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9480345793745565,
+          "mAP50_95": 0.7578845274195485,
+          "precision": 0.871921111960102,
+          "recall": 0.9304407713498623,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9398064540974637,
+              "mAP50_95": 0.7576621835408798,
+              "precision": 0.8593427175869582,
+              "recall": 0.9155895223106848,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9695116682752741,
+              "mAP50_95": 0.7274764691856206,
+              "precision": 0.9179116696372018,
+              "recall": 0.9429622815087396,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9605751442942377,
+              "mAP50_95": 0.7893212472800848,
+              "precision": 0.868201945568534,
+              "recall": 0.9484536082474226,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.82887098179472,
+          "mAP50_95": 0.5611815213980043,
+          "precision": 0.9520913021345203,
+          "recall": 0.7573287607843695,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8263745662077037,
+              "mAP50_95": 0.5483998403097946,
+              "precision": 0.94865812004295,
+              "recall": 0.7552020543477174,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.7295329631092392,
+              "mAP50_95": 0.4506227603891769,
+              "precision": 0.9314962230716656,
+              "recall": 0.671573137074517,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9435123008530449,
+              "mAP50_95": 0.7037530420468728,
+              "precision": 0.9444832604126947,
+              "recall": 0.9088261968032569,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-180334_baseline_c4_s10": {
+      "run": "20261014-180334_baseline_c4_s10",
+      "anahtar": "B0",
+      "seed": 10,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "02e848d602e41b24186e8c36f3a1424a9f759fbaa30429295b29eae6724f7a8b",
+      "zaman": "2026-10-18T10:50:43",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9581614121268911,
+          "mAP50_95": 0.7595246599355261,
+          "precision": 0.8800779347911794,
+          "recall": 0.9198707431030664,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9510633858921624,
+              "mAP50_95": 0.7614243337304861,
+              "precision": 0.8686417345544575,
+              "recall": 0.9059945504087193,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9705701613545094,
+              "mAP50_95": 0.7287806117209124,
+              "precision": 0.8992706272219085,
+              "recall": 0.9650413983440662,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9682867504358557,
+              "mAP50_95": 0.7887526815389788,
+              "precision": 0.878345169311172,
+              "recall": 0.9353327085285849,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7934024628351086,
+          "mAP50_95": 0.5160999437532331,
+          "precision": 0.9256794225273343,
+          "recall": 0.7690541781450873,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7925301960548843,
+              "mAP50_95": 0.5000127727253242,
+              "precision": 0.9582003702296849,
+              "recall": 0.7287266647562274,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6660397307017115,
+              "mAP50_95": 0.39808876476105415,
+              "precision": 0.8122222222222222,
+              "recall": 0.672493100275989,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9250617021655999,
+              "mAP50_95": 0.6668928342178598,
+              "precision": 0.9601147908690654,
+              "recall": 0.8572955335841934,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-185120_A3_llm_c4_j06_s9": {
+      "run": "20261014-185120_A3_llm_c4_j06_s9",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 9,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "52ddfeb009189a2e35f254335163b7b783535646c2259a40e8491567f6af0152",
+      "zaman": "2026-10-18T10:52:40",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.958195680600448,
+          "mAP50_95": 0.7673883922347303,
+          "precision": 0.8739047782036784,
+          "recall": 0.928374655647383,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9520529133187623,
+              "mAP50_95": 0.7748532204877179,
+              "precision": 0.859097233370369,
+              "recall": 0.9150772025431426,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9697877860743035,
+              "mAP50_95": 0.7279141023608175,
+              "precision": 0.9138852533286198,
+              "recall": 0.9372509584101121,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9765915670059471,
+              "mAP50_95": 0.7965840894556309,
+              "precision": 0.8715528258109762,
+              "recall": 0.9550140581068416,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7742814525106125,
+          "mAP50_95": 0.5413374510084858,
+          "precision": 0.8383145516903479,
+          "recall": 0.7855831037649219,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7720496137503663,
+              "mAP50_95": 0.5273733068229556,
+              "precision": 0.8282828282828283,
+              "recall": 0.782016348773842,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.647415984948858,
+              "mAP50_95": 0.4214510866786882,
+              "precision": 0.8452380952380952,
+              "recall": 0.6531738730450782,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9159061178740138,
+              "mAP50_95": 0.6899113425185678,
+              "precision": 0.9632546927702748,
+              "recall": 0.8598902006691239,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-193752_B2_tune_m04_c4_s11": {
+      "run": "20261014-193752_B2_tune_m04_c4_s11",
+      "anahtar": "m04",
+      "seed": 11,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "6b900fead4758742008eda1cdc0c1758f67721b6e4874b23564e6c13c2b6714d",
+      "zaman": "2026-10-18T10:54:37",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9483631514152564,
+          "mAP50_95": 0.7538954368042253,
+          "precision": 0.8927705393534481,
+          "recall": 0.9097976534845221,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9334342942970583,
+              "mAP50_95": 0.7550958717016207,
+              "precision": 0.8790755215652815,
+              "recall": 0.8987284287011807,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9604229264605184,
+              "mAP50_95": 0.7239586633795577,
+              "precision": 0.9079952083347339,
+              "recall": 0.9475620975160993,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9601842678012901,
+              "mAP50_95": 0.7866854608092128,
+              "precision": 0.899637986499179,
+              "recall": 0.9428303655107779,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7652186248125793,
+          "mAP50_95": 0.5373601169000832,
+          "precision": 0.8711498973305954,
+          "recall": 0.7791551882460973,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7628608862462409,
+              "mAP50_95": 0.5229313326986743,
+              "precision": 0.8582202111613876,
+              "recall": 0.7752043596730245,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6396868555844784,
+              "mAP50_95": 0.4127382233069904,
+              "precision": 0.8981958762886598,
+              "recall": 0.641214351425943,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9159281546316687,
+              "mAP50_95": 0.6942800275997795,
+              "precision": 0.9495036326155746,
+              "recall": 0.895032802249297,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-202412_baseline_c4_s11": {
+      "run": "20261014-202412_baseline_c4_s11",
+      "anahtar": "B0",
+      "seed": 11,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "5cead98c658e09e20d17f01e3d4561cf1bd5039e1d18b39a98e0d73258c95fc9",
+      "zaman": "2026-10-18T10:56:34",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9553160940462613,
+          "mAP50_95": 0.7580650229541334,
+          "precision": 0.8757013848241098,
+          "recall": 0.9370982552800735,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9464852609846074,
+              "mAP50_95": 0.7611635748530645,
+              "precision": 0.8677532550488589,
+              "recall": 0.9237525445518179,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9694941504857468,
+              "mAP50_95": 0.7290252965739512,
+              "precision": 0.9162006217322051,
+              "recall": 0.9555291261823,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9686788996747672,
+              "mAP50_95": 0.7889311735881237,
+              "precision": 0.8675971325211447,
+              "recall": 0.9559512652296157,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7938263126348125,
+          "mAP50_95": 0.5317196492175051,
+          "precision": 0.9597995546349464,
+          "recall": 0.7344574075295928,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8031869755509853,
+              "mAP50_95": 0.5218046724421174,
+              "precision": 0.9695375871335838,
+              "recall": 0.7226917198760977,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6570867859115552,
+              "mAP50_95": 0.41028395804608275,
+              "precision": 0.8335260115606936,
+              "recall": 0.6632934682612696,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9138232751698356,
+              "mAP50_95": 0.6719806043231482,
+              "precision": 0.9553593453501706,
+              "recall": 0.8547328959700093,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261014-211024_A3_llm_c4_j06_s10": {
+      "run": "20261014-211024_A3_llm_c4_j06_s10",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 10,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "72252d443464b45241ba770f67e47c71c8c3dec724cd851ffdacf30fb663a493",
+      "zaman": "2026-10-18T10:58:31",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9486170072154227,
+          "mAP50_95": 0.7564520230670744,
+          "precision": 0.8679960612747841,
+          "recall": 0.9279155188246098,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9422744547920673,
+              "mAP50_95": 0.7602856301041897,
+              "precision": 0.8565835699345631,
+              "recall": 0.915985467756585,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9699862409697623,
+              "mAP50_95": 0.7244916775722959,
+              "precision": 0.9128322999051558,
+              "recall": 0.9346826126954921,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9657501394664094,
+              "mAP50_95": 0.7883000347209692,
+              "precision": 0.8599056429134336,
+              "recall": 0.9491825471206915,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8057274355452653,
+          "mAP50_95": 0.5673303092417097,
+          "precision": 0.9460937229061687,
+          "recall": 0.7292652747198202,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8047502820379426,
+              "mAP50_95": 0.5598809476535369,
+              "precision": 0.9442728012447892,
+              "recall": 0.7233372546724045,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6782952817561623,
+              "mAP50_95": 0.44393005893078447,
+              "precision": 0.9624054474108472,
+              "recall": 0.5887672257123728,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9305715505178545,
+              "mAP50_95": 0.7070396598477051,
+              "precision": 0.9467295832434516,
+              "recall": 0.8827776646791539,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-030509_B2_tune_m04_c4_s12": {
+      "run": "20261018-030509_B2_tune_m04_c4_s12",
+      "anahtar": "m04",
+      "seed": 12,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "d7def37d56dfdb9845574627a6abffd279ec4f88d27aab44077b390d1453f213",
+      "zaman": "2026-10-18T11:00:28",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9557166112044891,
+          "mAP50_95": 0.7622561402358798,
+          "precision": 0.8929464125162468,
+          "recall": 0.9153015504025606,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9423414815782093,
+              "mAP50_95": 0.7645317259327553,
+              "precision": 0.8837119895577494,
+              "recall": 0.9041901801892719,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9608701338907897,
+              "mAP50_95": 0.725913038671021,
+              "precision": 0.9077661054520926,
+              "recall": 0.9457221711131555,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9702808958740681,
+              "mAP50_95": 0.7961791260502948,
+              "precision": 0.8985701122515422,
+              "recall": 0.9540768509840675,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.8113209969466002,
+          "mAP50_95": 0.5509451832781433,
+          "precision": 0.8570750237416904,
+          "recall": 0.8287419651056015,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8181771659449042,
+              "mAP50_95": 0.5428711378723554,
+              "precision": 0.8474733426054706,
+              "recall": 0.8301544050862852,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.7181105042627982,
+              "mAP50_95": 0.4429772508376277,
+              "precision": 0.8958810068649885,
+              "recall": 0.7203311867525299,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9212047736128908,
+              "mAP50_95": 0.6810332259390949,
+              "precision": 0.9415365175651337,
+              "recall": 0.8754192522806498,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-034916_baseline_c4_s12": {
+      "run": "20261018-034916_baseline_c4_s12",
+      "anahtar": "B0",
+      "seed": 12,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2",
+      "zaman": "2026-10-18T11:02:25",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9503170438903491,
+          "mAP50_95": 0.7575016526571116,
+          "precision": 0.8913635637419546,
+          "recall": 0.9166666666666666,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9421284445378811,
+              "mAP50_95": 0.7592631212169867,
+              "precision": 0.8811019889820394,
+              "recall": 0.9086529763187348,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.963663154316574,
+              "mAP50_95": 0.7266877912754925,
+              "precision": 0.9106645737830783,
+              "recall": 0.9565450354454088,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9680369613796453,
+              "mAP50_95": 0.7894802520805536,
+              "precision": 0.8862058468160622,
+              "recall": 0.936269915651359,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7456034939032388,
+          "mAP50_95": 0.5010433566554829,
+          "precision": 0.7728758169934641,
+          "recall": 0.76010101010101,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.734299229679934,
+              "mAP50_95": 0.4853801200656435,
+              "precision": 0.7587301587301587,
+              "recall": 0.759763851044505,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6202295385386285,
+              "mAP50_95": 0.39080061731410465,
+              "precision": 0.7658862876254181,
+              "recall": 0.6320147194112236,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.8802181308775152,
+              "mAP50_95": 0.6436801479307215,
+              "precision": 0.9657486209634102,
+              "recall": 0.7927621983272068,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-043224_A3_llm_c4_j06_s11": {
+      "run": "20261018-043224_A3_llm_c4_j06_s11",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 11,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "852bd91d62f40a875dd5fa16e695c3b6f4b484ff690a3b938a7d38deaf070fdc",
+      "zaman": "2026-10-18T11:04:23",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9576832390412803,
+          "mAP50_95": 0.7652594929257415,
+          "precision": 0.8753866416404497,
+          "recall": 0.9258494031221304,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9507210289098902,
+              "mAP50_95": 0.7684081901159412,
+              "precision": 0.8614431869361264,
+              "recall": 0.9091734786557675,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9688807149797226,
+              "mAP50_95": 0.7299362055780998,
+              "precision": 0.9153694306699658,
+              "recall": 0.9411223551057958,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9712449122789377,
+              "mAP50_95": 0.7982035963238486,
+              "precision": 0.8878770210647939,
+              "recall": 0.9522024367385192,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7834145466585457,
+          "mAP50_95": 0.5120278733219319,
+          "precision": 0.938324947474128,
+          "recall": 0.743801652892562,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7733524444168132,
+              "mAP50_95": 0.4935996597640243,
+              "precision": 0.8311004784688996,
+              "recall": 0.7888283378746594,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.656171769563332,
+              "mAP50_95": 0.39524041992874437,
+              "precision": 0.8271889400921659,
+              "recall": 0.6605335786568537,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9340344144716941,
+              "mAP50_95": 0.6706942868566708,
+              "precision": 0.9537846944564266,
+              "recall": 0.8897295933378407,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-051610_B2_tune_m04_c4_s13": {
+      "run": "20261018-051610_B2_tune_m04_c4_s13",
+      "anahtar": "m04",
+      "seed": 13,
+      "roller": [
+        "B2"
+      ],
+      "best_pt_sha256": "23aa7dc5dd980c563a36a6e8909b37da3858bfc99573da45574478885f50c6d7",
+      "zaman": "2026-10-18T11:06:22",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9574485165434387,
+          "mAP50_95": 0.7653726090597691,
+          "precision": 0.8858743947804733,
+          "recall": 0.9194214876033058,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9498942273137786,
+              "mAP50_95": 0.7666448830125552,
+              "precision": 0.8739225172379141,
+              "recall": 0.9046321525885559,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9696852562415316,
+              "mAP50_95": 0.7312423749639985,
+              "precision": 0.8971009446976987,
+              "recall": 0.9544373669386447,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9708801968352909,
+              "mAP50_95": 0.7998425979131613,
+              "precision": 0.8923325995122555,
+              "recall": 0.9512652296157451,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.81791546762307,
+          "mAP50_95": 0.5550626152256395,
+          "precision": 0.9429500526610058,
+          "recall": 0.7603305785123967,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.8156129742589299,
+              "mAP50_95": 0.541326490759689,
+              "precision": 0.9373178496304891,
+              "recall": 0.7534059945504087,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.702715256032896,
+              "mAP50_95": 0.44317589757882636,
+              "precision": 0.9644031302695744,
+              "recall": 0.6230995844274728,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9492382741963518,
+              "mAP50_95": 0.6975597214777188,
+              "precision": 0.9395125438834616,
+              "recall": 0.9170932539884304,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-060047_baseline_c4_s13": {
+      "run": "20261018-060047_baseline_c4_s13",
+      "anahtar": "B0",
+      "seed": 13,
+      "roller": [
+        "B0"
+      ],
+      "best_pt_sha256": "fa911b74dc023e4a232966bd7d6989a0458fd6f9fd17e386925b79477282ed3d",
+      "zaman": "2026-10-18T11:08:22",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9585359865921775,
+          "mAP50_95": 0.7612698146789714,
+          "precision": 0.8927346287247775,
+          "recall": 0.9209202315262921,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9533386619348394,
+              "mAP50_95": 0.7688105264760459,
+              "precision": 0.8842745178156676,
+              "recall": 0.9091637050310983,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9636652648009538,
+              "mAP50_95": 0.7286696222512623,
+              "precision": 0.9121306914130058,
+              "recall": 0.9576816927322908,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9660945862934938,
+              "mAP50_95": 0.7861623870035742,
+              "precision": 0.8923693423036803,
+              "recall": 0.9465791940018744,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7573944518352502,
+          "mAP50_95": 0.5136308883695964,
+          "precision": 0.9558243745525796,
+          "recall": 0.6701101928374655,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7641660876911425,
+              "mAP50_95": 0.501099154863381,
+              "precision": 0.9484850525850391,
+              "recall": 0.6698455949137148,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6215124136607887,
+              "mAP50_95": 0.393521629609881,
+              "precision": 0.973618861764968,
+              "recall": 0.5432330582652569,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.8964679832292436,
+              "mAP50_95": 0.6620859646699524,
+              "precision": 0.9563631936778596,
+              "recall": 0.8003748828491096,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-064455_A3_llm_c4_j06_s12": {
+      "run": "20261018-064455_A3_llm_c4_j06_s12",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 12,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "31ae15bf5b89db812f435b15e01f6834cd9d368a3b2c111abfd790343c425ea6",
+      "zaman": "2026-10-18T11:10:30",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9582907309441914,
+          "mAP50_95": 0.7626381202898275,
+          "precision": 0.8880496376358968,
+          "recall": 0.9292929292929293,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9514596976671841,
+              "mAP50_95": 0.7657575072391707,
+              "precision": 0.8784116562166085,
+              "recall": 0.921924081211093,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9602366461802918,
+              "mAP50_95": 0.7247684945072003,
+              "precision": 0.8963741739559966,
+              "recall": 0.9632014719411224,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9782387445258525,
+              "mAP50_95": 0.7982050865076935,
+              "precision": 0.899533794766569,
+              "recall": 0.9625117150890347,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7644143034544371,
+          "mAP50_95": 0.5370657132127047,
+          "precision": 0.8499123026810324,
+          "recall": 0.7786960514233241,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7634678885229422,
+              "mAP50_95": 0.5246045907994121,
+              "precision": 0.8361774744027304,
+              "recall": 0.7788374205267938,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6186062398978597,
+              "mAP50_95": 0.4055751800526116,
+              "precision": 0.8589420654911839,
+              "recall": 0.6274149034038639,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9231313668070609,
+              "mAP50_95": 0.6953246606223028,
+              "precision": 0.969708200872381,
+              "recall": 0.8700609769254476,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    },
+    "20261018-073139_A3_llm_c4_j06_s13": {
+      "run": "20261018-073139_A3_llm_c4_j06_s13",
+      "anahtar": "A3_llm_c4_j06",
+      "seed": 13,
+      "roller": [
+        "A3"
+      ],
+      "best_pt_sha256": "ee1848993f6f576ff0e98863a1312ba0e4f99e7459a0a20a545d459e728f3cd0",
+      "zaman": "2026-10-18T11:12:38",
+      "imgsz_1920": {
+        "crpd_test": {
+          "mAP50": 0.9467654905302356,
+          "mAP50_95": 0.7533538222926076,
+          "precision": 0.882496378946266,
+          "recall": 0.9044995408631772,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.9321736769361043,
+              "mAP50_95": 0.7541279018184694,
+              "precision": 0.871045418686996,
+              "recall": 0.8895794068364459,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.9580714793475621,
+              "mAP50_95": 0.7215306240750986,
+              "precision": 0.9065621809498617,
+              "recall": 0.9310027598896045,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.9665258545645941,
+              "mAP50_95": 0.789444783578643,
+              "precision": 0.8988380392758082,
+              "recall": 0.9400187441424555,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 16,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      },
+      "imgsz_640": {
+        "crpd_test": {
+          "mAP50": 0.7904906578439452,
+          "mAP50_95": 0.5389970043188864,
+          "precision": 0.9606736677475018,
+          "recall": 0.7066024166192516,
+          "n_liste": 2502,
+          "n_degerlendirilen": 2502,
+          "alt_kumeler": {
+            "crpd_double": {
+              "mAP50": 0.7893695369169151,
+              "mAP50_95": 0.5301729455172088,
+              "precision": 0.9617002647051411,
+              "recall": 0.7069982919210893,
+              "n_goruntu": 1101
+            },
+            "crpd_multi": {
+              "mAP50": 0.6745869783489289,
+              "mAP50_95": 0.42693014301941873,
+              "precision": 0.807982740021575,
+              "recall": 0.6890524379024839,
+              "n_goruntu": 334
+            },
+            "crpd_single": {
+              "mAP50": 0.912460407036829,
+              "mAP50_95": 0.6712145792946234,
+              "precision": 0.9498803661019752,
+              "recall": 0.8566073102155577,
+              "n_goruntu": 1067
+            }
+          },
+          "batch": 32,
+          "batch_denemeleri": [],
+          "rect": true,
+          "quantize": 16
+        }
+      }
+    }
+  }
+}

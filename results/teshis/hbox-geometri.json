@@ -1,0 +1,44 @@
+{
+  "train": {
+    "n": 100000,
+    "genislik_farki_px_medyan": -6.0,
+    "yukseklik_farki_px_medyan": -9.0,
+    "alan_orani_medyan": 0.8918269230769231,
+    "bbox_kucuk_oran": 0.82839,
+    "dort_kose_bbox_icinde_oran": 0.02642,
+    "kenar_ort_mutlak_px": [
+      7.41235,
+      7.00124,
+      7.6305,
+      6.00205
+    ],
+    "kenar_ort_px": [
+      1.19725,
+      5.92314,
+      -4.77928,
+      -3.89809
+    ],
+    "zarf_yukseklik_medyan_px": 100.0
+  },
+  "val": {
+    "n": 99996,
+    "genislik_farki_px_medyan": -6.0,
+    "yukseklik_farki_px_medyan": -9.0,
+    "alan_orani_medyan": 0.8912407511460938,
+    "bbox_kucuk_oran": 0.8263730549221969,
+    "dort_kose_bbox_icinde_oran": 0.026961078443137724,
+    "kenar_ort_mutlak_px": [
+      7.402536101444058,
+      6.99434977399096,
+      7.613354534181367,
+      6.050822032881316
+    ],
+    "kenar_ort_px": [
+      1.2101284051362053,
+      5.912446497859914,
+      -4.772360894435778,
+      -3.9136965478619143
+    ],
+    "zarf_yukseklik_medyan_px": 100.0
+  }
+}

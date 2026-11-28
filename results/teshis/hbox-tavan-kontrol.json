@@ -1,0 +1,53 @@
+{
+  "n_val": 2000,
+  "n_train_fit": 10000,
+  "T1_ideal_siralama_tavani_zarf": 0.7083000000000002,
+  "T3_ideal_siralama_tavani_duzeltilmis_zarf": 0.75835,
+  "iou_zarf_bbox": {
+    "ort": 0.8294214895958237,
+    "medyan": 0.8370751031875895
+  },
+  "iou_duzeltilmis_zarf_bbox": {
+    "ort": 0.854320635886231,
+    "medyan": 0.8605393422955139
+  },
+  "T5_sapma_px_bbox_eksi_zarf": {
+    "x1": {
+      "ort": 1.313,
+      "ss": 9.272595699155657,
+      "ort_mutlak": 7.351
+    },
+    "y1": {
+      "ort": 6.0605,
+      "ss": 6.311643189376281,
+      "ort_mutlak": 7.1065
+    },
+    "x2": {
+      "ort": -4.9625,
+      "ss": 8.222535725066813,
+      "ort_mutlak": 7.6715
+    },
+    "y2": {
+      "ort": -3.9235,
+      "ss": 6.934021037608697,
+      "ort_mutlak": 5.9815
+    }
+  },
+  "kosumlar": {
+    "20261007-170711_baseline_proxy_s1": {
+      "model_vs_bbox_mAP50_95": 0.632468209370464,
+      "T2_zarf_kahini_vs_bbox_mAP50_95": 0.6387660822102027,
+      "T4_model_duzeltilmis_vs_bbox_mAP50_95": 0.6980993841416991
+    },
+    "20261007-175049_baseline_proxy_s2": {
+      "model_vs_bbox_mAP50_95": 0.636609944165627,
+      "T2_zarf_kahini_vs_bbox_mAP50_95": 0.6411314866623758,
+      "T4_model_duzeltilmis_vs_bbox_mAP50_95": 0.7018726106865975
+    },
+    "20261007-183444_baseline_proxy_s3": {
+      "model_vs_bbox_mAP50_95": 0.6383941396904851,
+      "T2_zarf_kahini_vs_bbox_mAP50_95": 0.6430653231036207,
+      "T4_model_duzeltilmis_vs_bbox_mAP50_95": 0.7046257400148792
+    }
+  }
+}

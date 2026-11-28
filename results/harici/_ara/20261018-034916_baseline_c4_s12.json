@@ -1,0 +1,84 @@
+{
+  "run": "20261018-034916_baseline_c4_s12",
+  "anahtar": "B0",
+  "seed": 12,
+  "roller": [
+    "B0"
+  ],
+  "best_pt_sha256": "3cf1c8d53ef15abdfa98ab0ca982912f24bde2962962589fe0ea14d2933cbea2",
+  "zaman": "2026-10-18T11:02:25",
+  "imgsz_1920": {
+    "crpd_test": {
+      "mAP50": 0.9503170438903491,
+      "mAP50_95": 0.7575016526571116,
+      "precision": 0.8913635637419546,
+      "recall": 0.9166666666666666,
+      "n_liste": 2502,
+      "n_degerlendirilen": 2502,
+      "alt_kumeler": {
+        "crpd_double": {
+          "mAP50": 0.9421284445378811,
+          "mAP50_95": 0.7592631212169867,
+          "precision": 0.8811019889820394,
+          "recall": 0.9086529763187348,
+          "n_goruntu": 1101
+        },
+        "crpd_multi": {
+          "mAP50": 0.963663154316574,
+          "mAP50_95": 0.7266877912754925,
+          "precision": 0.9106645737830783,
+          "recall": 0.9565450354454088,
+          "n_goruntu": 334
+        },
+        "crpd_single": {
+          "mAP50": 0.9680369613796453,
+          "mAP50_95": 0.7894802520805536,
+          "precision": 0.8862058468160622,
+          "recall": 0.936269915651359,
+          "n_goruntu": 1067
+        }
+      },
+      "batch": 16,
+      "batch_denemeleri": [],
+      "rect": true,
+      "quantize": 16
+    }
+  },
+  "imgsz_640": {
+    "crpd_test": {
+      "mAP50": 0.7456034939032388,
+      "mAP50_95": 0.5010433566554829,
+      "precision": 0.7728758169934641,
+      "recall": 0.76010101010101,
+      "n_liste": 2502,
+      "n_degerlendirilen": 2502,
+      "alt_kumeler": {
+        "crpd_double": {
+          "mAP50": 0.734299229679934,
+          "mAP50_95": 0.4853801200656435,
+          "precision": 0.7587301587301587,
+          "recall": 0.759763851044505,
+          "n_goruntu": 1101
+        },
+        "crpd_multi": {
+          "mAP50": 0.6202295385386285,
+          "mAP50_95": 0.39080061731410465,
+          "precision": 0.7658862876254181,
+          "recall": 0.6320147194112236,
+          "n_goruntu": 334
+        },
+        "crpd_single": {
+          "mAP50": 0.8802181308775152,
+          "mAP50_95": 0.6436801479307215,
+          "precision": 0.9657486209634102,
+          "recall": 0.7927621983272068,
+          "n_goruntu": 1067
+        }
+      },
+      "batch": 32,
+      "batch_denemeleri": [],
+      "rect": true,
+      "quantize": 16
+    }
+  }
+}

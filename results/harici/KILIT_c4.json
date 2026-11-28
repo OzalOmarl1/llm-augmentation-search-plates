@@ -1,0 +1,69 @@
+{
+  "tur": "Ç4 HARİCİ açılışı (Ek F §11.3)",
+  "ek_f_sha256": "262780a7ec4bdd40d8aef0cc4b6238f49332dac2f05868cb826a2ae4a97b8b8c",
+  "izin_zaman": "2026-10-18T10:11:53",
+  "kod_sha256": "6781f23713415658aa3ef9d8f4e0a7328bcdd1fd0b1625450c8cb1fab6f3a114",
+  "dondurma": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/sonuclar/c4-dondurma.json",
+  "dondurma_sha256": "8c6d50827e7399f2efc9d9ef793e24371576e88dcad942659f37b86b625e58e6",
+  "plan_sha256": "155a446dc38b03f939b72aa2acf99dcb85a0526209c700003127491bd522fdc1",
+  "kume_sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+  "kume": {
+    "ad": "crpd_test",
+    "yaml": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/yaml/KILITLI_crpd_test.yaml",
+    "liste": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\data\\yolo\\lists\\crpd_test.txt",
+    "n": 2502,
+    "sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+    "beklenen": {
+      "goruntu": 2502,
+      "plaka": 4356,
+      "liste": "data/yolo/lists/crpd_test.txt",
+      "liste_sha256": "b10ef36f38622dae26935da635be7c588ea3bae93fe3085241f51a3a5fc4dc82",
+      "yaml": "data/yolo/yaml/KILITLI_crpd_test.yaml",
+      "yaml_sha256": "31eb9051d0805fcd4c31a46707148c70438fa5ef74f5696c541ce0890673c526"
+    },
+    "tanim": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/splits/harici_crpd.json",
+    "tanim_sha256": "828250cbab69888a37b3af52c1fb911801301cf19529583eb4e0e34f6d3fb6ba"
+  },
+  "ayar_sha256": "a13a6953a2dc453ac3a5996290139dc590aaf7cd4d8ec2e2f3230e4b19487aea",
+  "modeller": [
+    "20261009-020216_baseline_proxy_s4",
+    "20261009-024454_baseline_proxy_s5",
+    "20261010-070018_B2_tune_m04_s4",
+    "20261010-074001_B2_tune_m04_s5",
+    "20261014-062707_A3_llm_c4_j06_s4",
+    "20261014-071435_B2_tune_m04_c4_s6",
+    "20261014-080247_baseline_c4_s6",
+    "20261014-085006_A3_llm_c4_j06_s5",
+    "20261014-093900_B2_tune_m04_c4_s7",
+    "20261014-103231_baseline_c4_s7",
+    "20261014-112441_A3_llm_c4_j06_s6",
+    "20261014-121718_B2_tune_m04_c4_s8",
+    "20261014-130642_baseline_c4_s8",
+    "20261014-135426_A3_llm_c4_j06_s7",
+    "20261014-144221_B2_tune_m04_c4_s9",
+    "20261014-153521_baseline_c4_s9",
+    "20261014-162408_A3_llm_c4_j06_s8",
+    "20261014-171452_B2_tune_m04_c4_s10",
+    "20261014-180334_baseline_c4_s10",
+    "20261014-185120_A3_llm_c4_j06_s9",
+    "20261014-193752_B2_tune_m04_c4_s11",
+    "20261014-202412_baseline_c4_s11",
+    "20261014-211024_A3_llm_c4_j06_s10",
+    "20261018-030509_B2_tune_m04_c4_s12",
+    "20261018-034916_baseline_c4_s12",
+    "20261018-043224_A3_llm_c4_j06_s11",
+    "20261018-051610_B2_tune_m04_c4_s13",
+    "20261018-060047_baseline_c4_s13",
+    "20261018-064455_A3_llm_c4_j06_s12",
+    "20261018-073139_A3_llm_c4_j06_s13"
+  ],
+  "durum": "BITTI",
+  "denemeler": [
+    {
+      "zaman": "2026-10-18T10:12:36",
+      "pid": 15236
+    }
+  ],
+  "bitis": "2026-10-18T11:14:43",
+  "muhur_sha256": "ac49fc2569d1b77db26d6ae43e3dc6a420985a2a029aa82be8fbfe29d2a76b07"
+}
