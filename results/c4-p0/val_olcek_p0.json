@@ -1,0 +1,318 @@
+{
+  "zaman": "2026-10-12T17:17:50",
+  "plan": [
+    {
+      "run": "20261007-170711_baseline_proxy_s1",
+      "politika": "B0",
+      "seed": 1,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261007-170711_baseline_proxy_s1\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261007-175049_baseline_proxy_s2",
+      "politika": "B0",
+      "seed": 2,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261007-175049_baseline_proxy_s2\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261007-183444_baseline_proxy_s3",
+      "politika": "B0",
+      "seed": 3,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261007-183444_baseline_proxy_s3\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "politika": "B0",
+      "seed": 4,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-020216_baseline_proxy_s4\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "politika": "B0",
+      "seed": 5,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-024454_baseline_proxy_s5\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261009-195425_B2_tune_m04_s1",
+      "politika": "m04",
+      "seed": 1,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-195425_B2_tune_m04_s1\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261009-220925_B2_tune_m04_s2",
+      "politika": "m04",
+      "seed": 2,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261009-220925_B2_tune_m04_s2\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261010-061922_B2_tune_m04_s3",
+      "politika": "m04",
+      "seed": 3,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261010-061922_B2_tune_m04_s3\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "politika": "m04",
+      "seed": 4,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261010-070018_B2_tune_m04_s4\\ul\\train\\weights\\best.pt",
+      "done": true
+    },
+    {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "politika": "m04",
+      "seed": 5,
+      "best_pt": "C:\\Users\\SİLİCON VALLEY BOY\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261010-074001_B2_tune_m04_s5\\ul\\train\\weights\\best.pt",
+      "done": true
+    }
+  ],
+  "eksik": [],
+  "liste": "C:/Users/SİLİCON VALLEY BOY/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/yolo/lists/val_olcek_s0.txt",
+  "liste_sha256": "1bba7bcb0e141e27de6fc9b54a4c2d6bd96d315280b944c40133b1774c2af397",
+  "beklenen_liste_sha256": "1bba7bcb0e141e27de6fc9b54a4c2d6bd96d315280b944c40133b1774c2af397",
+  "on_ucus": {
+    "zaman": "2026-10-12T17:18:25",
+    "run": "20261007-170711_baseline_proxy_s1",
+    "dilim": "val_blur_s0",
+    "yeniden": 0.9582589057209854,
+    "metrics_json": 0.9582589057209854,
+    "protokol_5_ondalik": 0.95826,
+    "fark": 0.0,
+    "tolerans": 1e-06,
+    "gecti": true,
+    "sure_sn": 35.5,
+    "not": "§5 '0.95826'ya |fark| ≤ 1e-6' metrics.json'daki tam değerle (0.9582589…) uygulanır; yuvarlanmış değere uzaklık zaten 1.1e-6'dır (yuvarlama), bu yüzden kaynak değer esas alınır."
+  },
+  "modeller": {
+    "20261007-170711_baseline_proxy_s1": {
+      "run": "20261007-170711_baseline_proxy_s1",
+      "politika": "B0",
+      "seed": 1,
+      "best_pt_sha256": "be38a3272ba93680b63926e6836f4784faf7b732beec090e5a18a577dd50a36f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:18:51",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9730916851604337,
+      "val_olcek_precision": 0.9999660654115948,
+      "val_olcek_recall": 0.9995
+    },
+    "20261007-175049_baseline_proxy_s2": {
+      "run": "20261007-175049_baseline_proxy_s2",
+      "politika": "B0",
+      "seed": 2,
+      "best_pt_sha256": "ec69c3f2e833a16be372d86e4a6d1303971c6759739d392ecbfcd79f4d7a42c5",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:19:20",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9765057455044488,
+      "val_olcek_precision": 0.9999498205395256,
+      "val_olcek_recall": 1.0
+    },
+    "20261007-183444_baseline_proxy_s3": {
+      "run": "20261007-183444_baseline_proxy_s3",
+      "politika": "B0",
+      "seed": 3,
+      "best_pt_sha256": "450537c624869b138b134b552f895adf5c8f8dd63631d1a81fb9e7a4efe8294f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:19:53",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9758418615794646,
+      "val_olcek_precision": 0.9999827691947191,
+      "val_olcek_recall": 1.0
+    },
+    "20261009-020216_baseline_proxy_s4": {
+      "run": "20261009-020216_baseline_proxy_s4",
+      "politika": "B0",
+      "seed": 4,
+      "best_pt_sha256": "17a9cbb03de29d07f780c80c1fc5ede486e1cc55cad54caee4831ed1991d9790",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:20:25",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9759010514850278,
+      "val_olcek_precision": 0.9999766072875806,
+      "val_olcek_recall": 1.0
+    },
+    "20261009-024454_baseline_proxy_s5": {
+      "run": "20261009-024454_baseline_proxy_s5",
+      "politika": "B0",
+      "seed": 5,
+      "best_pt_sha256": "dbdf747338ed51ce3a4cef462edae0669ce86722cd77c48571e3a679e2c98d48",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:20:58",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.97521750114343,
+      "val_olcek_precision": 0.9994347031836871,
+      "val_olcek_recall": 1.0
+    },
+    "20261009-195425_B2_tune_m04_s1": {
+      "run": "20261009-195425_B2_tune_m04_s1",
+      "politika": "m04",
+      "seed": 1,
+      "best_pt_sha256": "d62a8b46d3ff07ed330cde0a200ce81e688eb9c2ebbee7437cfd17ab21b7fd5f",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:21:31",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.976734221931622,
+      "val_olcek_precision": 0.9999904482856999,
+      "val_olcek_recall": 1.0
+    },
+    "20261009-220925_B2_tune_m04_s2": {
+      "run": "20261009-220925_B2_tune_m04_s2",
+      "politika": "m04",
+      "seed": 2,
+      "best_pt_sha256": "6c510a98c09b56f0665505b889c157972733ac9ae2542e58ad86cd1385379a56",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:22:04",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9758702100719585,
+      "val_olcek_precision": 0.9999692626319832,
+      "val_olcek_recall": 1.0
+    },
+    "20261010-061922_B2_tune_m04_s3": {
+      "run": "20261010-061922_B2_tune_m04_s3",
+      "politika": "m04",
+      "seed": 3,
+      "best_pt_sha256": "5d8e54ca3a575543ab430fc9a68fe8e0c81fa57640300fd83913f8cd6b63bdd9",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:22:38",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9780219812672197,
+      "val_olcek_precision": 0.9999735767976775,
+      "val_olcek_recall": 1.0
+    },
+    "20261010-070018_B2_tune_m04_s4": {
+      "run": "20261010-070018_B2_tune_m04_s4",
+      "politika": "m04",
+      "seed": 4,
+      "best_pt_sha256": "d6ceb7bebfcb9f6c1a5b41f3213c7a45c1fbad1faf052d4f5692b750f5d3d6b3",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:23:13",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9773353221206292,
+      "val_olcek_precision": 1.0,
+      "val_olcek_recall": 0.999966461398107
+    },
+    "20261010-074001_B2_tune_m04_s5": {
+      "run": "20261010-074001_B2_tune_m04_s5",
+      "politika": "m04",
+      "seed": 5,
+      "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+      "ayarlar": {
+        "imgsz": 640,
+        "batch": 32,
+        "workers": 4,
+        "rect": true,
+        "quantize": 16,
+        "device": "0",
+        "save_json": true,
+        "plots": false,
+        "verbose": false
+      },
+      "zaman": "2026-10-12T17:23:45",
+      "val_olcek_mAP50": 0.995,
+      "val_olcek_mAP50_95": 0.9755991628717462,
+      "val_olcek_precision": 0.9999706277641136,
+      "val_olcek_recall": 1.0
+    }
+  },
+  "ara_kayittan": [],
+  "kod_sha256": "3916119be3bbca2b2a72bd74a7862b1f7a644d06e3c88d86ade9623f9cf52d6c",
+  "sure_sn": 355.3,
+  "ayar_kaynagi": "onay_degerlendir.ultralytics_degerlendir = rakip_kos dilim çağrısı (rect, FP16, batch 32, workers 4, imgsz 640)"
+}

@@ -1,0 +1,22 @@
+{
+  "run": "20261007-170711_baseline_proxy_s1",
+  "politika": "B0",
+  "seed": 1,
+  "best_pt_sha256": "be38a3272ba93680b63926e6836f4784faf7b732beec090e5a18a577dd50a36f",
+  "ayarlar": {
+    "imgsz": 640,
+    "batch": 32,
+    "workers": 4,
+    "rect": true,
+    "quantize": 16,
+    "device": "0",
+    "save_json": true,
+    "plots": false,
+    "verbose": false
+  },
+  "zaman": "2026-10-12T17:18:51",
+  "val_olcek_mAP50": 0.995,
+  "val_olcek_mAP50_95": 0.9730916851604337,
+  "val_olcek_precision": 0.9999660654115948,
+  "val_olcek_recall": 0.9995
+}

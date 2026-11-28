@@ -1,0 +1,13 @@
+{
+  "zaman": "2026-10-08T16:37:42",
+  "run": "20261007-170711_baseline_proxy_s1",
+  "dilim": "val_blur_s0",
+  "yeniden": 0.9582589057209854,
+  "metrics_json": 0.9582589057209854,
+  "protokol_5_ondalik": 0.95826,
+  "fark": 0.0,
+  "tolerans": 1e-06,
+  "gecti": true,
+  "sure_sn": 32.9,
+  "not": "§5 '0.95826'ya |fark| ≤ 1e-6' metrics.json'daki tam değerle (0.9582589…) uygulanır; yuvarlanmış değere uzaklık zaten 1.1e-6'dır (yuvarlama), bu yüzden kaynak değer esas alınır."
+}

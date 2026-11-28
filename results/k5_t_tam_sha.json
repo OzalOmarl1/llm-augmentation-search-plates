@@ -1,0 +1,26 @@
+{
+  "zaman": "2026-10-11T05:20:18",
+  "not": "Ek D §1: T-tam modellerinin dondurma kaydı yok; referans, ilk planlamada run dizinindeki best.pt'den BİR KEZ alınır ve sonraki her değerlendirmede aranır.",
+  "modeller": {
+    "20261007-191756_baseline_s1": {
+      "best_pt_sha256": "4877ad06a43ff1691cc76f82e694920ce06fadb8b118914c95982c5a89d302a5",
+      "best_pt_mtime": 1791412063.109252,
+      "done_mtime": 1791412165.8622224
+    },
+    "20261008-012926_baseline_s2": {
+      "best_pt_sha256": "d9d3e2b76615dd1f8086c6b7143360a124dec67cd85ed8ada6c1584cb8bd4280",
+      "best_pt_mtime": 1791433441.3984354,
+      "done_mtime": 1791433544.1369555
+    },
+    "20261008-072544_baseline_s3": {
+      "best_pt_sha256": "25ed55771cf2b37016d5ffa78e75bc98200c1e1b905ac1b763033c381cbcce5d",
+      "best_pt_mtime": 1791454255.3910491,
+      "done_mtime": 1791454358.6694984
+    },
+    "20261010-084543_B2_tune_m04_s1": {
+      "best_pt_sha256": "d6c37edda25c5abe127eb1c71987581c1e49417de69ede7dfb8da956cc74820c",
+      "best_pt_mtime": 1791632218.4776785,
+      "done_mtime": 1791632309.9883356
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "mod": "B",
+  "sigma_delta": 0.003148550508563267,
+  "sigma_delta2": 9.913370304974006e-06,
+  "df": 3,
+  "m": 3,
+  "kume": "koruma-geçen",
+  "rho": -0.13145661808048836,
+  "esik": 0.00207,
+  "N": 7,
+  "ciftler": [
+    {
+      "varyant": "H01_altornek",
+      "kol": "ajan",
+      "d1": 0.0028517809822758977,
+      "d2": -0.0014504734632445615,
+      "koruma_iki_seed": true
+    },
+    {
+      "varyant": "H02_motion",
+      "kol": "ajan",
+      "d1": -0.002286670112133793,
+      "d2": -0.005018268010248184,
+      "koruma_iki_seed": false
+    },
+    {
+      "varyant": "B1_rs_k00",
+      "kol": "B1",
+      "d1": -0.06240754944502713,
+      "d2": -0.06719396950744949,
+      "koruma_iki_seed": false
+    },
+    {
+      "varyant": "B1_rs_k01",
+      "kol": "B1",
+      "d1": -0.14833045284033397,
+      "d2": -0.16700295907016316,
+      "koruma_iki_seed": false
+    },
+    {
+      "varyant": "B2_tune_m01",
+      "kol": "B2",
+      "d1": 0.0027582784656343673,
+      "d2": -0.0022348618333978276,
+      "koruma_iki_seed": true
+    },
+    {
+      "varyant": "B2_tune_m02",
+      "kol": "B2",
+      "d1": 0.004115317719965317,
+      "d2": 0.00011039843613147582,
+      "koruma_iki_seed": true
+    }
+  ],
+  "kullanilan": [
+    "H01_altornek",
+    "B2_tune_m01",
+    "B2_tune_m02"
+  ]
+}

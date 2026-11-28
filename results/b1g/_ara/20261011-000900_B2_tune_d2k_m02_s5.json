@@ -1,0 +1,35 @@
+{
+  "run": "20261011-000900_B2_tune_d2k_m02_s5",
+  "grup": "T-Ç2",
+  "calisma": "C2",
+  "varyant": "B2_tune_d2k_m02",
+  "seed": 5,
+  "roller": [
+    "B2"
+  ],
+  "best_pt_sha256": "c112e64b6c33b03ccbb70fc43ba69d576b0c1f97c700ba126b9eb83b49b4ab95",
+  "ayarlar": {
+    "imgsz": 640,
+    "batch": 32,
+    "workers": 4,
+    "rect": true,
+    "quantize": 16,
+    "device": "0",
+    "save_json": true,
+    "plots": false,
+    "verbose": false
+  },
+  "kumeler": {
+    "ccpd2020_val": {
+      "mAP50": 0.9942987709092919,
+      "mAP50_95": 0.7355543817334096,
+      "precision": 0.9911651564661335,
+      "recall": 0.9920079920079921,
+      "n_liste": 1001,
+      "n_degerlendirilen": 1001,
+      "alt_kumeler": {},
+      "turetme_fark": 0.0
+    }
+  },
+  "zaman": "2026-10-12T01:43:15"
+}

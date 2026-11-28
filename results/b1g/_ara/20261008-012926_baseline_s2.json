@@ -1,0 +1,35 @@
+{
+  "run": "20261008-012926_baseline_s2",
+  "grup": "T-tam",
+  "calisma": "T",
+  "varyant": "baseline",
+  "seed": 2,
+  "roller": [
+    "B0"
+  ],
+  "best_pt_sha256": "d9d3e2b76615dd1f8086c6b7143360a124dec67cd85ed8ada6c1584cb8bd4280",
+  "ayarlar": {
+    "imgsz": 640,
+    "batch": 32,
+    "workers": 4,
+    "rect": true,
+    "quantize": 16,
+    "device": "0",
+    "save_json": true,
+    "plots": false,
+    "verbose": false
+  },
+  "kumeler": {
+    "ccpd2020_val": {
+      "mAP50": 0.9943467336683416,
+      "mAP50_95": 0.78546591546964,
+      "precision": 0.9989861729612115,
+      "recall": 0.9843773973403602,
+      "n_liste": 1001,
+      "n_degerlendirilen": 1001,
+      "alt_kumeler": {},
+      "turetme_fark": 0.0
+    }
+  },
+  "zaman": "2026-10-12T01:39:27"
+}

@@ -1,0 +1,22 @@
+{
+  "run": "20261010-074001_B2_tune_m04_s5",
+  "politika": "m04",
+  "seed": 5,
+  "best_pt_sha256": "89e92584f460f98678f1f3047e820df5702f9333da2964edc7b74d6f6149a30a",
+  "ayarlar": {
+    "imgsz": 640,
+    "batch": 32,
+    "workers": 4,
+    "rect": true,
+    "quantize": 16,
+    "device": "0",
+    "save_json": true,
+    "plots": false,
+    "verbose": false
+  },
+  "zaman": "2026-10-12T17:23:45",
+  "val_olcek_mAP50": 0.995,
+  "val_olcek_mAP50_95": 0.9755991628717462,
+  "val_olcek_precision": 0.9999706277641136,
+  "val_olcek_recall": 1.0
+}
