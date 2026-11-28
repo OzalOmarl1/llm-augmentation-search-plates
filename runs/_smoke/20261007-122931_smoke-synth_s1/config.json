@@ -1,0 +1,37 @@
+{
+  "run_id": "20261007-122931_smoke-synth_s1",
+  "varyant": "smoke-synth",
+  "seed": "1",
+  "etiket": "DUMAN sentetik CCPD-benzeri (leaderboard dışı)",
+  "ebeveyn": null,
+  "hipotez": null,
+  "kuyruk": null,
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 300
+  },
+  "komut": [
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/env/.venv/Scripts/python.exe",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/scripts/rakip_kos.py",
+    "--data",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/_smoke/synth_ccpd.yaml",
+    "--epochs",
+    "3",
+    "--imgsz",
+    "640",
+    "--batch",
+    "16",
+    "--seed",
+    "1",
+    "--fraction",
+    "0.5",
+    "--run-dir",
+    "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261007-122931_smoke-synth_s1",
+    "--eval-listeler",
+    "dev32=data/_smoke/synth_ccpd/dev_ilk32.txt"
+  ],
+  "cwd": "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic",
+  "baslangic": "2026-10-07T12:29:32",
+  "makine": "DESKTOP-NMGM83L"
+}

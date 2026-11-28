@@ -1,0 +1,41 @@
+{
+  "run_id": "20261007-124002_smoke-ekaug_s1",
+  "varyant": "smoke-ekaug",
+  "seed": "1",
+  "etiket": "DUMAN --ek-aug sahte modül (leaderboard dışı)",
+  "ebeveyn": null,
+  "hipotez": null,
+  "kuyruk": null,
+  "asama": 1,
+  "kural": {
+    "nan_kes": true,
+    "sabit_sn": 300
+  },
+  "komut": [
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/env/.venv/Scripts/python.exe",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/scripts/rakip_kos.py",
+    "--data",
+    "C:/Users/KULLANICI/Desktop/yzmakaleuretimskill/deney_workspace/2-5-agent-guided-dynamic-augmentation-search-for-lic/data/_smoke/synth_ccpd.yaml",
+    "--epochs",
+    "2",
+    "--imgsz",
+    "640",
+    "--batch",
+    "16",
+    "--seed",
+    "1",
+    "--fraction",
+    "256",
+    "--ek-aug",
+    "scripts/testler/sahte_ek_aug.py",
+    "--aug-json",
+    "{\"degrees\":3.0}",
+    "--run-dir",
+    "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic\\runs\\20261007-124002_smoke-ekaug_s1",
+    "--eval-listeler",
+    "dev32=data/_smoke/synth_ccpd/dev_ilk32.txt"
+  ],
+  "cwd": "C:\\Users\\KULLANICI\\Desktop\\yzmakaleuretimskill\\deney_workspace\\2-5-agent-guided-dynamic-augmentation-search-for-lic",
+  "baslangic": "2026-10-07T12:40:03",
+  "makine": "DESKTOP-NMGM83L"
+}
