@@ -23,6 +23,52 @@ Do large language model (LLM) agents search data-augmentation policies better th
 - **Shared start, external test.** When both search arms started from that tuner policy (S4), the agent's finalist did not differ significantly from it (0.0000, Holm *p* = 0.990) or from the default (−0.0029, Holm *p* = 0.309) on the external CRPD test at input size 1920. At input size 640, both policies were 0.032 above the default (descriptive).
 - **Full reporting.** All 15 pre-registered primary tests are reported in the paper; none on locked or external data favoured an agent.
 
+## The problem in real images
+
+### Test conditions of CCPD2019
+
+![Real CCPD2019 test images of the six difficulty subsets and CCPD-Weather](figures/ccpd_conditions.jpg)
+
+*Real images from the official CCPD2019 test subsets (Blur, DB, FN, Rotate, Tilt) and from CCPD-Weather. Training and validation images come only from CCPD-Base, so these conditions are rare during training. The search arms tried to close this gap with augmentation: blur, low-light, haze and resolution-loss degradations, and changes to scale, mosaic, rotation and shear. The agent's largest loss on the locked test was on FN (far and near plates, first two images of the bottom row), a condition that no development slice covered.*
+
+### Two labels for the same plate
+
+![Filename box versus annotated plate corners in CCPD-Base training images](figures/label_box_vs_corners.jpg)
+
+*CCPD-Base training images. Red: the bounding box encoded in the filename. Green: the envelope of the four annotated plate corners (yellow). The two disagree (median IoU 0.838 over the 100,000 training images), and in cases like these the filename box cuts off a plate edge. In all official test subsets the two boxes coincide, so we train and validate on the corner envelope (paper, Section 4.2 and Table 3).*
+
+### Where the remaining errors are
+
+![The lowest-IoU validation images of the baseline](figures/low_iou_tail.jpg)
+
+*Lowest-IoU validation images of the baseline (Online Resource 1, Fig. S1). Green: corner envelope (the label); yellow, dashed: annotated corners; magenta: predicted box. (a, b) Annotation error: the corners lie outside the visible plate, while the predicted box fits it. (c, d) Model error on strongly tilted plates: the predicted box is too tall. Only 40 of 11,035 validation images (0.36%) fall below IoU 0.85.*
+
+## Main result: every pre-registered primary test
+
+Table 7 of the paper. Effect: mean difference (first minus second model) in the primary metric: $S_{\mathrm{conf}}$ for confirmation; mAP@0.5:0.95 on the CCPD2019 and CCPD2020 test sets; mAP@0.5:0.95 at input size 1920 on the external CRPD test set.
+
+| Study | Stage | Comparison (first vs second) | *n* | Effect | 95% CI | Holm *p* | Global | Met |
+|---|---|---|---:|---:|---|---:|---:|:---:|
+| S1 | confirmation | card agent (= B0) vs B2 m04 | 5 | −0.0011 | [−0.0045, +0.0024] | 0.509 | 1.000 | no |
+| | confirmation | card agent vs B0; vs B1 | | | *skipped (same model on both sides)* | | | |
+| S2 | confirmation | card agent (= B0) vs B2 m02 | 5 | −0.0019 | [−0.0036, −0.0002] | 0.038 | 0.345 | no ᵃ |
+| | confirmation | card agent vs B0; vs B1 | | | *skipped (same model on both sides)* | | | |
+| S3 | confirmation | A3 j06 vs B0 (H3_A) | 5 | +0.0030 | [+0.0007, +0.0054] | 0.048 | 0.263 | **yes** |
+| | confirmation | A3 j06 vs B2 m04 (H3_B) | 5 | +0.0026 | [+0.0016, +0.0035] | 0.0045 | 0.022 | **yes** |
+| | confirmation | A3 j06 vs B1 (= B0) (H3_C) | 5 | +0.0030 | [+0.0007, +0.0054] | 0.048 | 0.263 | **yes** ᵇ |
+| S1 | locked test, CCPD2019 | B2 m04 vs B0 | 5 | +0.0082 | [+0.0041, +0.0123] | 0.036 | 0.067 | **yes** |
+| | locked test, CCPD2020 | B2 m04 vs B0 | 5 | −0.0002 | [−0.0162, +0.0158] | 0.981 | 1.000 | no |
+| S2 | locked test, CCPD2019 | B2 m02 vs B0 | 5 | +0.0053 | [−0.0026, +0.0131] | 0.549 | 0.961 | no |
+| | locked test, CCPD2020 | B2 m02 vs B0 | 5 | +0.0239 | [+0.0080, +0.0397] | 0.084 | 0.168 | no |
+| S3 | locked test, CCPD2019 | A3 j06 vs B0 | 5 | −0.0067 | [−0.0142, +0.0009] | 0.356 | 0.569 | no |
+| | locked test, CCPD2020 | A3 j06 vs B0 | 5 | −0.0068 | [−0.0316, +0.0180] | 0.981 | 1.000 | no |
+| | locked test, CCPD2019 | A3 j06 vs B2 m04 | 5 | −0.0116 | [−0.0170, −0.0063] | 0.031 | 0.053 | **yes** |
+| | locked test, CCPD2020 | A3 j06 vs B2 m04 | 5 | −0.0208 | [−0.0562, +0.0147] | 0.549 | 0.961 | no |
+| S4 | external test (CRPD) | A3′ j06 vs π₀ (H4_A) | 10 | 0.0000 | [−0.0053, +0.0054] | 0.990 | 1.000 | no |
+| | external test (CRPD) | A3′ j06 vs B0 (H4_B) | 10 | −0.0029 | [−0.0071, +0.0013] | 0.309 | 0.961 | no |
+
+B0: Ultralytics default augmentation; B1: random search; B2: Ultralytics genetic tuner; A3 / A3′: feedback LLM agent of S3 / S4; π₀: shared starting policy of S4 (the S1 tuner finalist m04). 95% CI: *t* interval with the degrees of freedom of the test (S1 confirmation: pooled variance, df 10; otherwise paired, df 4 or 9). Holm *p*: correction within each pre-registered family (confirmation per study, the eight locked-test comparisons together, the two S4 tests together). Global: one Holm correction over all 15 tests (sensitivity analysis, not pre-registered). Met: Holm *p* < 0.05 and, in the confirmation families of S1–S3 and the external family of S4, |effect| at least the margin (0.0021 and 0.0037). ᵃ *p* < 0.05 but below the margin. ᵇ Repeats H3_A because B1 had no finalist.
+
 ### Stages of a study (S1–S3)
 
 ![Stages of a study](figures/study_flow.png)
@@ -126,7 +172,7 @@ File names and JSON keys are in Turkish because the study was run in Turkish. Th
 
 ## Data
 
-CCPD2019 and CCPD2020: <https://github.com/detectRecog/CCPD>. CRPD: <https://github.com/yxgong0/CRPD>. No dataset image is redistributed here; the scripts download and convert the official releases.
+CCPD2019 and CCPD2020: <https://github.com/detectRecog/CCPD>. CRPD: <https://github.com/yxgong0/CRPD>. Apart from the CCPD2019 example images in [`figures/`](figures/) (MIT licence of CCPD), no dataset image is redistributed here; the scripts download and convert the official releases.
 
 ## Licence
 
